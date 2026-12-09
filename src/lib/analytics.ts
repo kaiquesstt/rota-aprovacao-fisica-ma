@@ -203,3 +203,14 @@ export function paceInfo(s:AppState):Pace{
 
 // ---------- Itens do edital (nível intermediário do mapa) ----------
 export const itemsOfGroup=(group:string)=>[...new Set(topics.filter(t=>t.group===group).map(t=>t.officialItem))]
+
+// ---------- Revisão misturada ----------
+// Unidades dominadas há mais tempo sem contato (status ou questões), para montar listas de revisão.
+export const REVIEW_AFTER_DAYS=10
+export function reviewQueue(s:AppState,n=8){
+  return topics.filter(t=>getProgress(s,t.id).status==='dominado').map(t=>{
+    const p=getProgress(s,t.id),dates=[p.updatedAt?dateStr(new Date(p.updatedAt)):'',...s.questionSessions.filter(q=>q.topicId===t.id).map(q=>q.date)].filter(Boolean).sort()
+    const last=dates.at(-1)||today()
+    return {t,last,days:daysBetween(last,today())}
+  }).filter(x=>x.days>=REVIEW_AFTER_DAYS).sort((a,b)=>b.days-a.days).slice(0,n)
+}

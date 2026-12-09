@@ -12,7 +12,7 @@ type Store={
   hydrate:(data:AppState,source:string)=>void; replaceData:(data:AppState)=>void;
   setStatus:(topicId:string,status:TopicStatus)=>void; addQuestionSession:(input:{topicId:string;total:number;correct:number;bank:string;year:number;reason?:string})=>void; deleteQuestionSession:(id:string)=>void;
   toggleErrorResolved:(id:string)=>void; deleteError:(id:string)=>void; syncFromOtherTab:(data:AppState)=>void; addSimulation:(percent:number,total:number,correct:number,split?:Pick<Simulation,'basicTotal'|'basicCorrect'|'specificTotal'|'specificCorrect'>)=>void;
-  importReport:(report:ImportedReport,topicId:string,reason?:string)=>boolean; addDiscursive:(d:Omit<DiscursiveRecord,'id'|'createdAt'>)=>void; updateDiscursive:(id:string,patch:Partial<DiscursiveRecord>)=>void; deleteDiscursive:(id:string)=>void;
+  importReport:(report:ImportedReport,topicId:string,reason?:string,quiet?:boolean)=>boolean; addDiscursive:(d:Omit<DiscursiveRecord,'id'|'createdAt'>)=>void; updateDiscursive:(id:string,patch:Partial<DiscursiveRecord>)=>void; deleteDiscursive:(id:string)=>void;
   startTimer:(topicId:string,preset?:number)=>void; startFreeTimer:(topicId:string)=>void; toggleTimer:()=>void; resetTimer:()=>void; tick:()=>void; finishTimer:()=>void; setTimerTopic:(topicId:string)=>void; setTimerPreset:(preset:number,topicId?:string)=>void; updateTimerQuestions:(patch:Partial<Pick<TimerState,'questionTotal'|'questionCorrect'|'questionBank'|'questionYear'|'questionReason'>>)=>void;
   updateSettings:(patch:Partial<AppState['settings']>)=>void; markAchievementSeen:(id:string)=>void;
 }
@@ -61,17 +61,19 @@ export const useAppStore=create<Store>((set,get)=>({
   deleteError:(id)=>set(st=>{const data={...st.data,errors:st.data.errors.filter(e=>e.id!==id)};scheduleSave(data);notify('Registro excluído','','info');return {data}}),
   syncFromOtherTab:(data)=>set({data}), // sem salvar de novo, para não criar eco entre abas
   addSimulation:(percent,total,correct,split)=>set(st=>{const data={...st.data,simulations:[...st.data.simulations,{id:uid(),date:today(),percent,total,correct,name:'Simulado',...(split||{})}]};scheduleSave(data);notify('Simulado salvo',`${percent}% de aproveitamento registrado.`);return {data}}),
-  importReport:(r,topicId,reason)=>{
+  importReport:(r,topicId,reason,quiet)=>{
     const st=get(),t=topics.find(x=>x.id===topicId)
     if(!t)return false
     if(st.data.questionSessions.some(q=>q.importId===r.id)){notify('Relatório já importado','Esse relatório já está no seu histórico.','info');return false}
     const now=new Date().toISOString(),qid=uid(),wrong=Math.max(0,r.total-r.correct)
-    const q={id:qid,topicId:t.id,discipline:t.discipline,topicTitle:t.title,bank:'Lista própria',year:+r.date.slice(0,4)||new Date().getFullYear(),total:r.total,correct:r.correct,wrong,accuracy:Math.round(r.correct/r.total*100),reason:reason||'',notes:'Importado do relatório da lista de questões',date:r.date,createdAt:now,source:'relatorio-html',importId:r.id,durationSeconds:r.durationSeconds,secondsPerQuestion:r.perQuestion.map(x=>x.seconds)}
+    const q={id:qid,topicId:t.id,discipline:t.discipline,topicTitle:t.title,bank:r.bank||'Lista própria',year:+r.date.slice(0,4)||new Date().getFullYear(),total:r.total,correct:r.correct,wrong,accuracy:Math.round(r.correct/r.total*100),reason:reason||'',notes:'Importado do relatório da lista de questões',date:r.date,createdAt:now,source:'relatorio-html',importId:r.id,durationSeconds:r.durationSeconds,secondsPerQuestion:r.perQuestion.map(x=>x.seconds)}
     const sessions=r.durationSeconds>0?[{id:uid(),topicId:t.id,topicTitle:t.title,discipline:t.discipline,group:t.group,type:'Questões',durationSeconds:r.durationSeconds,date:r.date,createdAt:now},...st.data.sessions]:st.data.sessions
-    const errors=wrong>0&&reason?[{id:uid(),topicId:t.id,title:t.title,reason,note:`${wrong} erro(s) em ${r.total} questões${r.perQuestion.length?` (questões ${r.perQuestion.filter(x=>!x.correct).map(x=>x.n).join(', ')})`:''}`,date:r.date,resolved:false,questionSessionId:qid},...st.data.errors]:st.data.errors
-    const data={...st.data,sessions,errors,questionSessions:[q,...st.data.questionSessions]}
+    const detailed=r.errors.map(e=>({id:uid(),topicId:t.id,title:t.title,reason:e.cause,note:`Q${e.n}${e.note?`: ${e.note}`:''}`,date:r.date,resolved:false,questionSessionId:qid}))
+    const errors=detailed.length?[...detailed,...st.data.errors]:wrong>0&&reason?[{id:uid(),topicId:t.id,title:t.title,reason,note:`${wrong} erro(s) em ${r.total} questões${r.perQuestion.length?` (questões ${r.perQuestion.filter(x=>!x.correct).map(x=>x.n).join(', ')})`:''}`,date:r.date,resolved:false,questionSessionId:qid},...st.data.errors]:st.data.errors
+    const progress=r.status?[...st.data.progress.filter(p=>p.topicId!==t.id),{topicId:t.id,status:r.status,updatedAt:now}]:st.data.progress
+    const data={...st.data,sessions,errors,progress,questionSessions:[q,...st.data.questionSessions]}
     set({data});scheduleSave(data)
-    notify('Relatório importado',`${r.total} questões • ${q.accuracy}% de acertos${r.durationSeconds?` • ${Math.max(1,Math.round(r.durationSeconds/60))} min`:''}`)
+    if(!quiet)notify('Relatório importado',`${r.total} questões • ${q.accuracy}% de acertos${r.durationSeconds?` • ${Math.max(1,Math.round(r.durationSeconds/60))} min`:''}`)
     return true
   },
   addDiscursive:(d)=>set(st=>{const data={...st.data,discursives:[{...d,id:uid(),createdAt:new Date().toISOString()},...st.data.discursives]};scheduleSave(data);notify('Treino discursivo salvo',d.score===null?'Quando tiver a correção, registre a nota.':`Nota ${d.score}/${d.maxScore} registrada.`);return {data}}),

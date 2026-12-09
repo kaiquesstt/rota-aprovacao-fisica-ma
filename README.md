@@ -16,3 +16,7 @@ A divisão das 20 questões de Gerais entre as disciplinas não está no edital;
 React + TypeScript + Vite, Zustand, Dexie/IndexedDB, Recharts, Lucide, PWA. Publicado no GitHub Pages pelo workflow `.github/workflows/deploy.yml` (Settings → Pages → Source: GitHub Actions). `vite.config.ts` usa `base: '/rota-aprovacao-fisica-ma/'`.
 
 Formato do código de relatório das listas: `docs/FORMATO-RELATORIO.md`.
+
+## v1.1.0
+- **Código de fechamento**: o ROTA1 pode trazer o status da unidade, cada erro com a causa e a origem das questões; também aceita várias unidades de uma vez (`items`). Formato em `docs/FORMATO-RELATORIO.md`.
+- **Para revisar** (aba Ritmo): unidades dominadas sem contato há 10 dias ou mais, para montar listas de revisão misturada.

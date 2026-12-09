@@ -1,6 +1,6 @@
 import { CalendarDays, Gauge, Play, TrendingUp } from 'lucide-react'
 import { useAppStore } from '../store/useAppStore'
-import { EXAM_DATE_LABEL, paceInfo, suggestionQueue } from '../lib/analytics'
+import { EXAM_DATE_LABEL, REVIEW_AFTER_DAYS, paceInfo, reviewQueue, suggestionQueue } from '../lib/analytics'
 import type { PageId } from '../types'
 
 const n1=(x:number)=>x.toFixed(1).replace('.',',')
@@ -9,6 +9,7 @@ export function PlanPage({go}:{go?:(p:PageId)=>void}){
   const s=useAppStore(x=>x.data),startTimer=useAppStore(x=>x.startTimer)
   const pace=paceInfo(s)
   const queue=suggestionQueue(s,8,2)
+  const review=reviewQueue(s,8)
   const pct=Math.round(pace.dominated/pace.total*100)
   return <div>
     <div className="page-heading"><div><span className="eyebrow">RITMO ATÉ A PROVA</span><h1>Quanto falta e em que velocidade.</h1><p>Uma unidade dominada é uma lista de questões aprovada. O ritmo considera as unidades que você marcou como dominadas nos últimos 7 dias.</p></div></div>
@@ -26,5 +27,8 @@ export function PlanPage({go}:{go?:(p:PageId)=>void}){
         <div className="queue-list">{queue.map(({t,reasons},i)=><div className="queue-row" key={t.id}><span className="queue-n">{i+1}</span><div><b>{t.title}</b><small>{t.discipline} • {t.officialItem}</small>{reasons.length>0&&<em>{reasons.slice(0,2).join(' · ')}</em>}</div><button title="Estudar agora" onClick={()=>{startTimer(t.id,t.minutes);go?.('study')}}><Play size={15}/></button></div>)}</div>
       </aside>
     </div>
+    <section className="panel" style={{marginTop:18}}><div className="panel-title"><div><span className="eyebrow">REVISÃO MISTURADA</span><h3>Para revisar</h3><p className="cut-note">Unidades dominadas sem contato há {REVIEW_AFTER_DAYS} dias ou mais. Peça uma lista misturando algumas delas.</p></div></div>
+      {review.length?<div className="review-list">{review.map(({t,days})=><div className="review-row" key={t.id}><div><b>{t.title}</b><small>{t.discipline} • {t.group}</small></div><span>há {days} dias</span></div>)}</div>:<div className="empty-state">Nenhuma unidade dominada precisando de revisão ainda.</div>}
+    </section>
   </div>
 }

@@ -43,3 +43,15 @@ rotaCode({
 ```
 
 O bloco importado entra com a banca **“Lista própria”**. Assim ele não se mistura com as estatísticas de questões da FCC.
+
+## Código de fechamento (v2)
+
+Depois de conversar sobre os erros, o código de fechamento pode trazer, em cada relatório, estes campos opcionais:
+
+| Campo | Descrição |
+|---|---|
+| `status` | `estudando`, `revisando` ou `dominado`. Atualiza o status da unidade ao importar. |
+| `errors` | Lista de `{ "n": 3, "cause": "Interpretação", "note": "sujeito posposto" }`. Cada item vira um registro na página Erros. Causas: Erro conceitual, Erro de cálculo, Interpretação, Fórmula esquecida, Distração. |
+| `bank` | Origem das questões. Padrão: `Lista própria`. Use `FCC (prova real)` para questões de provas anteriores. |
+
+Para uma lista com várias unidades (revisão misturada), envie `{ "v": 2, "items": [ relatório1, relatório2, ... ] }`: o app mostra todos e importa com um clique. Sem `topicId`, o vínculo automático usa `topic` igual ao título exato da unidade e `discipline` exata.
