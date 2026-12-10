@@ -39,3 +39,9 @@ Formato do diário: `docs/DIARIO.md`.
 - **Pontos garantidos** (de 80) no lugar de "unidades por dia", com evolução semanal reconstruída pelo `statusLog` do diário. O ritmo só aparece com 2 semanas de histórico.
 - **Modelo de ganho transparente**: pontos da unidade × o quanto falta dominar, com a conta à mostra. Substitui a fórmula de prioridade antiga.
 - Barra lateral rola e fica compacta em telas mais baixas.
+
+## v2.3 (registro da prática)
+- Questões e Simulados passam a ficar em Desempenho; menu com 7 itens.
+- Caderno de erros: o que pedia, o que marcou, raciocínio certo, dica e erros que se repetem.
+- Tempo por questão por disciplina comparado ao orçamento da prova (4h, 60 min de redação, ~3:24 por questão).
+- Modelo de lista HTML em tools/lista-modelo.html, com cronômetro por questão, chute e saída pronta para o diário.

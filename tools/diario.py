@@ -13,9 +13,12 @@
 
 sessao.json: {"date":"AAAA-MM-DD", "items":[{"topic":"MRU e MRUV","discipline":"Física","total":10,
   "correct":8,"durationSeconds":1500,"perQuestion":[{"n":1,"correct":true,"seconds":90}],
-  "bank":"Lista própria","status":"revisando","errors":[{"n":3,"cause":"Interpretação","note":"..."}]}],
+  "bank":"Lista própria","status":"revisando","errors":[{"n":3,"cause":"Interpretação","note":"...",
+  "concept":"Crase antes de pronome","asked":"...","marked":"B","answer":"D","reasoning":"...","tip":"..."}]}],
   "note":{"title":"...","text":"..."}}
 (um único item pode vir direto no objeto, sem "items")
+O relatório "Copiar para o tutor" de tools/lista-modelo.html já sai neste formato; o tutor só
+acrescenta status, errors e note. marked/answer/seconds dos erros vêm do perQuestion se omitidos.
 """
 import json, re, sys, unicodedata, random, string
 from datetime import datetime, timezone, timedelta
@@ -99,15 +102,27 @@ def cmd_sessao(path):
         d['questionSessions'].append({'id': qid, 'topicId': t['id'], 'discipline': t['discipline'], 'topicTitle': t['title'],
             'bank': it.get('bank') or 'Lista própria', 'year': int(date[:4]), 'total': total, 'correct': correct,
             'wrong': total - correct, 'accuracy': round(correct / total * 100), 'date': date, 'createdAt': when,
-            'source': 'tutor', 'durationSeconds': dur, 'secondsPerQuestion': [int(q.get('seconds') or 0) for q in pq]})
+            'source': 'tutor', 'durationSeconds': dur, 'secondsPerQuestion': [int(q.get('seconds') or 0) for q in pq],
+            **({'perQuestion': [{k: v for k, v in {'n': int(q.get('n') or i + 1), 'correct': bool(q.get('correct')), 'seconds': int(q.get('seconds') or 0),
+                'marked': q.get('marked'), 'answer': q.get('answer'), 'guess': bool(q.get('guess')) or None}.items() if v is not None} for i, q in enumerate(pq)]} if pq else {})})
+        by_n = {int(q.get('n') or i + 1): q for i, q in enumerate(pq)}
         if dur:
             d['sessions'].append({'id': uid('s'), 'topicId': t['id'], 'topicTitle': t['title'], 'discipline': t['discipline'],
                 'group': t['group'], 'type': 'Questões', 'durationSeconds': dur, 'date': date, 'createdAt': when})
         for e in it.get('errors') or []:
             cause = e.get('cause') or 'Erro conceitual'
             if cause not in CAUSES: sys.exit(f'Causa inválida: {cause}. Use: {CAUSES}')
-            d['errors'].append({'id': uid('e'), 'topicId': t['id'], 'title': t['title'], 'reason': cause,
-                'note': f"Q{e.get('n')}: {e.get('note','')}".rstrip(': '), 'date': date, 'resolved': False, 'questionSessionId': qid})
+            pqn = by_n.get(int(e.get('n') or 0), {})
+            rec = {'id': uid('e'), 'topicId': t['id'], 'title': t['title'], 'reason': cause,
+                'note': f"Q{e.get('n')}: {e.get('note','')}".rstrip(': '), 'date': date, 'resolved': False, 'questionSessionId': qid}
+            # caderno de erros: o que pedia, o que marcou, a correta, o raciocínio certo e a dica
+            for k in ['concept', 'asked', 'reasoning', 'tip']:
+                if e.get(k): rec[k] = e[k]
+            for k in ['marked', 'answer', 'seconds']:
+                v = e.get(k) if e.get(k) is not None else pqn.get(k)
+                if v is not None: rec[k] = v
+            if e.get('n'): rec['n'] = int(e['n'])
+            d['errors'].append(rec)
         if it.get('status'): set_status(d, t['id'], it['status'], when, it.get('origin') or src.get('origin') or 'estudo')
         ids.append(t['id'])
         print(f'+ {t["title"]}: {correct}/{total}' + (f' • status {it["status"]}' if it.get('status') else '') + f' • {len(it.get("errors") or [])} erro(s)')

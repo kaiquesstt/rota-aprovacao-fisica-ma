@@ -15,8 +15,9 @@ export interface Topic {
 
 export interface ProgressItem { topicId:string; status:TopicStatus; updatedAt:string|null; origin?:'diagnostico'|'estudo' }
 export interface StudySession { id?:string; topicId?:string; topicTitle?:string; discipline?:string; group?:string; type?:string; durationSeconds:number; objective?:string; date:string; createdAt?:string }
-export interface QuestionSession { id:string; topicId:string; discipline:string; topicTitle:string; bank?:string; year?:number; total:number; correct:number; wrong:number; accuracy:number; reason?:string; notes?:string; date:string; createdAt?:string; source?:string; importId?:string; durationSeconds?:number; secondsPerQuestion?:number[] }
-export interface ErrorRecord { id:string; topicId:string; title?:string; note?:string; reason?:string; date:string; resolved?:boolean; tags?:string[]; questionSessionId?:string }
+export interface QuestionSession { id:string; topicId:string; discipline:string; topicTitle:string; bank?:string; year?:number; total:number; correct:number; wrong:number; accuracy:number; reason?:string; notes?:string; date:string; createdAt?:string; source?:string; importId?:string; durationSeconds?:number; secondsPerQuestion?:number[]; perQuestion?:QuestionAnswer[] }
+export interface QuestionAnswer { n:number; correct:boolean; seconds:number; marked?:string; answer?:string; guess?:boolean }
+export interface ErrorRecord { id:string; topicId:string; title?:string; note?:string; reason?:string; date:string; resolved?:boolean; tags?:string[]; questionSessionId?:string; n?:number; concept?:string; asked?:string; marked?:string; answer?:string; reasoning?:string; tip?:string; seconds?:number }
 export interface Simulation { id:string; date:string; total?:number; correct?:number; percent:number; name?:string; durationMinutes?:number; basicTotal?:number; basicCorrect?:number; specificTotal?:number; specificCorrect?:number }
 export interface DiscursiveRecord { id:string; date:string; createdAt?:string; theme:string; topicId?:string; prompt?:string; answer?:string; lines:number; score:number|null; maxScore:number; notes?:string; feedback?:string }
 export interface AppSettings { theme:'light'|'dark'; displayName?:string }
@@ -44,4 +45,4 @@ export interface AppState {
   meta?:AppMeta
 }
 
-export type PageId = 'home'|'plan'|'contents'|'questions'|'errors'|'performance'|'simulations'|'history'|'settings'|'discursive'
+export type PageId = 'home'|'plan'|'contents'|'errors'|'performance'|'history'|'settings'|'discursive'

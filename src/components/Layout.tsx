@@ -1,5 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react'
-import { BarChart3, BookOpen, CalendarDays, ChevronDown, CircleAlert, FileQuestion, Home, Layers3, NotebookPen, PenLine, Search, Settings, Target } from 'lucide-react'
+import { BarChart3, BookOpen, CalendarDays, ChevronDown, CircleAlert, Home, Layers3, NotebookPen, PenLine, Search, Settings } from 'lucide-react'
 import type { PageId } from '../types'
 import { useAppStore } from '../store/useAppStore'
 import { topics } from '../data/topics'
@@ -8,7 +8,7 @@ import { fmtDate } from '../lib/date'
 import { APP_VERSION } from '../version'
 
 const nav:Array<{id:PageId;label:string;icon:any}>=[
-  {id:'home',label:'Hoje',icon:Home},{id:'plan',label:'Ritmo',icon:CalendarDays},{id:'contents',label:'Conteúdos',icon:Layers3},{id:'questions',label:'Questões',icon:FileQuestion},{id:'errors',label:'Erros',icon:CircleAlert},{id:'performance',label:'Desempenho',icon:BarChart3},{id:'discursive',label:'Redação',icon:PenLine},{id:'simulations',label:'Simulados',icon:Target},{id:'history',label:'Diário',icon:NotebookPen},
+  {id:'home',label:'Hoje',icon:Home},{id:'plan',label:'Ritmo',icon:CalendarDays},{id:'contents',label:'Conteúdos',icon:Layers3},{id:'errors',label:'Erros',icon:CircleAlert},{id:'performance',label:'Desempenho',icon:BarChart3},{id:'discursive',label:'Redação',icon:PenLine},{id:'history',label:'Diário',icon:NotebookPen},
 ]
 
 export function Layout({page,setPage,children}:{page:PageId;setPage:(p:PageId)=>void;children:React.ReactNode}){

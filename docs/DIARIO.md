@@ -18,3 +18,9 @@ python3 tools/diario.py resolver <id-do-erro>
 ```
 
 O formato de `sessao.json` está no cabeçalho do script. Causas de erro: Erro conceitual, Erro de cálculo, Interpretação, Fórmula esquecida, Distração.
+
+## Lista de questões (tools/lista-modelo.html)
+Para cada sessão, o tutor copia `tools/lista-modelo.html` e troca só o bloco `LISTA` (título, origem, banca e as questões com unidade, disciplina, enunciado, 5 alternativas, correta e comentário). O arquivo cronometra o total e cada questão (só com a aba visível), permite marcar "Chutei esta", guarda o andamento no navegador e, no fim, mostra acertos, tempos e gabarito comentado, sem veredito de domínio. "Copiar para o tutor" gera o JSON já no formato de `sessao`; o tutor acrescenta `status`, `errors` e `note` depois da conversa.
+
+## Caderno de erros
+Cada erro em `errors` aceita, além de `n`, `cause` e `note`: `concept` (o ponto exato, usado para achar erros que se repetem), `asked` (o que a questão pedia), `marked`/`answer`/`seconds` (vêm do perQuestion se omitidos), `reasoning` (o raciocínio certo) e `tip` (dica curta).

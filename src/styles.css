@@ -241,3 +241,12 @@ textarea{font:inherit}
 .plan-kind{justify-self:start;font-size:.68rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:#e6f0fb;color:#2462a6}
 .k-redacao{background:#fde3d6;color:#a4421c}.k-diagnostico{background:#efe7fb;color:#5b3aa6}.k-revisao{background:#e3f6ee;color:#13795b}
 @media (max-width:1180px){.phase-track{grid-template-columns:1fr}}
+/* v2.3 · caderno de erros e tempo por questão */
+.concept-tag{display:inline-block;font-size:11px;font-weight:800;border-radius:999px;padding:3px 8px;background:#e8f2fb;color:#2d6fab;margin-right:4px}
+.error-notebook{display:grid;grid-template-columns:150px minmax(0,1fr);gap:6px 12px;margin:10px 0 0;padding:10px 12px;border-radius:10px;background:#f4f8fb;font-size:13px}
+.error-notebook dt{font-size:11px;font-weight:800;color:#5f7183;text-transform:uppercase;letter-spacing:.04em;padding-top:2px}.error-notebook dd{margin:0;color:#24405a;line-height:1.5}
+.error-notebook dd.tip{font-weight:700;color:#0d6e85}.ans{display:inline-block;font-size:12px;font-weight:800;border-radius:8px;padding:2px 8px;margin-right:6px}.ans.wrong{background:#fdeee5;color:#a85a2f}.ans.right{background:#ddf4e9;color:#167a5a}.ans.time{background:#eef2f4;color:#53677a}
+.recurring{margin-top:18px;display:grid;gap:8px}.recurring>div{border:1px solid var(--line);border-left:4px solid #d97a4a;border-radius:10px;padding:8px 10px}.recurring b,.recurring small{display:block}.recurring b{font-size:13px}.recurring small{font-size:11px;color:var(--muted);margin-top:2px}
+.time-panel .small-note{font-size:12px;line-height:1.5;margin:0 0 12px}.time-rows{display:grid;gap:10px}.time-row{display:grid;grid-template-columns:190px minmax(0,1fr) 52px 70px;gap:10px;align-items:center}.time-row b,.time-row>div>small{display:block}.time-row b{font-size:13px}.time-row small{font-size:11px;color:var(--muted)}.time-row strong{font-size:14px;text-align:right}
+.time-bar{position:relative;height:10px;border-radius:999px;background:#e8eef3}.time-bar span{display:block;height:100%;border-radius:inherit;background:linear-gradient(90deg,#168bc1,#13b498)}.time-bar span.over{background:linear-gradient(90deg,#e3a638,#d97a4a)}.time-bar i{position:absolute;top:-4px;bottom:-4px;width:2px;background:#10243d;opacity:.55}
+.time-projection{margin-top:14px;padding:10px 12px;border-radius:10px;background:#f0f8fa;font-size:13px;display:grid;gap:4px}.time-projection small{color:var(--muted);font-size:11px}

@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lista de questões · Rota da Aprovação MA</title>
+<!--
+  Modelo de lista do tutor. Para cada sessão, o tutor copia este arquivo e troca SÓ o bloco LISTA abaixo.
+  Campos de cada questão: unidade (título exato do edital, ver tools/diario.py unidades), disciplina,
+  texto (opcional, texto de apoio), enunciado, alternativas (5, A a E), correta, comentario.
+  enunciado/texto/comentario aceitam HTML simples (<sub>, <sup>, <b>, <br>).
+  O botão "Copiar para o tutor" gera JSON no formato de tools/diario.py sessao.
+-->
+<script>
+const LISTA = {
+  titulo: "Exemplo: Cinemática (estilo FCC)",
+  data: "",            // AAAA-MM-DD; vazio = hoje
+  origem: "estudo",    // "estudo" ou "diagnostico"
+  banca: "Lista própria (estilo FCC)",
+  questoes: [
+    { unidade: "MRU e MRUV", disciplina: "Física",
+      enunciado: "Um móvel parte do repouso com aceleração constante de 2 m/s². Ao final de 5 s, a distância percorrida é, em metros,",
+      alternativas: ["10", "20", "25", "50", "100"], correta: "C",
+      comentario: "S = at²/2 = 2·25/2 = 25 m." },
+    { unidade: "MRU e MRUV", disciplina: "Física",
+      enunciado: "Um carro a 20 m/s freia uniformemente e para após percorrer 40 m. O módulo da desaceleração, em m/s², é",
+      alternativas: ["2", "4", "5", "8", "10"], correta: "C",
+      comentario: "Torricelli: 0 = 400 − 2·a·40 ⇒ a = 5 m/s²." }
+  ]
+};
+</script>
+<style>
+:root{--ink:#10243d;--muted:#6c7d91;--line:#dce8ef;--brand:#0b8fab;--bg:#f3f8fb;--ok:#167a5a;--okbg:#ddf4e9;--bad:#a85a2f;--badbg:#fdeee5}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:#071d32;color:#e6f4fb;padding:12px 24px;display:flex;align-items:center;gap:18px}
+header h1{font-size:16px;margin:0;flex:1}header .clock{font-variant-numeric:tabular-nums;font-weight:800;font-size:18px}
+header button{border:1px solid #2d5874;background:#0f3a59;color:#e6f4fb;border-radius:9px;padding:7px 12px;font-weight:700;cursor:pointer}
+main{max-width:860px;margin:22px auto;padding:0 18px 60px}
+.dots{display:flex;flex-wrap:wrap;gap:6px;margin-bottom:16px}.dots button{width:34px;height:34px;border-radius:9px;border:1px solid var(--line);background:#fff;font-weight:700;color:var(--muted);cursor:pointer}
+.dots button.answered{background:#e3eef7;color:var(--ink)}.dots button.current{border:2px solid var(--brand);color:var(--brand)}.dots button.guess{box-shadow:inset 0 -3px #e3a638}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:24px;box-shadow:0 10px 28px rgba(29,68,100,.07)}
+.meta{display:flex;justify-content:space-between;font-size:12px;color:var(--muted);margin-bottom:12px}.meta b{color:var(--brand)}
+.support{font-family:Georgia,serif;font-size:15px;line-height:1.65;background:#f7fafc;border-left:4px solid #c9d8e2;padding:12px 16px;margin-bottom:14px;white-space:pre-wrap}
+.stem{font-family:Georgia,serif;font-size:17px;line-height:1.65;margin-bottom:16px}
+.alt{display:flex;gap:12px;align-items:flex-start;width:100%;text-align:left;border:1px solid var(--line);background:#fff;border-radius:11px;padding:11px 14px;margin-bottom:8px;font-size:15px;line-height:1.5;cursor:pointer;color:var(--ink)}
+.alt:hover{border-color:#9ed5df}.alt.sel{border-color:var(--brand);background:#e9f7fb}.alt span{font-weight:800;min-width:22px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:16px}
+.btn{border:0;border-radius:10px;padding:10px 16px;font-weight:800;cursor:pointer;background:#eef4f8;color:#31536b}.btn.primary{background:var(--brand);color:#fff}.btn:disabled{opacity:.4;cursor:default}
+label.guess{font-size:13px;color:var(--muted);display:flex;gap:6px;align-items:center;cursor:pointer}
+.paused{text-align:center;padding:60px 20px;color:var(--muted)}
+.confirm{margin-top:14px;padding:12px 14px;border-radius:10px;background:#fff7e8;border:1px solid #f0d49c;font-size:14px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.summary{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin:14px 0}.summary div{background:#f3f7fa;border-radius:12px;padding:14px;text-align:center}.summary strong{display:block;font-size:24px}.summary small{color:var(--muted);font-size:12px}
+table{width:100%;border-collapse:collapse;margin:8px 0 18px}th,td{padding:8px;border-bottom:1px solid #edf1f4;text-align:left;font-size:13px}th{font-size:11px;color:var(--muted);text-transform:uppercase}
+.rev{border:1px solid var(--line);border-radius:12px;padding:14px;margin-bottom:10px}.rev.ok{border-left:5px solid #1aae83}.rev.bad{border-left:5px solid #d97a4a}
+.rev .tags{display:flex;gap:6px;flex-wrap:wrap;font-size:12px;margin:6px 0}.tag{border-radius:8px;padding:2px 8px;font-weight:800;background:#eef2f4;color:#53677a}.tag.ok{background:var(--okbg);color:var(--ok)}.tag.bad{background:var(--badbg);color:var(--bad)}
+.rev .stem{font-size:15px;margin:6px 0}.rev .com{font-size:14px;line-height:1.55;color:#24405a;background:#f4f8fb;border-radius:8px;padding:8px 10px}
+textarea{width:100%;height:160px;font-family:ui-monospace,monospace;font-size:12px;border:1px solid var(--line);border-radius:10px;padding:10px}
+.copied{color:var(--ok);font-weight:700;font-size:13px}
+</style>
+</head>
+<body>
+<header><h1 id="title"></h1><span class="clock" id="clock">0:00</span><button id="pause">Pausar</button></header>
+<main id="app"></main>
+<script>
+(function(){
+  const Q = LISTA.questoes, N = Q.length, LET = ['A','B','C','D','E'];
+  const KEY = 'rota-ma-lista-' + LISTA.titulo.replace(/\W+/g,'-').toLowerCase();
+  const fresh = () => ({ cur:0, marked:Array(N).fill(null), guess:Array(N).fill(false), secs:Array(N).fill(0), total:0, done:false, finishedAt:null });
+  let st; try { st = JSON.parse(localStorage.getItem(KEY)) || fresh(); if (st.marked.length !== N) st = fresh(); } catch { st = fresh(); }
+  let paused = false, confirming = false;
+  const app = document.getElementById('app'), clock = document.getElementById('clock'), pauseBtn = document.getElementById('pause');
+  document.getElementById('title').textContent = LISTA.titulo;
+  const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+  const mmss = s => Math.floor(s/60) + ':' + String(Math.round(s%60)).padStart(2,'0');
+  const today = () => { const d = new Date(); return d.getFullYear()+'-'+String(d.getMonth()+1).padStart(2,'0')+'-'+String(d.getDate()).padStart(2,'0'); };
+
+  // Cronômetro: conta o total e o tempo da questão aberta, só com a aba visível e sem pausa.
+  setInterval(() => {
+    if (st.done || paused || document.hidden) return;
+    st.total++; st.secs[st.cur]++; clock.textContent = mmss(st.total);
+    if (st.total % 5 === 0) save();
+  }, 1000);
+  pauseBtn.onclick = () => { if (st.done) return; paused = !paused; pauseBtn.textContent = paused ? 'Continuar' : 'Pausar'; render(); };
+
+  function render(){
+    clock.textContent = mmss(st.total);
+    if (st.done) return report();
+    if (paused) { app.innerHTML = '<div class="card paused"><h2>Pausado</h2><p>O tempo está parado. Clique em Continuar.</p></div>'; return; }
+    const q = Q[st.cur], i = st.cur;
+    app.innerHTML = `
+      <div class="dots">${Q.map((_,k)=>`<button data-go="${k}" class="${st.marked[k]?'answered':''} ${k===i?'current':''} ${st.guess[k]?'guess':''}">${k+1}</button>`).join('')}</div>
+      <div class="card">
+        <div class="meta"><span><b>Questão ${i+1}</b> de ${N}</span><span>${q.disciplina} · ${q.unidade}</span></div>
+        ${q.texto ? `<div class="support">${q.texto}</div>` : ''}
+        <div class="stem">${q.enunciado}</div>
+        ${q.alternativas.map((a,k)=>`<button class="alt ${st.marked[i]===LET[k]?'sel':''}" data-alt="${LET[k]}"><span>(${LET[k]})</span><div>${a}</div></button>`).join('')}
+        <div class="row">
+          <label class="guess"><input type="checkbox" id="guess" ${st.guess[i]?'checked':''}> Chutei esta</label>
+          <div style="display:flex;gap:8px">
+            <button class="btn" data-go="${i-1}" ${i===0?'disabled':''}>Anterior</button>
+            ${i<N-1?`<button class="btn primary" data-go="${i+1}">Próxima</button>`:''}
+            <button class="btn ${i===N-1?'primary':''}" id="finish">Finalizar</button>
+          </div>
+        </div>
+        ${confirming?`<div class="confirm">Faltam ${st.marked.filter(x=>!x).length} questão(ões) sem resposta. Finalizar mesmo assim? <button class="btn primary" id="yes">Finalizar</button><button class="btn" id="no">Voltar</button></div>`:''}
+      </div>`;
+    app.querySelectorAll('[data-go]').forEach(b => b.onclick = () => { const k = +b.dataset.go; if (k>=0 && k<N) { st.cur = k; confirming = false; save(); render(); } });
+    app.querySelectorAll('[data-alt]').forEach(b => b.onclick = () => { st.marked[i] = st.marked[i]===b.dataset.alt ? null : b.dataset.alt; save(); render(); });
+    document.getElementById('guess').onchange = e => { st.guess[i] = e.target.checked; save(); render(); };
+    document.getElementById('finish').onclick = () => { if (st.marked.some(x=>!x)) { confirming = true; render(); } else finish(); };
+    if (confirming) { document.getElementById('yes').onclick = finish; document.getElementById('no').onclick = () => { confirming = false; render(); }; }
+  }
+  function finish(){ st.done = true; st.finishedAt = new Date().toISOString(); confirming = false; save(); render(); window.scrollTo(0,0); }
+
+  function result(){
+    const units = [];
+    Q.forEach((q,k) => {
+      let u = units.find(x => x.topic===q.unidade && x.discipline===q.disciplina);
+      if (!u) units.push(u = { topic:q.unidade, discipline:q.disciplina, total:0, correct:0, durationSeconds:0, bank:LISTA.banca, perQuestion:[] });
+      const ok = st.marked[k] === q.correta;
+      u.total++; if (ok) u.correct++; u.durationSeconds += st.secs[k];
+      const pq = { n:k+1, correct:ok, seconds:st.secs[k], marked:st.marked[k]||'—', answer:q.correta };
+      if (st.guess[k]) pq.guess = true;
+      u.perQuestion.push(pq);
+    });
+    return { date: LISTA.data || today(), origin: LISTA.origem || 'estudo', list: LISTA.titulo, items: units };
+  }
+  function report(){
+    const r = result(), correct = Q.filter((q,k)=>st.marked[k]===q.correta).length, blank = st.marked.filter(x=>!x).length, guesses = st.guess.filter(Boolean).length;
+    const json = JSON.stringify(r, null, 1);
+    app.innerHTML = `
+      <div class="card">
+        <h2 style="margin:0">Resultado</h2>
+        <div class="summary">
+          <div><strong>${correct}/${N}</strong><small>acertos</small></div>
+          <div><strong>${mmss(st.total)}</strong><small>tempo total</small></div>
+          <div><strong>${mmss(st.total/N)}</strong><small>média por questão</small></div>
+          <div><strong>${guesses}</strong><small>chutes${guesses?` (${Q.filter((q,k)=>st.guess[k]&&st.marked[k]===q.correta).length} certos)`:''}</small></div>
+        </div>
+        ${r.items.length>1?`<table><thead><tr><th>Unidade</th><th>Acertos</th><th>Média/questão</th></tr></thead><tbody>${r.items.map(u=>`<tr><td>${u.topic}<br><small>${u.discipline}</small></td><td>${u.correct}/${u.total}</td><td>${mmss(u.durationSeconds/u.total)}</td></tr>`).join('')}</tbody></table>`:''}
+        ${blank?`<p style="color:var(--muted);font-size:13px">${blank} sem resposta.</p>`:''}
+        <div class="row" style="justify-content:flex-start"><button class="btn primary" id="copy">Copiar para o tutor</button><span id="copied"></span></div>
+        <p style="font-size:13px;color:var(--muted)">Cole na conversa com o tutor. Os erros a gente analisa junto, e ele registra tudo no site.</p>
+        <textarea readonly id="out">${json.replace(/</g,'&lt;')}</textarea>
+      </div>
+      <h2 style="margin:26px 0 10px">Gabarito comentado</h2>
+      ${Q.map((q,k)=>{ const ok = st.marked[k]===q.correta; return `<div class="rev ${ok?'ok':'bad'}">
+        <div class="meta"><span><b>Questão ${k+1}</b> · ${q.unidade}</span><span>${mmss(st.secs[k])}</span></div>
+        <div class="tags"><span class="tag ${ok?'ok':'bad'}">${ok?'acertou':'errou'}</span><span class="tag">marcou ${st.marked[k]||'—'}</span><span class="tag ok">correta ${q.correta}</span>${st.guess[k]?'<span class="tag">chute</span>':''}</div>
+        <div class="stem">${q.enunciado}</div>
+        ${q.comentario?`<div class="com">${q.comentario}</div>`:''}
+      </div>`; }).join('')}
+      <div class="row"><span></span><button class="btn" id="restart">Refazer do zero</button></div>`;
+    const text = 'Resultado da lista "' + LISTA.titulo + '"\n```json\n' + json + '\n```';
+    document.getElementById('copy').onclick = async () => {
+      const msg = document.getElementById('copied');
+      try { await navigator.clipboard.writeText(text); msg.innerHTML = '<span class="copied">Copiado. Cole na conversa.</span>'; }
+      catch { const t = document.getElementById('out'); t.select(); msg.textContent = 'Não consegui copiar sozinho: o texto está selecionado abaixo, use Ctrl+C.'; }
+    };
+    document.getElementById('restart').onclick = () => { st = fresh(); save(); paused = false; render(); };
+  }
+  render();
+})();
+</script>
+</body>
+</html>

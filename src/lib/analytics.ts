@@ -194,3 +194,25 @@ export function pointsPace(s:AppState){
   const perWeek=Math.max(0,(now-series[0].points)/w)
   return {now,perWeek,projected:Math.min(80,now+perWeek*weeksLeft),weeksLeft}
 }
+
+// ---------- Tempo por questão × orçamento da prova (categoria 4) ----------
+// Prova de 4h: reserva de referência de 60 min para a redação e 10 min para o cartão-resposta;
+// sobram 170 min para 50 questões ≈ 3,4 min (204 s) por questão. É referência de ritmo, não meta.
+export const EXAM_MINUTES=240,REDACAO_MINUTES=60,CARD_MINUTES=10,EXAM_QUESTIONS=50
+export const BUDGET_SECONDS=Math.round((EXAM_MINUTES-REDACAO_MINUTES-CARD_MINUTES)*60/EXAM_QUESTIONS)
+const perQuestionSeconds=(q:AppState['questionSessions'][number])=>q.perQuestion?.length?q.perQuestion.map(p=>p.seconds):q.secondsPerQuestion?.length?q.secondsPerQuestion:[]
+export type TimeRow={name:string;examQuestions:number;timed:number;avg:number|null;over:number;overPct:number|null}
+export function timeByDiscipline(s:AppState):TimeRow[]{
+  return Object.entries(disciplineWeights).map(([name,examQuestions])=>{
+    const qs=s.questionSessions.filter(q=>q.discipline===name&&(q.durationSeconds||0)>0&&q.total>0)
+    const timed=qs.reduce((a,q)=>a+q.total,0),secs=qs.reduce((a,q)=>a+(q.durationSeconds||0),0)
+    const each=qs.flatMap(perQuestionSeconds).filter(x=>x>0),over=each.filter(x=>x>BUDGET_SECONDS).length
+    return {name,examQuestions,timed,avg:timed?Math.round(secs/timed):null,over,overPct:each.length?Math.round(over/each.length*100):null}
+  })
+}
+// Projeção: as 50 questões no ritmo atual de cada disciplina (sem dados = orçamento de referência)
+export function examTimeProjection(s:AppState){
+  const rows=timeByDiscipline(s),hasData=rows.some(r=>r.avg!==null)
+  const objective=rows.reduce((a,r)=>a+(r.avg??BUDGET_SECONDS)*r.examQuestions,0)/60
+  return {hasData,objectiveMinutes:Math.round(objective),leftForRedacao:Math.round(EXAM_MINUTES-CARD_MINUTES-objective),estimatedDisciplines:rows.filter(r=>r.avg===null).map(r=>r.name)}
+}

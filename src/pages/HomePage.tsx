@@ -34,7 +34,7 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
           <button className="cta" onClick={()=>askTutor(plan?`Tutor, vamos para a próxima sessão do plano: ${plan.items[0]?.title}.`:`Tutor, quero começar${top?`: ${top.t.title}`:''}.`)}><ClipboardCopy size={17}/> Pedir ao tutor</button></article>
       </div>
       <div className="quick-actions">
-        <button onClick={()=>go('questions')}><FileQuestion/><span><b>Questões</b><small>Blocos registrados pelo tutor</small></span></button>
+        <button onClick={()=>go('performance')}><FileQuestion/><span><b>Questões</b><small>Blocos e tempo por questão</small></span></button>
         <button onClick={()=>go('history')}><NotebookPen/><span><b>Diário</b><small>Sessões e notas do tutor</small></span></button>
         <button onClick={()=>go('errors')}><RotateCcw/><span><b>Erros</b><small>{openErr} em aberto para retomar</small></span></button>
         <button onClick={()=>go('performance')}><BarChart3/><span><b>Desempenho</b><small>Veja sua evolução gráfica</small></span></button>
