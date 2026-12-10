@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T18:46:13-03:00",
+ "updatedAt": "2026-12-10T19:28:37-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -474,6 +474,84 @@
    "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria",
    "status": "estudando",
    "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-hardware-software-e-dispositivos",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-windows-arquivos-pastas-e-atalhos",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-word-e-docs",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-excel-e-planilhas-formulas-e-funcoes",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-powerpoint-e-apresentacoes",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-e-mail-gmail-outlook-e-reunioes-virtuais",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-internet-intranet-navegadores-e-busca-avancada",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-armazenamento-e-compartilhamento-em-nuvem",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-malware-phishing-e-engenharia-social",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-protecao-antivirus-firewall-mfa-e-backup",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-ia-generativa-e-uso-responsavel",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-lgpd",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-governo-digital-documentos-e-assinaturas-eletronicas",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T19:28:37-03:00",
    "origin": "diagnostico"
   }
  ],
@@ -1346,6 +1424,149 @@
    "durationSeconds": 21,
    "date": "2026-12-10",
    "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210192837-fgff",
+   "topicId": "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-hardware-software-e-dispositivos",
+   "topicTitle": "Hardware, software e dispositivos",
+   "discipline": "Informática",
+   "group": "Fundamentos",
+   "type": "Questões",
+   "durationSeconds": 6,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-gm3n",
+   "topicId": "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-windows-arquivos-pastas-e-atalhos",
+   "topicTitle": "Windows: arquivos, pastas e atalhos",
+   "discipline": "Informática",
+   "group": "Fundamentos",
+   "type": "Questões",
+   "durationSeconds": 4,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-gqlp",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-word-e-docs",
+   "topicTitle": "Word e Docs",
+   "discipline": "Informática",
+   "group": "Produtividade",
+   "type": "Questões",
+   "durationSeconds": 8,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-uhly",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-excel-e-planilhas-formulas-e-funcoes",
+   "topicTitle": "Excel e Planilhas: fórmulas e funções",
+   "discipline": "Informática",
+   "group": "Produtividade",
+   "type": "Questões",
+   "durationSeconds": 24,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-v1lu",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-powerpoint-e-apresentacoes",
+   "topicTitle": "PowerPoint e Apresentações",
+   "discipline": "Informática",
+   "group": "Produtividade",
+   "type": "Questões",
+   "durationSeconds": 4,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-oz9l",
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-e-mail-gmail-outlook-e-reunioes-virtuais",
+   "topicTitle": "E-mail (Gmail, Outlook) e reuniões virtuais",
+   "discipline": "Informática",
+   "group": "Comunicação e internet",
+   "type": "Questões",
+   "durationSeconds": 18,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-bqzw",
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-internet-intranet-navegadores-e-busca-avancada",
+   "topicTitle": "Internet, intranet, navegadores e busca avançada",
+   "discipline": "Informática",
+   "group": "Comunicação e internet",
+   "type": "Questões",
+   "durationSeconds": 27,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-xesl",
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-armazenamento-e-compartilhamento-em-nuvem",
+   "topicTitle": "Armazenamento e compartilhamento em nuvem",
+   "discipline": "Informática",
+   "group": "Comunicação e internet",
+   "type": "Questões",
+   "durationSeconds": 22,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-v7ux",
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-malware-phishing-e-engenharia-social",
+   "topicTitle": "Malware, phishing e engenharia social",
+   "discipline": "Informática",
+   "group": "Segurança e IA",
+   "type": "Questões",
+   "durationSeconds": 12,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-zdce",
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-protecao-antivirus-firewall-mfa-e-backup",
+   "topicTitle": "Proteção: antivírus, firewall, MFA e backup",
+   "discipline": "Informática",
+   "group": "Segurança e IA",
+   "type": "Questões",
+   "durationSeconds": 13,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-m9oh",
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-ia-generativa-e-uso-responsavel",
+   "topicTitle": "IA generativa e uso responsável",
+   "discipline": "Informática",
+   "group": "Segurança e IA",
+   "type": "Questões",
+   "durationSeconds": 13,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-ys42",
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-lgpd",
+   "topicTitle": "LGPD",
+   "discipline": "Informática",
+   "group": "Segurança e IA",
+   "type": "Questões",
+   "durationSeconds": 95,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261210192837-bsi1",
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-governo-digital-documentos-e-assinaturas-eletronicas",
+   "topicTitle": "Governo digital, documentos e assinaturas eletrônicas",
+   "discipline": "Informática",
+   "group": "Segurança e IA",
+   "type": "Questões",
+   "durationSeconds": 15,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00"
   }
  ],
  "questionSessions": [
@@ -3667,6 +3888,387 @@
      "answer": "A"
     }
    ]
+  },
+  {
+   "id": "q-20261210192837-u2yj",
+   "topicId": "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-hardware-software-e-dispositivos",
+   "discipline": "Informática",
+   "topicTitle": "Hardware, software e dispositivos",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 6,
+   "secondsPerQuestion": [
+    6
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 6,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-s3n8",
+   "topicId": "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-windows-arquivos-pastas-e-atalhos",
+   "discipline": "Informática",
+   "topicTitle": "Windows: arquivos, pastas e atalhos",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 4,
+   "secondsPerQuestion": [
+    4
+   ],
+   "perQuestion": [
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 4,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-pnnq",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-word-e-docs",
+   "discipline": "Informática",
+   "topicTitle": "Word e Docs",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 8,
+   "secondsPerQuestion": [
+    8
+   ],
+   "perQuestion": [
+    {
+     "n": 3,
+     "correct": false,
+     "seconds": 8,
+     "marked": "A",
+     "answer": "E"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-p7c1",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-excel-e-planilhas-formulas-e-funcoes",
+   "discipline": "Informática",
+   "topicTitle": "Excel e Planilhas: fórmulas e funções",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 24,
+   "secondsPerQuestion": [
+    24
+   ],
+   "perQuestion": [
+    {
+     "n": 4,
+     "correct": false,
+     "seconds": 24,
+     "marked": "B",
+     "answer": "E"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-d1m4",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-powerpoint-e-apresentacoes",
+   "discipline": "Informática",
+   "topicTitle": "PowerPoint e Apresentações",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 4,
+   "secondsPerQuestion": [
+    4
+   ],
+   "perQuestion": [
+    {
+     "n": 5,
+     "correct": false,
+     "seconds": 4,
+     "marked": "D",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-t4i6",
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-e-mail-gmail-outlook-e-reunioes-virtuais",
+   "discipline": "Informática",
+   "topicTitle": "E-mail (Gmail, Outlook) e reuniões virtuais",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 18,
+   "secondsPerQuestion": [
+    18
+   ],
+   "perQuestion": [
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 18,
+     "marked": "D",
+     "answer": "D",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-jauj",
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-internet-intranet-navegadores-e-busca-avancada",
+   "discipline": "Informática",
+   "topicTitle": "Internet, intranet, navegadores e busca avançada",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 27,
+   "secondsPerQuestion": [
+    27
+   ],
+   "perQuestion": [
+    {
+     "n": 7,
+     "correct": true,
+     "seconds": 27,
+     "marked": "B",
+     "answer": "B",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-1ubw",
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-armazenamento-e-compartilhamento-em-nuvem",
+   "discipline": "Informática",
+   "topicTitle": "Armazenamento e compartilhamento em nuvem",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 22,
+   "secondsPerQuestion": [
+    22
+   ],
+   "perQuestion": [
+    {
+     "n": 8,
+     "correct": true,
+     "seconds": 22,
+     "marked": "B",
+     "answer": "B",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-3inz",
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-malware-phishing-e-engenharia-social",
+   "discipline": "Informática",
+   "topicTitle": "Malware, phishing e engenharia social",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 12,
+   "secondsPerQuestion": [
+    12
+   ],
+   "perQuestion": [
+    {
+     "n": 9,
+     "correct": false,
+     "seconds": 12,
+     "marked": "B",
+     "answer": "A",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-bnzp",
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-protecao-antivirus-firewall-mfa-e-backup",
+   "discipline": "Informática",
+   "topicTitle": "Proteção: antivírus, firewall, MFA e backup",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 13,
+   "secondsPerQuestion": [
+    13
+   ],
+   "perQuestion": [
+    {
+     "n": 10,
+     "correct": true,
+     "seconds": 13,
+     "marked": "D",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-v3se",
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-ia-generativa-e-uso-responsavel",
+   "discipline": "Informática",
+   "topicTitle": "IA generativa e uso responsável",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 13,
+   "secondsPerQuestion": [
+    13
+   ],
+   "perQuestion": [
+    {
+     "n": 11,
+     "correct": true,
+     "seconds": 13,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-rl99",
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-lgpd",
+   "discipline": "Informática",
+   "topicTitle": "LGPD",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 95,
+   "secondsPerQuestion": [
+    95
+   ],
+   "perQuestion": [
+    {
+     "n": 12,
+     "correct": false,
+     "seconds": 95,
+     "marked": "B",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210192837-o741",
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-governo-digital-documentos-e-assinaturas-eletronicas",
+   "discipline": "Informática",
+   "topicTitle": "Governo digital, documentos e assinaturas eletrônicas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T19:28:37-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 15,
+   "secondsPerQuestion": [
+    15
+   ],
+   "perQuestion": [
+    {
+     "n": 13,
+     "correct": false,
+     "seconds": 15,
+     "marked": "B",
+     "answer": "E"
+    }
+   ]
   }
  ],
  "errors": [
@@ -4459,6 +5061,108 @@
    "answer": "A",
    "seconds": 21,
    "n": 14
+  },
+  {
+   "id": "e-20261210192837-n0lo",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-word-e-docs",
+   "title": "Word e Docs",
+   "reason": "Erro conceitual",
+   "note": "Q3",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210192837-pnnq",
+   "concept": "Atalhos do Word em português (Ctrl+B = Salvar)",
+   "reasoning": "Marcou 'Buscar'. PT-BR: Ctrl+B salvar, Ctrl+N negrito, Ctrl+I itálico, Ctrl+S sublinhado, Ctrl+L localizar.",
+   "tip": "B de 'Baixar' = salvar; N de Negrito.",
+   "marked": "A",
+   "answer": "E",
+   "seconds": 8,
+   "n": 3
+  },
+  {
+   "id": "e-20261210192837-h0wg",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-excel-e-planilhas-formulas-e-funcoes",
+   "title": "Excel e Planilhas: fórmulas e funções",
+   "reason": "Erro conceitual",
+   "note": "Q4",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210192837-p7c1",
+   "concept": "Referência absoluta ($) não muda ao copiar",
+   "reasoning": "Marcou =A3*$B$3. O $B$1 fica travado; só A1 vira A3.",
+   "tip": "$ = cadeado na linha/coluna.",
+   "marked": "B",
+   "answer": "E",
+   "seconds": 24,
+   "n": 4
+  },
+  {
+   "id": "e-20261210192837-9vh2",
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-powerpoint-e-apresentacoes",
+   "title": "PowerPoint e Apresentações",
+   "reason": "Erro conceitual",
+   "note": "Q5",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210192837-d1m4",
+   "concept": "PowerPoint: F5 do início, Shift+F5 do slide atual",
+   "reasoning": "Marcou F5 (que começa do primeiro slide).",
+   "tip": "Shift = 'a partir daqui'.",
+   "marked": "D",
+   "answer": "B",
+   "seconds": 4,
+   "n": 5
+  },
+  {
+   "id": "e-20261210192837-wy2i",
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-malware-phishing-e-engenharia-social",
+   "title": "Malware, phishing e engenharia social",
+   "reason": "Erro conceitual",
+   "note": "Q9: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210192837-3inz",
+   "concept": "Ransomware × phishing",
+   "reasoning": "Ransomware criptografa e pede resgate; phishing é golpe de página/mensagem falsa (não é malware).",
+   "tip": "Ransom = resgate.",
+   "marked": "B",
+   "answer": "A",
+   "seconds": 12,
+   "n": 9
+  },
+  {
+   "id": "e-20261210192837-yrar",
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-lgpd",
+   "title": "LGPD",
+   "reason": "Erro conceitual",
+   "note": "Q12",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210192837-rl99",
+   "concept": "LGPD: dado pessoal × dado pessoal sensível",
+   "reasoning": "Marcou nome completo (dado pessoal comum). Sensíveis: origem racial, religião, opinião política, sindicato, saúde, vida sexual, genético, biométrico.",
+   "tip": "Sensível = o que pode gerar discriminação.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 95,
+   "n": 12
+  },
+  {
+   "id": "e-20261210192837-h6ls",
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-governo-digital-documentos-e-assinaturas-eletronicas",
+   "title": "Governo digital, documentos e assinaturas eletrônicas",
+   "reason": "Erro conceitual",
+   "note": "Q13",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210192837-o741",
+   "concept": "Lei 14.063/2020: assinatura simples, avançada e qualificada",
+   "reasoning": "Certificado ICP-Brasil = qualificada. Marcou 'biométrica' (não é categoria da lei).",
+   "tip": "Três níveis: simples < avançada (gov.br) < qualificada (ICP-Brasil).",
+   "marked": "B",
+   "answer": "E",
+   "seconds": 15,
+   "n": 13
   }
  ],
  "simulations": [],
@@ -4589,6 +5293,27 @@
     "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-litoral-lencois-e-ecossistemas-costeiros",
     "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-infraestrutura-itaqui-carajas-norte-sul-e-alcantara",
     "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria"
+   ]
+  },
+  {
+   "id": "nota-20261210192837-h925",
+   "date": "2026-12-10",
+   "title": "Diagnóstico de Informática 1",
+   "text": "7/13 em 4:21 (3 acertos no chute: Cco, aspas na busca, SaaS). Prática ok: RAM, Win+L, MFA, IA responsável. Lacunas: atalhos do Office em português (Word Ctrl+B, Shift+F5), referência absoluta no Excel, LGPD (dado sensível), assinatura eletrônica (Lei 14.063) e tipos de malware. Respostas em 4-8 s em várias: 7ª lista do dia. Diagnóstico das 5 disciplinas concluído; falta a redação diagnóstica.",
+   "topicIds": [
+    "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-hardware-software-e-dispositivos",
+    "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-windows-arquivos-pastas-e-atalhos",
+    "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-word-e-docs",
+    "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-excel-e-planilhas-formulas-e-funcoes",
+    "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-powerpoint-e-apresentacoes",
+    "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-e-mail-gmail-outlook-e-reunioes-virtuais",
+    "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-internet-intranet-navegadores-e-busca-avancada",
+    "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-armazenamento-e-compartilhamento-em-nuvem",
+    "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-malware-phishing-e-engenharia-social",
+    "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-protecao-antivirus-firewall-mfa-e-backup",
+    "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-ia-generativa-e-uso-responsavel",
+    "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-lgpd",
+    "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-governo-digital-documentos-e-assinaturas-eletronicas"
    ]
   }
  ],
@@ -5095,6 +5820,84 @@
    "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria",
    "status": "estudando",
    "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-hardware-software-e-dispositivos",
+   "status": "revisando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-fundamentos-hardware-e-software-dispositivos-sistema-operacional-windows-arquivos-e-pastas-utilitarios-windows-arquivos-pastas-e-atalhos",
+   "status": "revisando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-word-e-docs",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-excel-e-planilhas-formulas-e-funcoes",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-produtividade-edicao-de-textos-planilhas-e-apresentacoes-microsoft-office-e-google-workspace-powerpoint-e-apresentacoes",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-e-mail-gmail-outlook-e-reunioes-virtuais",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-internet-intranet-navegadores-e-busca-avancada",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-comunicacao-e-internet-correio-eletronico-reunioes-virtuais-internet-e-intranet-navegadores-busca-avancada-nuvem-armazenamento-e-compartilhamento-em-nuvem",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-malware-phishing-e-engenharia-social",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-seguranca-da-informacao-ameacas-antivirus-firewall-senhas-mfa-e-backup-protecao-antivirus-firewall-mfa-e-backup",
+   "status": "revisando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-ia-generativa-e-uso-responsavel",
+   "status": "revisando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-lgpd",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-governo-digital-documentos-e-assinaturas-eletronicas",
+   "status": "estudando",
+   "date": "2026-12-10T19:28:37-03:00",
    "origin": "diagnostico"
   }
  ]
