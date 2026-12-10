@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T07:50:02-03:00",
+ "updatedAt": "2026-12-10T07:54:35-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -783,22 +783,32 @@
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-09T21:33:26-03:00",
+  "updatedAt": "2026-12-10T07:54:35-03:00",
   "items": [
    {
-    "title": "Diagnóstico de Português (texto e sintaxe)",
+    "title": "Diagnóstico de Matemática e Raciocínio Lógico",
     "kind": "diagnostico",
-    "why": "Maior lacuna provável e pesa também na redação."
+    "why": "Continuar o mapa dos Gerais; com sua formação em Matemática, a expectativa é marcar muita coisa como base sólida e achar só pontos de RL da FCC."
+   },
+   {
+    "title": "Diagnóstico de Física (por blocos)",
+    "kind": "diagnostico",
+    "why": "60 dos 80 pontos estão nos Específicos (peso 2); confirmar o que você já domina e achar os tópicos menos vistos."
+   },
+   {
+    "title": "Diagnóstico de Geografia e História do MA",
+    "kind": "diagnostico",
+    "why": "Conteúdo novo para você; medir o ponto de partida."
+   },
+   {
+    "title": "Diagnóstico de Informática",
+    "kind": "diagnostico",
+    "why": "Você usa na prática; ver como vai na parte teórica que a FCC cobra."
    },
    {
     "title": "Redação diagnóstica",
     "kind": "redacao",
-    "why": "Medir seu nível de escrita em cada critério da grade da FCC: o tema vale 7 dos 10 pontos."
-   },
-   {
-    "title": "Diagnóstico de Mecânica",
-    "kind": "diagnostico",
-    "why": "20 pontos em jogo; provavelmente dá para marcar quase tudo como dominado de uma vez."
+    "why": "Medir seu nível em cada critério da grade da FCC: o tema vale 7 dos 10 pontos."
    }
   ]
  },
