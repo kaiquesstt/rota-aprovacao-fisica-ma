@@ -187,7 +187,7 @@ def main():
     elif c == 'resolver':
         d = load(); n = 0
         for e in d['errors']:
-            if e['id'] in a[1:]: e['resolved'] = True; n += 1
+            if e['id'] in a[1:]: e['resolved'] = True; e['resolvedAt'] = now_iso()[:10]; n += 1
         save(d); print(f'{n} erro(s) resolvido(s)')
     elif c == 'unidades':
         f = norm(a[1]) if len(a) > 1 else ''

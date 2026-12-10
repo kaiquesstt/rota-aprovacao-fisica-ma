@@ -1,6 +1,6 @@
 // Prefixo próprio: o site do PA usa o mesmo domínio e não pode ter o cache apagado por este.
 const PREFIX = 'rota-fisica-ma-';
-const CACHE = PREFIX + '2.5.0';
+const CACHE = PREFIX + '3.0.0';
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(['./','./index.html','./manifest.webmanifest'])));
   self.skipWaiting();

@@ -4,7 +4,7 @@ import { STATUS_LABEL } from '../lib/status'
 
 // Cobertura em PONTOS (não em número de unidades): cada disciplina vale o que vale na prova
 const ORDER:TopicStatus[]=['dominado','revisando','estudando','nao_iniciado']
-const COLOR:Record<TopicStatus,string>={dominado:'#18a47c',revisando:'#4f9cf2',estudando:'#e9ad3e',nao_iniciado:'#d5dfe6'}
+const COLOR:Record<TopicStatus,string>={dominado:'#2f6b4f',revisando:'#4a6fa5',estudando:'#c98a1b',nao_iniciado:'#e2d9c4'}
 const f=(x:number)=>(Math.round(x*10)/10).toString().replace('.',',')
 export function StatusPoints({s}:{s:AppState}){
   const rows=disciplineReading(s),max=Math.max(...rows.map(r=>r.maxPts))

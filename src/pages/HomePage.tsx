@@ -1,71 +1,59 @@
-import { useState } from 'react'
-import { BarChart3, BookOpen, CheckCircle2, ClipboardCopy, Clock3, FileQuestion, Flame, NotebookPen, RotateCcw, Target, Trophy, Zap } from 'lucide-react'
-import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Line, Pie, PieChart, Tooltip, XAxis, YAxis } from 'recharts'
-import { MetricCard } from '../components/MetricCard'
-import { ChartBox } from '../components/ChartBox'
-import { CutPanel } from '../components/CutPanel'
+import { ClipboardCopy } from 'lucide-react'
 import { useAppStore } from '../store/useAppStore'
-import { INCIDENCE_LABEL, topics } from '../data/topics'
-import { overallAccuracy } from '../lib/analytics'
-import { gainRanking, pointsPace } from '../lib/analytics'
-import { currentPhase } from '../data/phases'
-import { today, daysBetween } from '../lib/date'
-import { gradeEstimate, securedPoints, wilson, achievementData, daysToExam, disciplineStats, readinessInfo, recentActivity, statusCounts, streak, totalQuestions, totalStudySeconds, weightedCoverage, dailySeries, xpInfo } from '../lib/analytics'
-import { fmtDate, fmtDuration } from '../lib/date'
+import { gainRanking, pointsPace, sinceLast, activeDays, activityWindow, achievementData, daysToExam, EXAM_DATE_LABEL } from '../lib/analytics'
+import { PHASES, currentPhase } from '../data/phases'
+import { today, daysBetween, fmtDate } from '../lib/date'
 import { askTutor } from '../lib/tutor'
-const KIND:Record<string,string>={diagnostico:'Diagnóstico',estudo:'Estudo',revisao:'Revisão',redacao:'Redação',simulado:'Simulado','prova-fcc':'Prova FCC'}
-const fmt=(x:number)=>x.toFixed(1).replace('.',',')
 import type { PageId } from '../types'
-import { Est, ciTip } from '../components/Est'
-import { StatusPoints } from '../components/StatusPoints'
-import { LossPanel } from './PerformancePage'
 
+const KIND:Record<string,string>={diagnostico:'Diagnóstico',estudo:'Estudo',revisao:'Revisão',redacao:'Redação',simulado:'Simulado','prova-fcc':'Prova FCC'}
+const f1=(x:number)=>x.toFixed(1).replace('.',',')
+const WEEKDAY=new Date().toLocaleDateString('pt-BR',{weekday:'long'}).toUpperCase()
+
+// Hoje: uma tela só. O que fazer (plano do tutor), onde estou (pontos) e o que melhorou (desde a última vez).
 export function HomePage({go}:{go:(p:PageId)=>void}){
-  const s=useAppStore(x=>x.data),phase=currentPhase(today()),plan=s.plan,top=gainRanking(s,1,1)[0],pts=pointsPace(s),note=[...s.tutorNotes].sort((a,b)=>b.date.localeCompare(a.date))[0]
-  const est=gradeEstimate(s),qTotal=totalQuestions(s),openErr=s.errors.filter(e=>!e.resolved).length,series=dailySeries(s,15),status=statusCounts(s),xp=xpInfo(s),disc=disciplineStats(s).filter(x=>x.totalTopics>0),recent=recentActivity(s),achievements=achievementData(s)
-  const [showAllAchievements,setShowAllAchievements]=useState(false)
-  const unlocked=achievements.filter(a=>a.done).length
-  const statusData=[{name:'Dominado',value:status.dominado,color:'#18a47c'},{name:'Em consolidação',value:status.revisando,color:'#4f9cf2'},{name:'Lacuna',value:status.estudando,color:'#e9ad3e'},{name:'Não visto',value:status.nao_iniciado,color:'#c8d5df'}]
-  return <div className="home-grid">
-    <section className="home-main">
-      <div className="page-heading"><div><span className="eyebrow">COMANDO DE ESTUDO</span><h1>Seu centro de controle para a aprovação em Física.</h1></div><div className="quote">“Disciplina hoje. Aprovação amanhã.”</div></div>
-      <div className="today-row">
-        <article className="today-hero"><span className="eyebrow light">FASE ATUAL • {phase.name.toUpperCase()}</span><h2>{phase.name}</h2><p>{phase.goal}</p><p className="phase-redacao"><b>Redação:</b> {phase.redacao}</p><div className="mountain-art"><span></span><span></span><span></span></div><small>{Math.max(0,daysBetween(today(),phase.end))} dias nesta fase • {daysToExam()} até a prova</small></article>
-        <article className="next-action tutor-plan"><div className="next-head"><div className="round-icon"><Zap size={21}/></div><div><span className="eyebrow">{plan?'PLANO DO TUTOR':'SUGESTÃO DO MODELO'}</span><h2>{plan?'Próximas sessões':(top?.t.title||'Escolher um conteúdo')}</h2></div></div>
-          {plan?<ol className="plan-list">{plan.items.map((it,i)=><li key={i}><span className={`plan-kind k-${it.kind}`}>{KIND[it.kind]}</span><b>{it.title}</b><small>{it.why}</small></li>)}</ol>
-          :top?<p className="next-why">{top.t.discipline} • {top.t.group}. Ganho esperado: {fmt(top.weight)} pt × {Math.round((1-top.mastery)*100)}% a dominar = <b>{fmt(top.gain)} pt</b>. Na primeira sessão, o tutor monta o plano a partir do diagnóstico.</p>:null}
-          <button className="cta" onClick={()=>askTutor(plan?`Tutor, vamos para a próxima sessão do plano: ${plan.items[0]?.title}.`:`Tutor, quero começar${top?`: ${top.t.title}`:''}.`)}><ClipboardCopy size={17}/> Pedir ao tutor</button></article>
-      </div>
-      <div className="quick-actions">
-        <button onClick={()=>go('performance')}><FileQuestion/><span><b>Questões</b><small>Blocos e tempo por questão</small></span></button>
-        <button onClick={()=>go('history')}><NotebookPen/><span><b>Diário</b><small>Sessões e notas do tutor</small></span></button>
-        <button onClick={()=>go('errors')}><RotateCcw/><span><b>Erros</b><small>{openErr} em aberto para retomar</small></span></button>
-        <button onClick={()=>go('performance')}><BarChart3/><span><b>Desempenho</b><small>Veja sua evolução gráfica</small></span></button>
-      </div>
-      <div className="metric-row">
-        <MetricCard label="Nota estimada" value={est?<Est tip={`Faixa provável: ${est.lo.toFixed(1).replace('.',',')} a ${est.hi.toFixed(1).replace('.',',')} (95%).`}>{est.value.toFixed(1).replace('.',',')}</Est>:'—'} sub={est?'prova objetiva • mínimo 6':'medir as duas partes'} icon={<Target size={20}/>}/>
-        <MetricCard label="Pontos garantidos" value={securedPoints(s).toFixed(1).replace('.',',')} sub="de 80 na objetiva" icon={<BookOpen size={20}/>}/>
-        <MetricCard label="Acertos" value={qTotal?<Est tip={ciTip(wilson(s.questionSessions.reduce((a,q)=>a+q.correct,0),qTotal),qTotal)}>{overallAccuracy(s)}%</Est>:'—'} sub={qTotal?'nas questões registradas':'nenhuma questão registrada'} icon={<CheckCircle2 size={20}/>}/>
-        <MetricCard label="Questões" value={totalQuestions(s)} sub="volume acumulado" icon={<FileQuestion size={20}/>}/>
-        <MetricCard label="Estudo" value={fmtDuration(totalStudySeconds(s))} sub="tempo acumulado" icon={<Clock3 size={20}/>}/>
-        <MetricCard label="Sequência" value={`${streak(s)} dias`} sub="consistência recente" icon={<Flame size={20}/>}/>
-      </div>
-      <CutPanel s={s}/>
-      <article className="panel achievements-panel"><div className="panel-title"><div><span className="eyebrow">CONQUISTAS</span><h3>Marcos da sua preparação</h3><p className="achievement-summary-copy">{unlocked} de {achievements.length} conquistas desbloqueadas</p></div><button className="text-btn" onClick={()=>setShowAllAchievements(v=>!v)}>{showAllAchievements?'Mostrar menos':'Ver todas'} →</button></div><div className="achievement-overall"><span style={{width:`${Math.round(unlocked/achievements.length*100)}%`}}></span></div><div className="achievement-grid">{achievements.slice(0,showAllAchievements?achievements.length:6).map(a=><div className={`achievement-card ${a.done?'unlocked':'locked'}`} key={a.id}><div className="achievement-icon">{a.icon}</div><div className="achievement-copy"><strong>{a.title}</strong><small>{a.desc}</small><div className="achievement-meta"><span>{a.done?'Concluída':'Em progresso'}</span><b>{a.currentLabel} / {a.targetLabel}</b></div><div className="achievement-progress"><i style={{width:`${a.done?100:a.pct}%`}}></i></div></div></div>)}</div></article>
-      <div className="dashboard-grid two">
-        <LossPanel s={s}/>
-        <article className="panel"><div className="panel-title"><div><span className="eyebrow">COBERTURA EM PONTOS</span><h3>Status das unidades, pesado pela prova</h3></div><button className="text-btn" onClick={()=>go('performance')}>Ver detalhes →</button></div><StatusPoints s={s}/></article>
-      </div>
-      <div className="dashboard-grid two">
-        <article className="panel journey"><div className="panel-title"><div><span className="eyebrow">SUA JORNADA</span><h3>Nível {xp.level}</h3></div><Trophy size={22}/></div><strong>{xp.xp.toLocaleString('pt-BR')} XP</strong><div className="xpbar"><span style={{width:`${Math.round(xp.current/xp.next*100)}%`}}></span></div><small>{xp.next-xp.current} XP para o próximo nível</small><div className="journey-badges"><div><Flame/> {streak(s)} dias</div><div><FileQuestion/> {totalQuestions(s)} questões</div><div><CheckCircle2/> {status.dominado} dominados</div></div></article>
-        <article className="panel recent"><span className="eyebrow">ATIVIDADE RECENTE</span><h3>Últimos registros</h3>{recent.slice(0,5).map((a,i)=><div className="activity" key={i}><div className="activity-dot"></div><div><b>{a.title}</b><small>{a.kind} • {a.detail}</small></div></div>)}{!recent.length&&<p className="muted">Seus primeiros registros aparecerão aqui.</p>}</article>
-      </div>
-    </section>
-    <aside className="right-rail">
-      <article className="rail-card dark pace-rail"><div className="rail-title"><CalendarIcon/> <b>Pontos garantidos</b></div><div className="pace-big"><strong>{fmt(pts.now)}</strong><span>de 80 pontos ponderados da prova objetiva (precisa de 48 para a nota 6)</span></div><div className={`pace-status ${pts.projected>=48?'ok':'behind'}`}>{pts.perWeek>0?`+${fmt(pts.perWeek)} pt/semana nas últimas 4 semanas • projeção ${fmt(pts.projected)}`:'O ritmo aparece com 2 semanas de histórico'}</div><button onClick={()=>go('plan')}>Ver ritmo completo →</button></article>
-      <article className="rail-card tutor-note"><span className="eyebrow">NOTA DO TUTOR</span>{note?<><h3>{note.title}</h3><small>{fmtDate(note.date)}</small><p>{note.text}</p><button className="text-btn" onClick={()=>go('history')}>Ver diário →</button></>:<p className="muted">As observações do tutor depois de cada sessão aparecem aqui.</p>}</article>
-      <article className="rail-card"><span className="eyebrow">RESUMO</span><h3>{status.dominado} de {topics.length} unidades dominadas</h3><p>{topics.length-status.dominado} unidades por dominar e {openErr} erro(s) em aberto.</p><button className="secondary" onClick={()=>go('performance')}>Abrir desempenho</button></article>
-    </aside>
+  const s=useAppStore(x=>x.data),phase=currentPhase(today()),plan=s.plan,top=gainRanking(s,1,1)[0],pts=pointsPace(s)
+  const note=[...s.tutorNotes].sort((a,b)=>b.date.localeCompare(a.date))[0]
+  const since=sinceLast(s),act=activeDays(s),win=activityWindow(s)
+  const next=achievementData(s).filter(a=>!a.done).sort((a,b)=>b.pct-a.pct)[0]
+  const entry=new Set([...s.questionSessions.map(q=>q.date),...s.discursives.map(d=>d.date),...s.tutorNotes.map(n=>n.date)]).size+1
+  const phaseIdx=PHASES.findIndex(p=>p.id===phase.id)
+  const [first,...rest]=phase.name.split(' ')
+  return <div className="nb-home">
+    <header className="nb-head">
+      <div><span className="mono">{WEEKDAY} · {fmtDate(today()).replace(/\//g,'.')} · ENTRADA Nº {entry}</span>
+        <h1>Fase {phaseIdx+1}, <em>{(first+' '+rest.join(' ')).trim().toLowerCase()}.</em></h1>
+        <p>{phase.goal}</p></div>
+      <div className="stamp"><b>{daysToExam()}</b> dias · prova {EXAM_DATE_LABEL.slice(0,5)}</div>
+    </header>
+    <div className="nb-grid">
+      <section className="nb-card">
+        <span className="mono">PROTOCOLO DO DIA</span><h3>{plan?'Próximas sessões':'Por onde começar'}</h3>
+        <div className="nb-phases">{PHASES.map((p,i)=><div key={p.id} className={i===phaseIdx?'on':i<phaseIdx?'done':''}>{String(i+1).padStart(2,'0')} {p.name.toUpperCase()}</div>)}</div>
+        {plan?<div className="nb-tasks">{plan.items.map((it,i)=><div className="nb-task" key={i}><i></i><div><span className={`k k-${it.kind}`}>{KIND[it.kind]}</span><b>{it.title}</b><small>{it.why}</small></div></div>)}</div>
+          :top?<p className="nb-why">{top.t.title} ({top.t.discipline}): ganho esperado de <b>{f1(top.gain)} pt</b>. Na primeira sessão, o tutor monta o plano a partir do diagnóstico.</p>:null}
+        <div className="nb-red"><span className="mono">REDAÇÃO NESTA FASE</span><p>{phase.redacao}</p></div>
+        <button className="nb-btn" onClick={()=>askTutor(plan?`Tutor, vamos para a próxima sessão do plano: ${plan.items[0]?.title}.`:`Tutor, quero começar${top?`: ${top.t.title}`:''}.`)}><ClipboardCopy size={16}/> Pedir ao tutor</button>
+      </section>
+      <section className="nb-card">
+        <span className="mono">MEDIÇÃO</span><h3>Pontos garantidos</h3>
+        <div className="nb-big">{f1(pts.now)}<small> / 80</small></div>
+        <div className="nb-ruler" role="img" aria-label={`${f1(pts.now)} de 80; 48 equivale à nota 6`}><span style={{width:`${pts.now/80*100}%`}}></span><i style={{left:`${48/80*100}%`}}></i></div>
+        <span className="mono small">- - - linha tracejada: 48 pts = nota 6{pts.perWeek>0?` · ritmo +${f1(pts.perWeek)}/sem`:''}</span>
+        <h3 className="mt">Desde a última vez</h3>
+        {since.items.length?<><span className="mono small">EM {fmtDate(since.date!)}</span><div className="nb-since">{since.items.map((x,i)=><div key={i}><span>{x.label}</span><b className={x.good?'':'neutral'}>{x.value}</b></div>)}</div></>
+          :<p className="nb-empty">Depois da primeira sessão, aqui aparece o que mudou: acertos, unidades que avançaram, erros resolvidos e pontos.</p>}
+        <button className="nb-link" onClick={()=>go('performance')}>Ver desempenho →</button>
+      </section>
+      <section className="nb-card">
+        <span className="mono">OBSERVAÇÃO DO TUTOR</span><h3>Nota</h3>
+        {note?<><p className="nb-note">“{note.text}”</p><span className="mono small">{note.title} · {fmtDate(note.date)}</span></>:<p className="nb-empty">As observações do tutor depois de cada sessão aparecem aqui.</p>}
+        <h3 className="mt">Constância</h3>
+        <span className="mono small">{act} DIA{act===1?'':'S'} EM 4 SEMANAS</span>
+        <div className="nb-dots">{win.map(d=><i key={d.date} className={`${d.on?'on':''} ${d.date===today()?'today':''}`} title={fmtDate(d.date)}></i>)}</div>
+        {next&&<div className="nb-next"><span className="mono small">PRÓXIMO MARCO</span><div><span className="ic">{next.icon}</span><div><b>{next.title}</b><small>{next.desc}</small><div className="nb-mini"><span style={{width:`${next.pct}%`}}></span></div></div></div><button className="nb-link" onClick={()=>go('plan')}>Todos os marcos →</button></div>}
+        <span className="mono small faint">{Math.max(0,daysBetween(today(),phase.end))} dias nesta fase</span>
+      </section>
+    </div>
   </div>
 }
-function CalendarIcon(){return <Clock3 size={18}/>}

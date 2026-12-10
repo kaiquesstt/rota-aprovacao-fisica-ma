@@ -34,9 +34,9 @@ export function AchievementCelebration({achievement,onClose}:{achievement:Achiev
       <div className="celebration-icon">{achievement.icon}</div>
       <h2>{achievement.title}</h2>
       <p>{achievement.desc}</p>
-      <div className="celebration-badge">+ marco na sua jornada</div>
+      <div className="celebration-badge">+50 XP · marco registrado no caderno</div>
       <strong>Parabéns, Kaique!</strong>
-      <span>Seu progresso está ficando cada vez mais consistente.</span>
+      <span>Mais um passo comprovado em direção a 04/04.</span>
     </div>
   </div>
 }

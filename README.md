@@ -56,3 +56,9 @@ Formato do diário: `docs/DIARIO.md`.
 - Cobertura sempre em pontos de 80; barra empilhada por disciplina em pontos no lugar da pizza por unidades.
 - Filtro por origem (estudo, diagnóstico, provas FCC reais), acerto nos chutes e evolução semanal com média móvel.
 - "Onde perco pontos": acerto × peso de cada disciplina na prova.
+
+## v3.0 (motivação e interface)
+- Visual novo "Caderno de laboratório": papel quadriculado, tinta, acento laranja-queimado, Fraunces/IBM Plex (fontes locais, funcionam offline). Camada em src/theme-caderno.css.
+- Hoje em uma tela: protocolo do dia (plano do tutor e fases), pontos garantidos em régua, "Desde a última vez" (o que mudou de fato), nota do tutor, constância (dias em 4 semanas, sem sequência que zera) e próximo marco.
+- Marcos reais (diagnósticos, redações, prova FCC real, erros resolvidos, pontos garantidos) em Ritmo; XP discreto na barra lateral, calculado pelo que foi feito; comemoração mantida.
+- `diario.py resolver` grava resolvedAt.

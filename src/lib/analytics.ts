@@ -104,43 +104,66 @@ export const recentActivity=(s:AppState)=>[
 
 export type AchievementInfo={id:string;icon:string;title:string;desc:string;current:number;target:number;suffix?:string;done:boolean;pct:number;currentLabel:string;targetLabel:string}
 export function achievementData(s:AppState):AchievementInfo[]{
-  const totalQ=totalQuestions(s)
-  const timeHours=Math.round(totalStudySeconds(s)/360)/10
-  const counts=statusCounts(s)
-  const studying=topics.filter(t=>['estudando','revisando'].includes(getProgress(s,t.id).status)).length
-  const phys=s.questionSessions.filter(q=>q.discipline==='Física')
-  const physTot=phys.reduce((a,b)=>a+b.total,0),physCor=phys.reduce((a,b)=>a+b.correct,0),physAcc=physTot?Math.round(physCor/physTot*100):0
-  const magnetIds=new Set(topics.filter(t=>t.group==='Eletricidade'||t.group==='Magnetismo e Eletromagnetismo').map(t=>t.id))
-  const magnetQ=s.questionSessions.filter(q=>magnetIds.has(q.topicId)).reduce((a,b)=>a+b.total,0)
-  const simBest=Math.max(0,...s.simulations.map(x=>x.percent||0))
-  const imported=s.questionSessions.filter(q=>q.importId).length
-  const grade=objectiveGrade(partStats(s)),weightedPct=grade===null?0:Math.round(grade*10)
-  const discScored=s.discursives.filter(d=>d.score!==null&&d.kind!=='microtreino')
-  const discBest=Math.max(0,...discScored.map(d=>Math.round((d.score as number)/d.maxScore*100)))
-  const physItems=new Set(topics.filter(t=>t.discipline==='Física').map(t=>t.officialItem))
-  const physItemsDone=[...physItems].filter(item=>topics.filter(t=>t.officialItem===item&&t.discipline==='Física').every(t=>getProgress(s,t.id).status==='dominado')).length
+  const totalQ=totalQuestions(s),resolved=s.errors.filter(e=>e.resolved).length,pts=securedPoints(s)
+  const full=s.discursives.filter(d=>d.kind!=='microtreino'),micro=s.discursives.length-full.length
+  const diagDone=(d:string)=>s.questionSessions.some(q=>q.discipline===d&&q.origin==='diagnostico')?1:0
+  const fcc=s.questionSessions.filter(q=>/prova real/i.test(q.bank||'')).length
+  const D:Array<[string,string]>=[['Física','⚛️'],['Língua Portuguesa','📖'],['Matemática e Raciocínio Lógico','🧮'],['Geografia e História do MA','🗺️'],['Informática','💻']]
   const list=[
-    {id:'import1',icon:'📥',title:'Primeira lista',desc:'Importar o relatório de uma lista de questões',current:imported,target:1},
-    {id:'import20',icon:'🗂️',title:'Vinte listas',desc:'Importar 20 relatórios de listas',current:imported,target:20},
-    {id:'q100',icon:'🏅',title:'Primeiras 100',desc:'Resolver 100 questões',current:totalQ,target:100},
-    {id:'q500',icon:'🎖️',title:'Meio milhar',desc:'Resolver 500 questões',current:totalQ,target:500},
-    {id:'tempo20',icon:'🕒',title:'Carga de estudo',desc:'Acumular 20 horas de estudo',current:timeHours,target:20,suffix:' h'},
-    {id:'tempo60',icon:'⏳',title:'Maratona',desc:'Acumular 60 horas de estudo',current:timeHours,target:60,suffix:' h'},
-    {id:'streak7',icon:'🔥',title:'Uma semana seguida',desc:'Estudar 7 dias seguidos',current:streak(s),target:7,suffix:' dias'},
-    {id:'streak21',icon:'⚡',title:'Três semanas seguidas',desc:'Estudar 21 dias seguidos',current:streak(s),target:21,suffix:' dias'},
-    {id:'dom10',icon:'📘',title:'Dez unidades',desc:'Dominar 10 unidades do edital',current:counts.dominado,target:10},
-    {id:'dom50',icon:'📚',title:'Cinquenta unidades',desc:'Dominar 50 unidades do edital',current:counts.dominado,target:50},
-    {id:'em_andamento',icon:'🧭',title:'Motor ligado',desc:'Ter 5 unidades em andamento',current:studying,target:5},
-    {id:'item_fisica',icon:'🧩',title:'Item completo',desc:'Dominar todas as unidades de 5 itens de Física do edital',current:physItemsDone,target:5},
-    {id:'fisica75',icon:'⚛️',title:'Física em alta',desc:'Atingir 75% em 100+ questões de Física',current:physAcc,target:75,extra:physTot>=100},
-    {id:'magneto',icon:'🧲',title:'Magneto',desc:'Resolver 100 questões de Eletricidade e Magnetismo',current:magnetQ,target:100},
-    {id:'corte',icon:'🛡️',title:'Acima do corte',desc:'Média ponderada (Gerais ×1, Específicos ×2) de 60% ou mais',current:weightedPct,target:60,suffix:'%'},
-    {id:'disc1',icon:'✍️',title:'Primeira redação',desc:'Registrar uma redação com nota',current:discScored.length,target:1},
-    {id:'disc80',icon:'🖋️',title:'Redação forte',desc:'Tirar 8 ou mais em uma redação',current:discBest,target:80,suffix:'%'},
-    {id:'edital50',icon:'🗺️',title:'Edital 50',desc:'Alcançar 50% de cobertura ponderada',current:weightedCoverage(s),target:50,suffix:'%'},
-    {id:'sim70',icon:'📝',title:'Simulado consistente',desc:'Alcançar 70% no melhor simulado',current:simBest,target:70,suffix:'%'},
-  ] as Array<{id:string;icon:string;title:string;desc:string;current:number;target:number;suffix?:string;extra?:boolean}>
-  return list.map(a=>{const raw=Number.isFinite(a.current)?a.current:0;const done=raw>=a.target&&(a.extra===undefined||a.extra);const pct=Math.max(0,Math.min(100,Math.round(raw/a.target*100)));return {...a,done,pct,currentLabel:`${raw}${a.suffix||''}`,targetLabel:`${a.target}${a.suffix||''}`}})
+    ...D.map(([d,icon])=>({id:`diag-${d}`,icon,title:`Diagnóstico: ${d}`,desc:`Fazer a lista diagnóstica de ${d}`,current:diagDone(d),target:1})),
+    {id:'red1',icon:'✍️',title:'Primeira redação',desc:'Escrever a redação diagnóstica',current:full.length,target:1},
+    {id:'redmao',icon:'🖋️',title:'À mão',desc:'Escrever uma redação à mão, como na prova',current:full.filter(d=>d.mode==='manuscrita').length,target:1},
+    {id:'red6',icon:'📜',title:'Redação acima do mínimo',desc:'Tirar 6 ou mais numa redação',current:full.some(d=>(d.score??0)>=6)?1:0,target:1},
+    {id:'micro5',icon:'🧪',title:'Cinco microtreinos',desc:'Fazer 5 microtreinos de redação',current:micro,target:5},
+    {id:'fcc1',icon:'🎯',title:'Prova real',desc:'Resolver um bloco de prova real da FCC',current:fcc,target:1},
+    {id:'q100',icon:'🏅',title:'Cem questões',desc:'Resolver 100 questões',current:totalQ,target:100},
+    {id:'q300',icon:'🎖️',title:'Trezentas questões',desc:'Resolver 300 questões',current:totalQ,target:300},
+    {id:'err10',icon:'🔧',title:'Dez erros resolvidos',desc:'Retomar e acertar 10 erros do caderno',current:resolved,target:10},
+    {id:'err30',icon:'🛠️',title:'Trinta erros resolvidos',desc:'Retomar e acertar 30 erros do caderno',current:resolved,target:30},
+    ...[10,20,30,40].map(n=>({id:`pts${n}`,icon:'📐',title:`${n} pontos garantidos`,desc:`Chegar a ${n} dos 80 pontos da objetiva`,current:Math.floor(pts*10)/10,target:n})),
+    {id:'pts48',icon:'🛡️',title:'Nota 6 no mapa',desc:'Chegar a 48 pontos garantidos (equivale à nota 6)',current:Math.floor(pts*10)/10,target:48},
+    {id:'ativo20',icon:'📅',title:'Mês constante',desc:'Estudar em 20 dias de uma janela de 4 semanas',current:activeDays(s),target:20},
+    {id:'sim1',icon:'📝',title:'Primeiro simulado',desc:'Fazer um simulado completo',current:s.simulations.length,target:1},
+  ] as Array<{id:string;icon:string;title:string;desc:string;current:number;target:number;suffix?:string}>
+  return list.map(a=>{const raw=Number.isFinite(a.current)?a.current:0;const done=raw>=a.target;const pct=Math.max(0,Math.min(100,Math.round(raw/a.target*100)));return {...a,done,pct,currentLabel:`${String(raw).replace('.',',')}${a.suffix||''}`,targetLabel:`${a.target}${a.suffix||''}`}})
+}
+// Dias com estudo nas últimas n semanas (sem "sequência" que zera: constância sem culpa)
+export function activityDates(s:AppState){return new Set([...s.sessions.map(x=>x.date),...s.questionSessions.map(x=>x.date),...s.discursives.map(x=>x.date)])}
+export function activeDays(s:AppState,days=28){const set=activityDates(s),start=addDays(today(),-(days-1));return [...set].filter(d=>d>=start&&d<=today()).length}
+export function activityWindow(s:AppState,days=28){const set=activityDates(s),start=addDays(today(),-(days-1));return Array.from({length:days},(_,i)=>{const d=addDays(start,i);return {date:d,on:set.has(d)}})}
+// XP discreto: soma de coisas reais feitas
+export function xpReal(s:AppState){
+  const full=s.discursives.filter(d=>d.kind!=='microtreino').length,micro=s.discursives.length-full
+  const xp=totalQuestions(s)*2+s.errors.filter(e=>e.resolved).length*15+full*40+micro*15+achievementData(s).filter(a=>a.done).length*50
+  return {xp,level:Math.floor(xp/500)+1,current:xp%500,next:500}
+}
+// "Desde a última vez": o que mudou no último dia com registros, comparado ao que havia antes
+export type Since={label:string;value:string;good:boolean}
+export function sinceLast(s:AppState):{date:string|null;items:Since[]}{
+  const last=[...activityDates(s),...s.statusLog.map(e=>e.date.slice(0,10))].sort().at(-1)||null
+  if(!last)return {date:null,items:[]}
+  const items:Since[]=[],f1=(x:number)=>x.toFixed(1).replace('.',',')
+  // acerto por unidade praticada no dia: acumulado antes × bloco do dia
+  const day=s.questionSessions.filter(q=>q.date===last)
+  for(const id of [...new Set(day.map(q=>q.topicId))]){
+    const t=topics.find(x=>x.id===id),before=s.questionSessions.filter(q=>q.topicId===id&&q.date<last),now=day.filter(q=>q.topicId===id)
+    const bn=before.reduce((a,q)=>a+q.total,0),bc=before.reduce((a,q)=>a+q.correct,0),nn=now.reduce((a,q)=>a+q.total,0),nc=now.reduce((a,q)=>a+q.correct,0)
+    const pNow=Math.round(nc/nn*100)
+    items.push(bn?{label:t?.title||'Unidade',value:`${Math.round(bc/bn*100)}% → ${pNow}%`,good:pNow>=Math.round(bc/bn*100)}:{label:t?.title||'Unidade',value:`${nc}/${nn} na primeira lista`,good:true})
+  }
+  // status que mudaram no dia
+  const lastSt=new Map<string,typeof s.statusLog[number]>();for(const e of s.statusLog.filter(e=>e.date.slice(0,10)===last))lastSt.set(e.topicId,e)
+  for(const e of lastSt.values()){const t=topics.find(x=>x.id===e.topicId);if(t)items.push({label:t.title,value:({dominado:'Dominado',revisando:'Em consolidação',estudando:'Lacuna',nao_iniciado:'Não visto'} as Record<string,string>)[e.status],good:e.status!=='estudando'})}
+  const res=s.errors.filter(e=>e.resolved&&e.resolvedAt===last).length
+  if(res)items.push({label:'Erros resolvidos',value:String(res),good:true})
+  // redação: critérios que subiram em relação à anterior
+  const reds=s.discursives.filter(d=>d.kind!=='microtreino'&&d.criteria).sort((a,b)=>a.date.localeCompare(b.date)),lr=reds.at(-1),pr=reds.at(-2)
+  if(lr&&pr&&lr.date===last)for(const [k,v] of Object.entries(lr.criteria!)){const pv=pr.criteria?.[k as keyof typeof pr.criteria];if(pv!==undefined&&v-pv>=.2)items.push({label:`Redação: ${k==='recorte'?'recorte':k==='interpretacao'?'leitura crítica':k==='progressao'?'progressão':k}`,value:`+${f1(v-pv)}`,good:true})}
+  // pontos garantidos: antes do dia × agora
+  const at=(d:string)=>{const st=new Map<string,TopicStatus>();for(const e of [...s.statusLog].sort((a,b)=>a.date.localeCompare(b.date)))if(e.date.slice(0,10)<=d)st.set(e.topicId,e.status);let p=0;for(const [id,x] of st){const t=topics.find(t=>t.id===id);if(t)p+=topicWeight(t)*MASTERY[x]}return p}
+  const dp=at(last)-at(addDays(last,-1))
+  if(Math.abs(dp)>=.1)items.unshift({label:'Pontos garantidos',value:`${dp>0?'+':''}${f1(dp)}`,good:dp>0})
+  return {date:last,items:items.slice(0,6)}
 }
 
 // ---------- Itens do edital (nível intermediário do mapa) ----------
