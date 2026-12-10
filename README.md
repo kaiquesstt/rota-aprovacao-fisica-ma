@@ -8,15 +8,21 @@ Plataforma de estudos para o concurso de **Professor de Física da SEDUC-MA** (E
 - **Redação** no lugar da discursiva de Física: 20 a 30 linhas, nota de 0 a 10, mínimo 6,00; até 7 linhas é nota zero. O botão "Copiar para correção" monta o pedido com a grade da FCC (item 10.4).
 - **Prioridade**: Física pesa 2; Português recebe um extra por também decidir a redação.
 - **Metas padrão** para ~30 min por dia.
-- **Dados separados** da versão PA: chave, banco IndexedDB e cache do service worker próprios, mesmo estando no mesmo domínio.
+- **Dados separados** da versão PA: chaves de navegador e cache do service worker próprios, mesmo estando no mesmo domínio.
 
 A divisão das 20 questões de Gerais entre as disciplinas não está no edital; o app usa uma estimativa (8 LP, 4 Mat/RL, 4 Geo/Hist MA, 4 Informática).
 
 ## Arquitetura
-React + TypeScript + Vite, Zustand, Dexie/IndexedDB, Recharts, Lucide, PWA. Publicado no GitHub Pages pelo workflow `.github/workflows/deploy.yml` (Settings → Pages → Source: GitHub Actions). `vite.config.ts` usa `base: '/rota-aprovacao-fisica-ma/'`.
+React + TypeScript + Vite, Zustand, Recharts, Lucide, PWA. Publicado no GitHub Pages pelo workflow `.github/workflows/deploy.yml` (Settings → Pages → Source: GitHub Actions). `vite.config.ts` usa `base: '/rota-aprovacao-fisica-ma/'`.
 
-Formato do código de relatório das listas: `docs/FORMATO-RELATORIO.md`.
+Formato do diário: `docs/DIARIO.md`.
 
 ## v1.1.0
 - **Código de fechamento**: o ROTA1 pode trazer o status da unidade, cada erro com a causa e a origem das questões; também aceita várias unidades de uma vez (`items`). Formato em `docs/FORMATO-RELATORIO.md`.
 - **Para revisar** (aba Ritmo): unidades dominadas sem contato há 10 dias ou mais, para montar listas de revisão misturada.
+
+## v2.0.0 — Diário do tutor
+- O site virou **painel só de leitura**: os dados vêm de `public/diario.json`, que o tutor atualiza no repositório (ver `docs/DIARIO.md` e `tools/diario.py`). Os mesmos dados em qualquer computador, sem backup manual.
+- **Nota do tutor** na aba Hoje e **Diário** (no lugar de Histórico) com a linha do tempo das sessões e observações.
+- Botões "Pedir ao tutor" copiam um pedido pronto para a conversa.
+- Removidos: cronômetro/Estudar, formulários de registro, importação ROTA1, backup/exportação, Dexie, campos herdados (flashcards, fórmulas, revisões, diagnóstico vazio).

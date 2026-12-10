@@ -215,3 +215,10 @@ textarea{font:inherit}
 .review-list{display:grid;gap:8px}
 .review-row{display:flex;justify-content:space-between;align-items:center;gap:10px;padding:8px 0;border-bottom:1px solid var(--line,#e3ebf3)}
 .review-row small{display:block;opacity:.7}
+/* MA 2.0: diário e notas do tutor */
+.tutor-note h3{margin:.3rem 0 .1rem}.tutor-note small{opacity:.65}.tutor-note p{white-space:pre-line;line-height:1.55;margin:.6rem 0}
+.diary-day{margin-bottom:14px;display:grid;gap:10px}
+.diary-item{display:grid;gap:2px;padding:10px 12px;border-radius:12px;background:rgba(13,138,160,.05)}
+.diary-item small{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;opacity:.65}
+.diary-item p{white-space:pre-line;margin:.35rem 0 0;line-height:1.55}
+.diary-nota{background:rgba(233,173,62,.12)}

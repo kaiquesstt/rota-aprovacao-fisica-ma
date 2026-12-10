@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { BarChart3, BookOpen, CheckCircle2, Clock3, FileQuestion, Flame, Play, RotateCcw, Target, Trophy, Zap } from 'lucide-react'
+import { BarChart3, BookOpen, CheckCircle2, ClipboardCopy, Clock3, FileQuestion, Flame, NotebookPen, RotateCcw, Target, Trophy, Zap } from 'lucide-react'
 import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Line, Pie, PieChart, Tooltip, XAxis, YAxis } from 'recharts'
 import { MetricCard } from '../components/MetricCard'
 import { ChartBox } from '../components/ChartBox'
@@ -8,11 +8,12 @@ import { useAppStore } from '../store/useAppStore'
 import { topics } from '../data/topics'
 import { overallAccuracy } from '../lib/analytics'
 import { achievementData, daysToExam, disciplineStats, nextTopic, paceInfo, suggestionQueue, priorityInfo, readinessInfo, recentActivity, statusCounts, streak, totalQuestions, totalStudySeconds, weightedCoverage, dailySeries, xpInfo } from '../lib/analytics'
-import { fmtDuration, today } from '../lib/date'
+import { fmtDate, fmtDuration } from '../lib/date'
+import { studyRequest } from '../lib/tutor'
 import type { PageId } from '../types'
 
 export function HomePage({go}:{go:(p:PageId)=>void}){
-  const s=useAppStore(x=>x.data),startTimer=useAppStore(x=>x.startTimer)
+  const s=useAppStore(x=>x.data),note=[...s.tutorNotes].sort((a,b)=>b.date.localeCompare(a.date))[0]
   const next=nextTopic(s),nextWhy=next?priorityInfo(s,next).reasons:[],ready=readinessInfo(s),qTotal=totalQuestions(s),pace=paceInfo(s),openErr=s.errors.filter(e=>!e.resolved).length,upNext=suggestionQueue(s,3,1,next?[next.id]:[]).map(x=>x.t),series=dailySeries(s,15),status=statusCounts(s),xp=xpInfo(s),disc=disciplineStats(s).filter(x=>x.totalTopics>0),recent=recentActivity(s),achievements=achievementData(s)
   const [showAllAchievements,setShowAllAchievements]=useState(false)
   const unlocked=achievements.filter(a=>a.done).length
@@ -22,11 +23,11 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
       <div className="page-heading"><div><span className="eyebrow">COMANDO DE ESTUDO</span><h1>Seu centro de controle para a aprovação em Física.</h1></div><div className="quote">“Disciplina hoje. Aprovação amanhã.”</div></div>
       <div className="today-row">
         <article className="today-hero"><span className="eyebrow light">HOJE</span><h2>{new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'long'})}</h2><p>Foco, constância e propósito. Você está construindo um resultado, sessão por sessão.</p><div className="mountain-art"><span></span><span></span><span></span></div><small>{daysToExam()} dias até a prova</small></article>
-        <article className="next-action"><div className="next-head"><div className="round-icon"><Zap size={21}/></div><div><span className="eyebrow">PRÓXIMA AÇÃO SUGERIDA</span><h2>{next?.title||'Escolher um conteúdo'}</h2></div></div><p>{next?`${next.discipline} • ${next.group} • cerca de ${next.minutes} min`:'Abra o mapa de conteúdos para começar.'}</p>{nextWhy.length>0&&<p className="next-why">Por quê: {nextWhy.slice(0,3).join(' · ')}.</p>}<button className="cta" onClick={()=>{if(next){startTimer(next.id,next.minutes);go('study')}}}><Play size={17}/> Iniciar agora</button></article>
+        <article className="next-action"><div className="next-head"><div className="round-icon"><Zap size={21}/></div><div><span className="eyebrow">PRÓXIMA AÇÃO SUGERIDA</span><h2>{next?.title||'Escolher um conteúdo'}</h2></div></div><p>{next?`${next.discipline} • ${next.group} • cerca de ${next.minutes} min`:'Abra o mapa de conteúdos para começar.'}</p>{nextWhy.length>0&&<p className="next-why">Por quê: {nextWhy.slice(0,3).join(' · ')}.</p>}<button className="cta" onClick={()=>{if(next)studyRequest(next)}}><ClipboardCopy size={17}/> Pedir ao tutor</button></article>
       </div>
       <div className="quick-actions">
-        <button onClick={()=>go('questions')}><FileQuestion/><span><b>Questões</b><small>Registre por assunto e banca</small></span></button>
-        <button onClick={()=>go('study')}><Clock3/><span><b>Cronômetro</b><small>Estudo focado com método</small></span></button>
+        <button onClick={()=>go('questions')}><FileQuestion/><span><b>Questões</b><small>Blocos registrados pelo tutor</small></span></button>
+        <button onClick={()=>go('history')}><NotebookPen/><span><b>Diário</b><small>Sessões e notas do tutor</small></span></button>
         <button onClick={()=>go('errors')}><RotateCcw/><span><b>Erros</b><small>{openErr} em aberto para retomar</small></span></button>
         <button onClick={()=>go('performance')}><BarChart3/><span><b>Desempenho</b><small>Veja sua evolução gráfica</small></span></button>
       </div>
@@ -52,7 +53,7 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
     </section>
     <aside className="right-rail">
       <article className="rail-card dark pace-rail"><div className="rail-title"><CalendarIcon/> <b>Ritmo até a prova</b></div><div className="pace-big"><strong>{pace.neededPerDay.toFixed(1).replace('.',',')}</strong><span>unidades por dia para dominar as {pace.remaining} que faltam em {pace.days} dias</span></div><div className={`pace-status ${pace.onTrack?'ok':'behind'}`}>{pace.last7?`Últimos 7 dias: ${pace.last7} dominada${pace.last7>1?'s':''} (${pace.ratePerDay.toFixed(1).replace('.',',')}/dia)`:'Nenhuma unidade dominada nos últimos 7 dias'}</div><div className="agenda-list">{upNext.map(t=><div key={t.id}><span>{t.discipline}</span><b>{t.title}</b></div>)}</div><button onClick={()=>go('plan')}>Ver ritmo completo →</button></article>
-      <article className="rail-card"><span className="eyebrow">MENSAGEM DO DIA</span><p className="daily-message">“Grandes resultados são construídos com pequenas ações, todos os dias.”</p></article>
+      <article className="rail-card tutor-note"><span className="eyebrow">NOTA DO TUTOR</span>{note?<><h3>{note.title}</h3><small>{fmtDate(note.date)}</small><p>{note.text}</p><button className="text-btn" onClick={()=>go('history')}>Ver diário →</button></>:<p className="muted">As observações do tutor depois de cada sessão aparecem aqui.</p>}</article>
       <article className="rail-card"><span className="eyebrow">RESUMO</span><h3>{status.dominado} de {topics.length} unidades dominadas</h3><p>{pace.remaining} unidades por dominar e {openErr} erro(s) em aberto.</p><button className="secondary" onClick={()=>go('performance')}>Abrir desempenho</button></article>
     </aside>
   </div>
