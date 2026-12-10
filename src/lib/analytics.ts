@@ -1,5 +1,5 @@
 import type { AppState, Topic, TopicStatus } from '../types'
-import { topics, disciplineWeights } from '../data/topics'
+import { topics, disciplineWeights, topicWeight } from '../data/topics'
 import { addDays, daysBetween, today, weekStart, dateStr } from './date'
 
 const statusScore:Record<TopicStatus,number>={nao_iniciado:0,estudando:45,revisando:72,dominado:100}
@@ -10,13 +10,10 @@ export const overallAccuracy=(s:AppState)=>{const total=s.questionSessions.reduc
 export const totalQuestions=(s:AppState)=>s.questionSessions.reduce((a,b)=>a+b.total,0)
 export const totalStudySeconds=(s:AppState)=>s.sessions.reduce((a,b)=>a+(+b.durationSeconds||0),0)
 export const openErrors=(s:AppState)=>s.errors.filter(e=>!e.resolved)
+// Cobertura ponderada pelo que vale na prova: cada unidade pesa pelos pontos esperados (disciplina × peso da parte × incidência)
 export const weightedCoverage=(s:AppState)=>{
   let n=0,d=0
-  for(const [discipline,w] of Object.entries(disciplineWeights)){
-    const ts=topics.filter(t=>t.discipline===discipline); if(!ts.length)continue
-    const cov=ts.reduce((a,t)=>a+statusScore[getProgress(s,t.id).status],0)/ts.length
-    n+=cov*w;d+=w
-  }
+  for(const t of topics){const w=topicWeight(t);n+=statusScore[getProgress(s,t.id).status]*w;d+=w}
   return d?Math.round(n/d):0
 }
 export const streak=(s:AppState)=>{const dates=[...new Set(s.sessions.map(x=>x.date))].sort().reverse();let c=0,d=today();for(;;){if(dates.includes(d)){c++;d=addDays(d,-1)}else if(c===0){d=addDays(d,-1);if(dates.includes(d)){c++;d=addDays(d,-1)}else break}else break}return c}

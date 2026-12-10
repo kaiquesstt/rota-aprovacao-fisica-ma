@@ -5,7 +5,8 @@
   python3 tools/diario.py redacao redacao.json   # redação corrigida
   python3 tools/diario.py simulado simulado.json
   python3 tools/diario.py nota "Título" "Texto" [AAAA-MM-DD]
-  python3 tools/diario.py status "Título exato da unidade" dominado|revisando|estudando|nao_iniciado
+  python3 tools/diario.py status "Título exato da unidade" dominado|revisando|estudando|nao_iniciado [estudo|diagnostico]
+  Status: estudando=Lacuna, revisando=Em consolidação. "origin":"diagnostico" no sessao.json marca a origem.
   python3 tools/diario.py resolver <id-do-erro> [<id> ...]
   python3 tools/diario.py unidades [filtro]      # lista títulos exatos
 
@@ -71,9 +72,10 @@ def save(d):
     d['updatedAt'] = now_iso()
     DIARY.write_text(json.dumps(d, ensure_ascii=False, indent=1) + '\n', encoding='utf-8')
 
-def set_status(d, topic_id, status, when):
+def set_status(d, topic_id, status, when, origin='estudo'):
     if status not in STATUSES: sys.exit(f'Status inválido: {status}')
-    d['progress'] = [p for p in d['progress'] if p['topicId'] != topic_id] + [{'topicId': topic_id, 'status': status, 'updatedAt': when}]
+    if origin not in ('estudo', 'diagnostico'): sys.exit(f'Origem inválida: {origin}')
+    d['progress'] = [p for p in d['progress'] if p['topicId'] != topic_id] + [{'topicId': topic_id, 'status': status, 'updatedAt': when, 'origin': origin}]
 
 def add_note(d, title, text, date, topic_ids=None):
     d['tutorNotes'].append({'id': uid('nota'), 'date': date, 'title': title, 'text': text, **({'topicIds': topic_ids} if topic_ids else {})})
@@ -102,7 +104,7 @@ def cmd_sessao(path):
             if cause not in CAUSES: sys.exit(f'Causa inválida: {cause}. Use: {CAUSES}')
             d['errors'].append({'id': uid('e'), 'topicId': t['id'], 'title': t['title'], 'reason': cause,
                 'note': f"Q{e.get('n')}: {e.get('note','')}".rstrip(': '), 'date': date, 'resolved': False, 'questionSessionId': qid})
-        if it.get('status'): set_status(d, t['id'], it['status'], when)
+        if it.get('status'): set_status(d, t['id'], it['status'], when, it.get('origin') or src.get('origin') or 'estudo')
         ids.append(t['id'])
         print(f'+ {t["title"]}: {correct}/{total}' + (f' • status {it["status"]}' if it.get('status') else '') + f' • {len(it.get("errors") or [])} erro(s)')
     if src.get('note'): add_note(d, src['note']['title'], src['note']['text'], date, ids)
@@ -135,7 +137,7 @@ def main():
     elif c == 'nota':
         d = load(); add_note(d, a[1], a[2], a[3] if len(a) > 3 else datetime.now(BRT).strftime('%Y-%m-%d')); save(d); print('+ nota')
     elif c == 'status':
-        d = load(); t = find_topic(a[1]); set_status(d, t['id'], a[2], now_iso()); save(d); print('+ status', t['title'], a[2])
+        d = load(); t = find_topic(a[1]); set_status(d, t['id'], a[2], now_iso(), a[3] if len(a) > 3 else 'estudo'); save(d); print('+ status', t['title'], a[2])
     elif c == 'resolver':
         d = load(); n = 0
         for e in d['errors']:

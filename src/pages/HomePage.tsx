@@ -5,7 +5,7 @@ import { MetricCard } from '../components/MetricCard'
 import { ChartBox } from '../components/ChartBox'
 import { CutPanel } from '../components/CutPanel'
 import { useAppStore } from '../store/useAppStore'
-import { topics } from '../data/topics'
+import { INCIDENCE_LABEL, topics } from '../data/topics'
 import { overallAccuracy } from '../lib/analytics'
 import { achievementData, daysToExam, disciplineStats, nextTopic, paceInfo, suggestionQueue, priorityInfo, readinessInfo, recentActivity, statusCounts, streak, totalQuestions, totalStudySeconds, weightedCoverage, dailySeries, xpInfo } from '../lib/analytics'
 import { fmtDate, fmtDuration } from '../lib/date'
@@ -17,13 +17,13 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
   const next=nextTopic(s),nextWhy=next?priorityInfo(s,next).reasons:[],ready=readinessInfo(s),qTotal=totalQuestions(s),pace=paceInfo(s),openErr=s.errors.filter(e=>!e.resolved).length,upNext=suggestionQueue(s,3,1,next?[next.id]:[]).map(x=>x.t),series=dailySeries(s,15),status=statusCounts(s),xp=xpInfo(s),disc=disciplineStats(s).filter(x=>x.totalTopics>0),recent=recentActivity(s),achievements=achievementData(s)
   const [showAllAchievements,setShowAllAchievements]=useState(false)
   const unlocked=achievements.filter(a=>a.done).length
-  const statusData=[{name:'Dominado',value:status.dominado,color:'#18a47c'},{name:'Revisando',value:status.revisando,color:'#4f9cf2'},{name:'Estudando',value:status.estudando,color:'#e9ad3e'},{name:'Não iniciado',value:status.nao_iniciado,color:'#c8d5df'}]
+  const statusData=[{name:'Dominado',value:status.dominado,color:'#18a47c'},{name:'Em consolidação',value:status.revisando,color:'#4f9cf2'},{name:'Lacuna',value:status.estudando,color:'#e9ad3e'},{name:'Não visto',value:status.nao_iniciado,color:'#c8d5df'}]
   return <div className="home-grid">
     <section className="home-main">
       <div className="page-heading"><div><span className="eyebrow">COMANDO DE ESTUDO</span><h1>Seu centro de controle para a aprovação em Física.</h1></div><div className="quote">“Disciplina hoje. Aprovação amanhã.”</div></div>
       <div className="today-row">
         <article className="today-hero"><span className="eyebrow light">HOJE</span><h2>{new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'long'})}</h2><p>Foco, constância e propósito. Você está construindo um resultado, sessão por sessão.</p><div className="mountain-art"><span></span><span></span><span></span></div><small>{daysToExam()} dias até a prova</small></article>
-        <article className="next-action"><div className="next-head"><div className="round-icon"><Zap size={21}/></div><div><span className="eyebrow">PRÓXIMA AÇÃO SUGERIDA</span><h2>{next?.title||'Escolher um conteúdo'}</h2></div></div><p>{next?`${next.discipline} • ${next.group} • cerca de ${next.minutes} min`:'Abra o mapa de conteúdos para começar.'}</p>{nextWhy.length>0&&<p className="next-why">Por quê: {nextWhy.slice(0,3).join(' · ')}.</p>}<button className="cta" onClick={()=>{if(next)studyRequest(next)}}><ClipboardCopy size={17}/> Pedir ao tutor</button></article>
+        <article className="next-action"><div className="next-head"><div className="round-icon"><Zap size={21}/></div><div><span className="eyebrow">PRÓXIMA AÇÃO SUGERIDA</span><h2>{next?.title||'Escolher um conteúdo'}</h2></div></div><p>{next?`${next.discipline} • ${next.group} • incidência ${INCIDENCE_LABEL[next.incidence].toLowerCase()}`:'Abra o mapa de conteúdos para começar.'}</p>{nextWhy.length>0&&<p className="next-why">Por quê: {nextWhy.slice(0,3).join(' · ')}.</p>}<button className="cta" onClick={()=>{if(next)studyRequest(next)}}><ClipboardCopy size={17}/> Pedir ao tutor</button></article>
       </div>
       <div className="quick-actions">
         <button onClick={()=>go('questions')}><FileQuestion/><span><b>Questões</b><small>Blocos registrados pelo tutor</small></span></button>

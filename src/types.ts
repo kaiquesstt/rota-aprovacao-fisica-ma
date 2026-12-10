@@ -10,9 +10,10 @@ export interface Topic {
   part: string
   officialQuestions: number
   legacyId?: string
+  incidence: 1|2|3
 }
 
-export interface ProgressItem { topicId:string; status:TopicStatus; updatedAt:string|null }
+export interface ProgressItem { topicId:string; status:TopicStatus; updatedAt:string|null; origin?:'diagnostico'|'estudo' }
 export interface StudySession { id?:string; topicId?:string; topicTitle?:string; discipline?:string; group?:string; type?:string; durationSeconds:number; objective?:string; date:string; createdAt?:string }
 export interface QuestionSession { id:string; topicId:string; discipline:string; topicTitle:string; bank?:string; year?:number; total:number; correct:number; wrong:number; accuracy:number; reason?:string; notes?:string; date:string; createdAt?:string; source?:string; importId?:string; durationSeconds?:number; secondsPerQuestion?:number[] }
 export interface ErrorRecord { id:string; topicId:string; title?:string; note?:string; reason?:string; date:string; resolved?:boolean; tags?:string[]; questionSessionId?:string }

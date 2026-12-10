@@ -12,7 +12,7 @@ export function PerformancePage(){
   const s=useAppStore(x=>x.data),[days,setDays]=useState<15|30>(15)
   const ready=readinessInfo(s),qTotal=totalQuestions(s),series=dailySeries(s,days),disc=disciplineStats(s),status=statusCounts(s),heat=activityHeatmap(s),xp=xpInfo(s)
   const hasDaily=series.some(d=>d.questions>0||d.minutes>0)
-  const pie=[['Dominado',status.dominado,'#18a47c'],['Revisando',status.revisando,'#4f9cf2'],['Estudando',status.estudando,'#e9ad3e'],['Não iniciado',status.nao_iniciado,'#c8d5df']].map(([name,value,color])=>({name,value,color}))
+  const pie=[['Dominado',status.dominado,'#18a47c'],['Em consolidação',status.revisando,'#4f9cf2'],['Lacuna',status.estudando,'#e9ad3e'],['Não visto',status.nao_iniciado,'#c8d5df']].map(([name,value,color])=>({name,value,color}))
   return <div>
     <div className="page-heading"><div><span className="eyebrow">DESEMPENHO</span><h1>Sua evolução, dia após dia.</h1><p>Veja como questões, acertos e tempo de estudo variam ao longo dos dias.</p></div></div>
     <div className="metric-row performance"><MetricCard label="Prontidão" value={ready.value===null?'—':`${ready.value}%`} sub={ready.reason} icon={<Target/>}/><MetricCard label="Edital" value={`${weightedCoverage(s)}%`} icon={<BookOpen/>}/><MetricCard label="Acertos" value={qTotal?`${overallAccuracy(s)}%`:'—'} icon={<BarChart3/>}/><MetricCard label="Questões" value={totalQuestions(s)} icon={<FileQuestion/>}/><MetricCard label="Estudo" value={fmtDuration(totalStudySeconds(s))} icon={<Clock3/>}/><MetricCard label="Nível" value={xp.level} sub={`${xp.xp} XP`} icon={<Trophy/>}/></div>

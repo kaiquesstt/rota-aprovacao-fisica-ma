@@ -222,3 +222,5 @@ textarea{font:inherit}
 .diary-item small{font-size:.72rem;letter-spacing:.06em;text-transform:uppercase;opacity:.65}
 .diary-item p{white-space:pre-line;margin:.35rem 0 0;line-height:1.55}
 .diary-nota{background:rgba(233,173,62,.12)}
+.inc-pill{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;font-size:.68rem;letter-spacing:.04em;text-transform:none;font-weight:700}
+.inc-3{background:#fde3d6;color:#a4421c}.inc-2{background:#e6f0fb;color:#2462a6}.inc-1{background:#eef1f4;color:#61707e}

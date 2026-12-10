@@ -1,7 +1,78 @@
 import type { Topic } from '../types'
 
 const slug=(s:string)=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').toLowerCase().replace(/[^a-z0-9]+/g,'-').replace(/(^-|-$)/g,'')
-function makeUnits(discipline:string,group:string,part:string,officialQuestions:number,officialItem:string,units:Array<string|[string,number]>,legacyId?:string):Topic[]{return units.map((u)=>{const title=Array.isArray(u)?u[0]:u,minutes=Array.isArray(u)?(+u[1]||20):20;return {id:slug(discipline+' '+group+' '+officialItem+' '+title),discipline,group,officialItem,title,minutes,part,officialQuestions,legacyId}})}
+function makeUnits(discipline:string,group:string,part:string,officialQuestions:number,officialItem:string,units:Array<string|[string,number]>,legacyId?:string):Topic[]{return units.map((u)=>{const title=Array.isArray(u)?u[0]:u,minutes=Array.isArray(u)?(+u[1]||20):20;return {id:slug(discipline+' '+group+' '+officialItem+' '+title),discipline,group,officialItem,title,minutes,part,officialQuestions,legacyId,incidence:INCIDENCE[officialItem]||2}})}
+
+// Incidência estimada por item do edital (3 alta, 2 média, 1 baixa).
+// Português: ranking TEC Concursos das provas FCC de 2026 (interpretação 27%, reescrita 9%, figuras e tempos verbais 5% cada...).
+// Mat/RL: levantamento de 212 questões FCC (lógica proposicional 25%, proporção 23%, conjuntos numéricos 18%, porcentagem 11%).
+// Física, Geo/Hist MA e Informática: estimativa do tutor pelo peso no edital e pelo padrão das provas FCC de professor.
+// Recalibrar com as questões reais da FCC registradas no diário.
+export const INCIDENCE:Record<string,1|2|3>={
+  "Compreensão e interpretação de textos de gêneros variados; relação do texto com seu contexto histórico":3,
+  "Denotação e conotação; figuras de linguagem; intertextualidade":3,
+  "Discurso direto, discurso indireto e discurso indireto livre":1,
+  "Ortografia e acentuação":1,
+  "Emprego do sinal indicativo de crase":2,
+  "Elementos estruturais e processos de formação de palavras":1,
+  "Sinonímia e antonímia":2,
+  "Pronomes":2,
+  "Flexão nominal e flexão verbal; vozes do verbo; correlação de tempos e modos verbais":3,
+  "Morfossintaxe; coordenação e subordinação; conectivos":3,
+  "Concordância nominal e concordância verbal":2,
+  "Regência nominal e regência verbal":2,
+  "Pontuação":2,
+  "Redação: confronto e reconhecimento de frases corretas e incorretas; organização e reorganização de orações e períodos; equivalência e transformação de estruturas":3,
+  "Redação Oficial":1,
+  "Estrutura lógica de relações arbitrárias entre pessoas, lugares, objetos ou eventos fictícios":3,
+  "Raciocínio verbal, matemático, sequencial, orientação espacial e temporal, formação de conceitos, discriminação de elementos":2,
+  "Compreensão do processo lógico que, a partir de hipóteses, conduz de forma válida a conclusões":3,
+  "Números inteiros e racionais: operações, expressões numéricas; múltiplos e divisores; problemas":2,
+  "Frações e operações com frações":2,
+  "Razões e proporções; divisão em partes proporcionais; regra de três; porcentagem, acréscimos e descontos":3,
+  "Medidas de tendência central e de dispersão; leitura e interpretação de gráficos e tabelas":2,
+  "Formação territorial; localização, limites, divisão político-administrativa e regionalização":2,
+  "Aspectos físicos e naturais: relevo, clima, solos, vegetação, biomas e domínios de transição; hidrografia; litoral e ecossistemas costeiros":3,
+  "População, dinâmica demográfica, migrações, urbanização e rede urbana":2,
+  "Aspectos econômicos: agropecuária, extrativismo, indústria, mineração, serviços, turismo; infraestrutura, portos e ferrovias":3,
+  "Questões ambientais; povos indígenas, quilombolas e populações tradicionais":2,
+  "Povos originários e colonização; França Equinocial e ocupação portuguesa; fundação de São Luís":3,
+  "Economia e sociedade colonial; escravidão indígena e africana; produção algodoeira":3,
+  "Independência e formação da província; Balaiada":3,
+  "Primeira República; século XX; grandes projetos; redemocratização; Maranhão contemporâneo":2,
+  "Cultura, patrimônio e manifestações culturais; literatura e personalidades maranhenses":2,
+  "Hardware e software; dispositivos; sistema operacional Windows; arquivos e pastas; utilitários":1,
+  "Edição de textos, planilhas e apresentações (Microsoft Office e Google Workspace)":3,
+  "Correio eletrônico; reuniões virtuais; internet e intranet; navegadores; busca avançada; nuvem":2,
+  "Segurança da informação: ameaças, antivírus, firewall, senhas, MFA e backup":3,
+  "IA generativa (Copilot e Gemini) e uso responsável; LGPD; governo digital":2,
+  "Cinemática unidimensional e bidimensional":3,
+  "Dinâmica: Leis de Newton e suas aplicações":3,
+  "Energia mecânica, trabalho e potência; conservação da energia; eficiência de motores":3,
+  "Centro de massa e momento linear; impulso e conservação do momento linear":2,
+  "Rotação, rolamento, torque e momento angular":1,
+  "Gravitação universal: conceitos e aplicações":2,
+  "Estática: conceitos e aplicações":2,
+  "Mecânica dos fluidos: fluidostática e fluidodinâmica":2,
+  "Movimento harmônico simples":2,
+  "Ondas: conceito, características, classificação; fenômenos ondulatórios e acústica":2,
+  "Termometria; calorimetria; processos de transmissão do calor; mudanças de estado":3,
+  "Teoria cinética dos gases; leis da termodinâmica; máquinas térmicas":3,
+  "Eletrostática":2,
+  "Eletrodinâmica: Leis de Ohm, Efeito Joule, elementos e associação de resistores e geradores, potência, circuitos simples, Leis de Kirchhoff":3,
+  "Magnetismo; força de Lorentz; Lei de Ampère":2,
+  "Lei de Faraday e indução magnética; tecnologias de obtenção de energia elétrica; matriz energética":2,
+  "Ondas eletromagnéticas":1,
+  "Natureza e propagação da luz; princípios da óptica geométrica; leis da reflexão e refração":3,
+  "Difração, interferência e polarização da luz":1,
+  "Óptica da visão, instrumentos ópticos e aplicações":2,
+  "Relatividade restrita":1,
+  "Dualidade onda-partícula; efeito fotoelétrico; introdução à física quântica":2,
+  "Radiação, suas interações e aplicações tecnológicas":1,
+  "Gravitação; astronomia e evolução estelar":1,
+  "História e filosofia da ciência":2,
+  "Metodologia de ensino da Física":2
+}
 
 // Versão Seduc-MA (Edital nº 01/2026 SEAD/MA, banca FCC). Cada unidade corresponde a uma lista de questões.
 // Questões por disciplina de Gerais: o edital só diz "20 questões"; a divisão abaixo é estimativa.
@@ -74,3 +145,9 @@ export const topics:Topic[]=[
 // Gerais: 20 questões (peso 1), divisão estimada. Específicos: 30 questões (peso 2).
 export const disciplineWeights:Record<string,number>={"Língua Portuguesa": 8, "Matemática e Raciocínio Lógico": 4, "Geografia e História do MA": 4, "Informática": 4, "Física": 30}
 export const GERAIS_SPLIT_IS_ESTIMATE=true
+
+// Peso de uma unidade em pontos esperados na nota objetiva: questões da disciplina × peso da parte,
+// repartidas entre as unidades proporcionalmente à incidência. Soma de todas as unidades = 20 + 30×2 = 80.
+const incSum:Record<string,number>=topics.reduce((a,t)=>{a[t.discipline]=(a[t.discipline]||0)+t.incidence;return a},{} as Record<string,number>)
+export const topicWeight=(t:Topic)=>(disciplineWeights[t.discipline]||0)*(t.part==='Específicos'?2:1)*t.incidence/(incSum[t.discipline]||1)
+export const INCIDENCE_LABEL:Record<number,string>={3:'Alta',2:'Média',1:'Baixa'}

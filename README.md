@@ -26,3 +26,9 @@ Formato do diário: `docs/DIARIO.md`.
 - **Nota do tutor** na aba Hoje e **Diário** (no lugar de Histórico) com a linha do tempo das sessões e observações.
 - Botões "Pedir ao tutor" copiam um pedido pronto para a conversa.
 - Removidos: cronômetro/Estudar, formulários de registro, importação ROTA1, backup/exportação, Dexie, campos herdados (flashcards, fórmulas, revisões, diagnóstico vazio).
+
+## v2.1.0 — Mapa do edital
+- **Incidência estimada** (alta, média, baixa) em cada item do edital, com fontes em `src/data/topics.ts`. Itens de maior incidência aparecem primeiro.
+- **Pontos esperados** por unidade e por bloco (de 80 na nota objetiva): questões da disciplina × peso da parte × incidência. A cobertura do edital passa a ser ponderada por isso.
+- **Status com significado fixo**: Não visto, Lacuna, Em consolidação, Dominado; e origem (pelo diagnóstico ou por estudo).
+- Removida a estimativa de minutos por unidade da interface.
