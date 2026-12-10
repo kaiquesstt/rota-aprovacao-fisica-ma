@@ -29,7 +29,7 @@ export function CutPanel({s}:{s:AppState}){
   const grade=objectiveGrade(ps)
   const gradeStatus:PartStatus=grade===null?'sem_dados':grade<CUT_GRADE-.5?'risco':grade<CUT_GRADE+.5?'atencao':'seguro'
   // Redação: 0 a 10, eliminado abaixo de 6,00 (item 10.13.1). Média dos 3 últimos treinos com nota.
-  const scored=s.discursives.filter(d=>d.score!==null).slice(-3)
+  const scored=s.discursives.filter(d=>d.score!==null&&d.kind!=='microtreino').slice(-3)
   const discAvg=scored.length?scored.reduce((a,d)=>a+(d.score as number)/d.maxScore,0)/scored.length:null
   const discPts=discAvg===null?null:Math.round(discAvg*100)/10
   const discStatus:PartStatus=scored.length<2||discPts===null?'sem_dados':discPts<6?'risco':discPts<7?'atencao':'seguro'

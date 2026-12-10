@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Folha de redação · Rota da Aprovação MA</title>
+<!--
+  Modelo de folha de redação do tutor. Para cada proposta, o tutor copia este arquivo e troca SÓ o bloco PROPOSTA.
+  tipo: "redacao" (texto completo, 20 a 30 linhas, com planejamento) ou "microtreino" (uma peça só: peca, linhas e minutos próprios).
+  Corretor ortográfico e sugestões ficam desligados, como na folha de papel.
+  "Imprimir folha" gera a proposta e 30 linhas numeradas para escrever à mão e mandar a foto ao tutor.
+-->
+<script>
+const PROPOSTA = {
+  titulo: "Exemplo: o uso de celulares nas escolas",
+  tipo: "redacao",          // "redacao" ou "microtreino"
+  peca: "",                  // microtreino: "Introdução com recorte", "Leitura crítica do texto 1", "Reescrita com coesão"...
+  textosApoio: [
+    { texto: "Texto de apoio de exemplo. O tutor coloca aqui os textos da proposta, no estilo da FCC.", fonte: "Fonte do texto" }
+  ],
+  proposta: "Considerando o que se afirma no(s) texto(s) acima, redija um texto dissertativo-argumentativo sobre o tema: <b>Celulares na escola: proibir ou ensinar a usar?</b>",
+  linhasMin: 20, linhasMax: 30, minutosRef: 60,
+  caracteresPorLinha: 70     // estimativa de uma linha manuscrita; o tutor calibra com a sua letra
+};
+</script>
+<style>
+:root{--ink:#10243d;--muted:#6c7d91;--line:#dce8ef;--brand:#0b8fab;--bg:#f3f8fb;--warn:#a85a2f;--ok:#167a5a}
+*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;background:var(--bg);color:var(--ink)}
+header{position:sticky;top:0;z-index:5;background:#071d32;color:#e6f4fb;padding:10px 22px;display:flex;align-items:center;gap:16px}
+header h1{font-size:15px;margin:0;flex:1}header .stat{font-size:12px;color:#9fc3d6;text-align:right;line-height:1.3}header .stat b{display:block;font-size:17px;color:#fff;font-variant-numeric:tabular-nums}
+header .stat.warn b{color:#ffb98a}header .stat.ok b{color:#7fe3bf}
+header button{border:1px solid #2d5874;background:#0f3a59;color:#e6f4fb;border-radius:9px;padding:7px 12px;font-weight:700;cursor:pointer}
+.wrap{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:18px;max-width:1400px;margin:18px auto;padding:0 18px 50px}
+.card{background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;box-shadow:0 10px 28px rgba(29,68,100,.07)}
+.prop{position:sticky;top:72px;max-height:calc(100vh - 90px);overflow:auto}
+.eyebrow{font-size:10px;font-weight:850;letter-spacing:.12em;color:#087e99;text-transform:uppercase}
+.apoio{font-family:Georgia,serif;font-size:15px;line-height:1.65;border-left:4px solid #c9d8e2;padding:4px 14px;margin:10px 0 14px;white-space:pre-wrap}.apoio small{display:block;font-family:Inter,sans-serif;font-size:11px;color:var(--muted);margin-top:6px}
+.enunc{font-family:Georgia,serif;font-size:16px;line-height:1.6;background:#f7fafc;border-radius:10px;padding:12px 14px}
+.rules{font-size:12px;color:var(--muted);line-height:1.55;margin-top:12px}
+.plan{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin:8px 0 16px}.plan label{display:grid;gap:4px;font-size:11px;font-weight:800;color:#5f7183}.plan label.wide{grid-column:1/-1}
+.plan input{border:1px solid var(--line);border-radius:9px;padding:8px 10px;font:inherit;font-size:14px;font-weight:400;color:var(--ink)}
+.sheet{position:relative}
+textarea#txt{width:100%;min-height:64vh;resize:vertical;border:1px solid var(--line);border-radius:12px;padding:6px 16px 6px 52px;font-family:Georgia,serif;font-size:17px;line-height:32px;color:var(--ink);
+  background:repeating-linear-gradient(#fff 0 31px,#dfe9f0 31px 32px);background-attachment:local;outline:none}
+textarea#txt:focus{border-color:#9ed5df}
+.margin{position:absolute;left:40px;top:0;bottom:6px;border-left:1px solid #f2c4b3;pointer-events:none}
+.bar{display:flex;gap:10px;align-items:center;justify-content:space-between;margin-top:12px;flex-wrap:wrap}
+.btn{border:0;border-radius:10px;padding:10px 16px;font-weight:800;cursor:pointer;background:#eef4f8;color:#31536b}.btn.primary{background:var(--brand);color:#fff}
+.note{font-size:12px;color:var(--muted)}.copied{color:var(--ok);font-weight:700;font-size:13px}
+textarea#out{width:100%;height:140px;font-family:ui-monospace,monospace;font-size:12px;border:1px solid var(--line);border-radius:10px;padding:10px;margin-top:10px;display:none}
+#print{display:none}
+@media print{
+  body{background:#fff}header,.wrap{display:none!important}#print{display:block;font-family:Georgia,serif;color:#000}
+  #print h2{font-size:14px;margin:0 0 6px}#print .apoio{font-size:11px;line-height:1.4;border-left:2px solid #999;margin:6px 0}#print .enunc{font-size:12px;background:none;padding:0;margin-bottom:8px}
+  #print .lines{border:1px solid #000}#print .ln{height:8.2mm;border-bottom:1px solid #999;display:flex;align-items:flex-end;font-size:9px;font-family:Inter,sans-serif;color:#555}
+  #print .ln span{width:9mm;border-right:1px solid #999;height:100%;display:flex;align-items:flex-end;justify-content:center;padding-bottom:1mm}
+  #print .foot{font-size:9px;font-family:Inter,sans-serif;margin-top:4px;color:#444}
+  @page{size:A4;margin:12mm}
+}
+</style>
+</head>
+<body>
+<header>
+  <h1 id="title"></h1>
+  <div class="stat" id="sLines"><b>0</b>linhas (estim.)</div>
+  <div class="stat" id="sWords"><b>0</b>palavras</div>
+  <div class="stat" id="sTime"><b>0:00</b>de <span id="ref"></span> min</div>
+  <button id="pause">Pausar</button>
+  <button id="printBtn" title="Proposta e 30 linhas numeradas para escrever à mão">Imprimir folha</button>
+</header>
+<div class="wrap">
+  <section class="card prop" id="prop"></section>
+  <section class="card">
+    <div id="planBox"></div>
+    <span class="eyebrow" id="sheetLabel">Folha de redação</span>
+    <div class="sheet"><span class="margin"></span>
+      <textarea id="txt" spellcheck="false" autocorrect="off" autocapitalize="off" autocomplete="off" lang="pt-BR"
+        data-gramm="false" data-gramm_editor="false" data-enable-grammarly="false" data-lt-active="false"
+        placeholder="Escreva aqui. Corretor desligado, como no papel. Use Enter para mudar de parágrafo."></textarea>
+    </div>
+    <div class="bar">
+      <span class="note" id="hint"></span>
+      <div style="display:flex;gap:8px;align-items:center"><span id="copied"></span><button class="btn primary" id="finish">Finalizar e copiar para o tutor</button></div>
+    </div>
+    <textarea id="out" readonly></textarea>
+  </section>
+</div>
+<div id="print"></div>
+<script>
+(function(){
+  const P = PROPOSTA, micro = P.tipo === 'microtreino', CPL = P.caracteresPorLinha || 70;
+  const KEY = 'rota-ma-redacao-' + P.titulo.replace(/\W+/g,'-').toLowerCase();
+  const $ = id => document.getElementById(id);
+  let st; try { st = JSON.parse(localStorage.getItem(KEY)) || {}; } catch { st = {}; }
+  st = Object.assign({ text:'', plan:{}, secs:0, started:false, done:false }, st);
+  let paused = false;
+  const save = () => localStorage.setItem(KEY, JSON.stringify(st));
+  const mmss = s => Math.floor(s/60) + ':' + String(s%60).padStart(2,'0');
+
+  $('title').textContent = (micro ? 'Microtreino: ' + (P.peca || '') + ' · ' : '') + P.titulo;
+  $('ref').textContent = P.minutosRef;
+  $('sheetLabel').textContent = micro ? 'Microtreino: ' + P.peca : 'Folha de redação';
+  const apoio = (P.textosApoio||[]).map((t,i)=>`<div class="apoio">${P.textosApoio.length>1?`<b>Texto ${i+1}</b><br>`:''}${t.texto}${t.fonte?`<small>${t.fonte}</small>`:''}</div>`).join('');
+  $('prop').innerHTML = `<span class="eyebrow">Proposta${micro?' · microtreino':''}</span>${apoio}<div class="enunc">${P.proposta}</div>
+    <div class="rules">${micro?`Escreva só: <b>${P.peca}</b>. Entre ${P.linhasMin} e ${P.linhasMax} linhas, referência de ${P.minutosRef} min.`:
+    `Texto dissertativo-argumentativo autoral, de ${P.linhasMin} a ${P.linhasMax} linhas, sem título obrigatório. Na prova: até 7 linhas vale zero; não copie trechos dos textos de apoio; rasura faz o trecho ser desconsiderado. O tema vale 7 pontos (recorte 2, leitura crítica dos textos 2, progressão 3) e a norma-padrão 3.`}</div>`;
+  $('print').innerHTML = `<h2>${P.titulo}</h2>${apoio}<div class="enunc">${P.proposta}</div><div class="lines">${Array.from({length:30},(_,i)=>`<div class="ln"><span>${i+1}</span></div>`).join('')}</div><div class="foot">Escreva entre ${P.linhasMin} e ${P.linhasMax} linhas, sem rasuras. Anote o horário de início e de fim. Mande a foto ao tutor.</div>`;
+  if (!micro) {
+    const F = [['recorte','Recorte: o ângulo exato que vou discutir'],['tese','Tese: minha posição em uma frase'],['a1','Argumento 1'],['a2','Argumento 2'],['conclusao','Conclusão: como ela fecha os argumentos','wide']];
+    $('planBox').innerHTML = `<span class="eyebrow">Planejamento (projeto de texto, uns 5 min)</span><div class="plan">${F.map(([k,l,w])=>`<label class="${w||(k==='recorte'||k==='tese'?'wide':'')}">${l}<input data-k="${k}" spellcheck="false" autocomplete="off" data-gramm="false" data-lt-active="false" value="${(st.plan[k]||'').replace(/"/g,'&quot;')}"></label>`).join('')}</div>`;
+    $('planBox').querySelectorAll('input').forEach(i => i.oninput = () => { st.plan[i.dataset.k] = i.value; st.started = true; save(); });
+  }
+
+  // Linhas estimadas: quebra por palavras a cada CPL caracteres; cada parágrafo começa com recuo (~3 caracteres).
+  function lineCount(t){
+    return t.split('\n').filter(p=>p.trim()).reduce((n,p)=>{ let lines=1, cur=3; for (const w of p.trim().split(/\s+/)) { if (cur + w.length > CPL) { lines++; cur = w.length + 1; } else cur += w.length + 1; } return n + lines; }, 0);
+  }
+  function stats(){
+    const t = $('txt').value, lines = lineCount(t), words = (t.match(/\S+/g)||[]).length;
+    $('sLines').querySelector('b').textContent = lines; $('sWords').querySelector('b').textContent = words;
+    $('sLines').className = 'stat ' + (lines===0?'':lines<P.linhasMin||lines>P.linhasMax?'warn':'ok');
+    $('hint').textContent = lines===0 ? '' : lines < P.linhasMin ? `Faltam ~${P.linhasMin-lines} linha(s) para o mínimo.` : lines > P.linhasMax ? `Passou ~${lines-P.linhasMax} linha(s) do máximo: na prova, o que passar de ${P.linhasMax} não é lido.` : `Dentro do intervalo (${P.linhasMin} a ${P.linhasMax}).`;
+    return { lines, words };
+  }
+  $('txt').value = st.text; stats();
+  $('txt').oninput = e => { st.text = e.target.value; st.started = true; stats(); save(); };
+  $('txt').addEventListener('paste', e => { e.preventDefault(); $('hint').textContent = 'Colar está desligado: na prova é à mão.'; });
+
+  setInterval(() => { if (!st.started || st.done || paused || document.hidden) return; st.secs++; const el = $('sTime'); el.querySelector('b').textContent = mmss(st.secs); el.className = 'stat ' + (st.secs > P.minutosRef*60 ? 'warn' : ''); if (st.secs % 5 === 0) save(); }, 1000);
+  $('sTime').querySelector('b').textContent = mmss(st.secs);
+  $('pause').onclick = () => { paused = !paused; $('pause').textContent = paused ? 'Continuar' : 'Pausar'; $('txt').disabled = paused; };
+  $('printBtn').onclick = () => window.print();
+
+  $('finish').onclick = async () => {
+    st.done = true; save();
+    const { lines, words } = stats(), plan = st.plan;
+    const planTxt = micro ? '' : `\nPLANEJAMENTO\nRecorte: ${plan.recorte||'—'}\nTese: ${plan.tese||'—'}\nArgumento 1: ${plan.a1||'—'}\nArgumento 2: ${plan.a2||'—'}\nConclusão: ${plan.conclusao||'—'}\n`;
+    const out = `${micro?'MICROTREINO':'REDAÇÃO'} (folha digitada): ${P.titulo}${micro?`\nPeça: ${P.peca}`:''}\nTempo: ${Math.round(st.secs/60)} min (${mmss(st.secs)}) • Linhas estimadas: ${lines} (a ${CPL} caracteres por linha) • Palavras: ${words}\n${planTxt}\nTEXTO\n${$('txt').value.trim()}`;
+    $('out').value = out; $('out').style.display = 'block';
+    try { await navigator.clipboard.writeText(out); $('copied').innerHTML = '<span class="copied">Copiado. Cole na conversa.</span>'; }
+    catch { $('out').select(); $('copied').textContent = 'Selecionei o texto abaixo: use Ctrl+C.'; }
+  };
+})();
+</script>
+</body>
+</html>

@@ -19,7 +19,11 @@ export interface QuestionSession { id:string; topicId:string; discipline:string;
 export interface QuestionAnswer { n:number; correct:boolean; seconds:number; marked?:string; answer?:string; guess?:boolean }
 export interface ErrorRecord { id:string; topicId:string; title?:string; note?:string; reason?:string; date:string; resolved?:boolean; tags?:string[]; questionSessionId?:string; n?:number; concept?:string; asked?:string; marked?:string; answer?:string; reasoning?:string; tip?:string; seconds?:number }
 export interface Simulation { id:string; date:string; total?:number; correct?:number; percent:number; name?:string; durationMinutes?:number; basicTotal?:number; basicCorrect?:number; specificTotal?:number; specificCorrect?:number }
-export interface DiscursiveRecord { id:string; date:string; createdAt?:string; theme:string; topicId?:string; prompt?:string; answer?:string; lines:number; score:number|null; maxScore:number; notes?:string; feedback?:string }
+export type RedacaoCriterion='recorte'|'interpretacao'|'progressao'|'vocabulario'|'coesao'|'morfossintaxe'
+export interface RedacaoProblem { criterion:RedacaoCriterion; concept:string; excerpt?:string; fix?:string }
+export interface DiscursiveRecord { id:string; date:string; createdAt?:string; theme:string; topicId?:string; prompt?:string; answer?:string; lines:number; score:number|null; maxScore:number; notes?:string; feedback?:string
+  kind?:'redacao'|'microtreino'; mode?:'digitada'|'manuscrita'; minutes?:number; plan?:string; piece?:string
+  criteria?:Partial<Record<RedacaoCriterion,number>>; problems?:RedacaoProblem[] }
 export interface AppSettings { theme:'light'|'dark'; displayName?:string }
 export interface AppMeta { diaryUpdatedAt?:string; diarySource?:string }
 export type PlanKind='diagnostico'|'estudo'|'revisao'|'redacao'|'simulado'|'prova-fcc'

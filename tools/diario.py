@@ -2,7 +2,7 @@
 """Registra sessões no diário de estudos (public/diario.json). Uso do tutor.
 
   python3 tools/diario.py sessao sessao.json     # lista de questões (uma ou várias unidades)
-  python3 tools/diario.py redacao redacao.json   # redação corrigida
+  python3 tools/diario.py redacao redacao.json   # redação/microtreino corrigido por critério (ver cmd_redacao)
   python3 tools/diario.py simulado simulado.json
   python3 tools/diario.py nota "Título" "Texto" [AAAA-MM-DD]
   python3 tools/diario.py plano plano.json       # próximas sessões: {"items":[{"title":..,"kind":"estudo","why":..,"topics":["título"]}]}
@@ -129,13 +129,33 @@ def cmd_sessao(path):
     if src.get('note'): add_note(d, src['note']['title'], src['note']['text'], date, ids)
     save(d)
 
+CRITERIA = {'recorte': 2, 'interpretacao': 2, 'progressao': 3, 'vocabulario': 0.8, 'coesao': 1.6, 'morfossintaxe': 0.6}
+
 def cmd_redacao(path):
+    """Redação ou microtreino. criteria: notas por subitem do item 10.4 (máximos em CRITERIA); a nota é a soma
+    se "score" não vier. problems: [{"criterion","concept","excerpt","fix"}] (concept agrupa os que se repetem).
+    kind: redacao|microtreino (piece = o que foi treinado); mode: digitada|manuscrita; minutes; plan."""
     r = json.loads(Path(path).read_text(encoding='utf-8')); d = load()
     r.setdefault('date', datetime.now(BRT).strftime('%Y-%m-%d'))
-    d['discursives'].append({'id': uid('red'), 'date': r['date'], 'createdAt': now_iso(), 'theme': r['theme'], 'prompt': r.get('prompt', ''),
-        'answer': r.get('answer', ''), 'lines': int(r.get('lines') or 0), 'score': r.get('score'), 'maxScore': 10,
-        'notes': r.get('notes', ''), 'feedback': r.get('feedback', '')})
-    save(d); print('+ redação', r['theme'], r.get('score'))
+    kind, mode = r.get('kind', 'redacao'), r.get('mode', 'digitada')
+    if kind not in ('redacao', 'microtreino'): sys.exit('kind: redacao|microtreino')
+    if mode not in ('digitada', 'manuscrita'): sys.exit('mode: digitada|manuscrita')
+    crit = r.get('criteria') or {}
+    for k, v in crit.items():
+        if k not in CRITERIA: sys.exit(f'Critério inválido: {k}. Use: {list(CRITERIA)}')
+        if not (0 <= float(v) <= CRITERIA[k]): sys.exit(f'{k} vai de 0 a {CRITERIA[k]}')
+    for p in r.get('problems') or []:
+        if p.get('criterion') not in CRITERIA or not p.get('concept'): sys.exit(f'Problema sem criterion/concept válidos: {p}')
+    score = r.get('score')
+    if score is None and kind == 'redacao' and len(crit) == len(CRITERIA): score = round(sum(float(v) for v in crit.values()), 2)
+    rec = {'id': uid('red'), 'date': r['date'], 'createdAt': now_iso(), 'theme': r['theme'], 'prompt': r.get('prompt', ''),
+        'answer': r.get('answer', ''), 'lines': int(r.get('lines') or 0), 'score': score, 'maxScore': 10,
+        'notes': r.get('notes', ''), 'feedback': r.get('feedback', ''), 'kind': kind, 'mode': mode}
+    for k in ['minutes', 'plan', 'piece', 'problems']:
+        if r.get(k): rec[k] = r[k]
+    if crit: rec['criteria'] = {k: float(v) for k, v in crit.items()}
+    d['discursives'].append(rec)
+    save(d); print('+', kind, r['theme'], score)
 
 def cmd_simulado(path):
     r = json.loads(Path(path).read_text(encoding='utf-8')); d = load()

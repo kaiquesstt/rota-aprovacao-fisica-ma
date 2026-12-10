@@ -115,7 +115,7 @@ export function achievementData(s:AppState):AchievementInfo[]{
   const simBest=Math.max(0,...s.simulations.map(x=>x.percent||0))
   const imported=s.questionSessions.filter(q=>q.importId).length
   const grade=objectiveGrade(partStats(s)),weightedPct=grade===null?0:Math.round(grade*10)
-  const discScored=s.discursives.filter(d=>d.score!==null)
+  const discScored=s.discursives.filter(d=>d.score!==null&&d.kind!=='microtreino')
   const discBest=Math.max(0,...discScored.map(d=>Math.round((d.score as number)/d.maxScore*100)))
   const physItems=new Set(topics.filter(t=>t.discipline==='Física').map(t=>t.officialItem))
   const physItemsDone=[...physItems].filter(item=>topics.filter(t=>t.officialItem===item&&t.discipline==='Física').every(t=>getProgress(s,t.id).status==='dominado')).length

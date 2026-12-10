@@ -21,7 +21,10 @@ function normalizeDiscursives(x:unknown):DiscursiveRecord[]{
     createdAt:d.createdAt,theme:String(d.theme||'Redação'),topicId:d.topicId||undefined,
     prompt:d.prompt||'',answer:d.answer||'',lines:Number.isFinite(+d.lines)?+d.lines:0,
     score:d.score===null||d.score===undefined||d.score===''||!Number.isFinite(+d.score)?null:+d.score,
-    maxScore:Number.isFinite(+d.maxScore)&&+d.maxScore>0?+d.maxScore:10,notes:d.notes||'',feedback:d.feedback||''
+    maxScore:Number.isFinite(+d.maxScore)&&+d.maxScore>0?+d.maxScore:10,notes:d.notes||'',feedback:d.feedback||'',
+    kind:d.kind==='microtreino'?'microtreino':'redacao',mode:d.mode==='manuscrita'?'manuscrita':'digitada',
+    minutes:Number.isFinite(+d.minutes)&&+d.minutes>0?+d.minutes:undefined,plan:d.plan||undefined,piece:d.piece||undefined,
+    criteria:d.criteria&&typeof d.criteria==='object'?d.criteria:undefined,problems:Array.isArray(d.problems)?d.problems:undefined
   }))
 }
 

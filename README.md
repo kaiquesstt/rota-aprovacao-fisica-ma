@@ -45,3 +45,8 @@ Formato do diário: `docs/DIARIO.md`.
 - Caderno de erros: o que pedia, o que marcou, raciocínio certo, dica e erros que se repetem.
 - Tempo por questão por disciplina comparado ao orçamento da prova (4h, 60 min de redação, ~3:24 por questão).
 - Modelo de lista HTML em tools/lista-modelo.html, com cronômetro por questão, chute e saída pronta para o diário.
+
+## v2.4 (redação)
+- Correção por subitem da grade FCC (item 10.4), evolução da nota com o mínimo 6 e problemas que se repetem.
+- Folha de redação em tools/redacao-modelo.html: sem corretor, linhas estimadas, cronômetro, planejamento e impressão de folha de 30 linhas.
+- Microtreinos registrados à parte; redações à mão marcadas como manuscritas.
