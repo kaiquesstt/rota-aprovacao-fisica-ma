@@ -1487,7 +1487,7 @@
    "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-mmc-mdc-multiplos-e-divisores",
    "title": "MMC, MDC, múltiplos e divisores",
    "reason": "Erro de cálculo",
-   "note": "Q8: Marcou 10h30 (270 min): provável fatoração errada; confirmar com ele.",
+   "note": "Confirmado: errou a conta do mmc.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210083232-5llb",
@@ -1505,7 +1505,7 @@
    "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-razao-proporcao-e-divisao-proporcional",
    "title": "Razão, proporção e divisão proporcional",
    "reason": "Erro conceitual",
-   "note": "Q10: 185 s; confirmar o raciocínio com ele.",
+   "note": "Já estudou várias vezes e sempre esquece o procedimento: precisa de um modo de entender, não de decorar.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210083232-4pv8",
@@ -1516,7 +1516,8 @@
    "marked": "B",
    "answer": "C",
    "seconds": 185,
-   "n": 10
+   "n": 10,
+   "cause": "Fórmula esquecida"
   },
   {
    "id": "e-20261210083232-rowa",
@@ -1541,7 +1542,7 @@
    "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
    "title": "Gráficos e tabelas",
    "reason": "Erro de cálculo",
-   "note": "Q15: 32,5% sai de calcular 75 inscritos na 3ª série (37,5% de 160 = 60, não 75).",
+   "note": "Calculou 30% certo e marcou a alternativa errada.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210083232-yvqm",
@@ -1552,7 +1553,8 @@
    "marked": "E",
    "answer": "C",
    "seconds": 97,
-   "n": 15
+   "n": 15,
+   "cause": "Distração"
   }
  ],
  "simulations": [],
