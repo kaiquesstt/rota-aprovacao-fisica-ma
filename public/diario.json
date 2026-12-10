@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T19:28:37-03:00",
+ "updatedAt": "2026-12-10T19:28:48-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -5318,32 +5318,36 @@
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-10T07:54:35-03:00",
+  "updatedAt": "2026-12-10T19:28:48-03:00",
   "items": [
-   {
-    "title": "Diagnóstico de Matemática e Raciocínio Lógico",
-    "kind": "diagnostico",
-    "why": "Continuar o mapa dos Gerais; com sua formação em Matemática, a expectativa é marcar muita coisa como base sólida e achar só pontos de RL da FCC."
-   },
-   {
-    "title": "Diagnóstico de Física (por blocos)",
-    "kind": "diagnostico",
-    "why": "60 dos 80 pontos estão nos Específicos (peso 2); confirmar o que você já domina e achar os tópicos menos vistos."
-   },
-   {
-    "title": "Diagnóstico de Geografia e História do MA",
-    "kind": "diagnostico",
-    "why": "Conteúdo novo para você; medir o ponto de partida."
-   },
-   {
-    "title": "Diagnóstico de Informática",
-    "kind": "diagnostico",
-    "why": "Você usa na prática; ver como vai na parte teórica que a FCC cobra."
-   },
    {
     "title": "Redação diagnóstica",
     "kind": "redacao",
-    "why": "Medir seu nível em cada critério da grade da FCC: o tema vale 7 dos 10 pontos."
+    "why": "Último passo do diagnóstico: medir sua escrita em cada critério da grade FCC (o tema vale 7 dos 10 pontos)."
+   },
+   {
+    "title": "Português: modos e tempos verbais (indicativo × subjuntivo)",
+    "kind": "estudo",
+    "why": "Base que destrava correlação verbal, concordância e reescrita; foi a lacuna mais clara do diagnóstico.",
+    "topicIds": [
+     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+    ]
+   },
+   {
+    "title": "Física: rotação de corpo rígido (torque, rolamento, momento angular)",
+    "kind": "estudo",
+    "why": "Bloco inteiro errado no diagnóstico e com peso 2 nos Específicos.",
+    "topicIds": [
+     "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao"
+    ]
+   },
+   {
+    "title": "História do MA em pílulas (linha do tempo 1612-1841)",
+    "kind": "estudo",
+    "why": "Página em branco: memória espaçada em blocos curtos rende rápido.",
+    "topicIds": [
+     "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-franca-equinocial-e-fundacao-de-sao-luis"
+    ]
    }
   ]
  },
