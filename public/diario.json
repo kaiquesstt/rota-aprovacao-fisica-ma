@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T07:54:35-03:00",
+ "updatedAt": "2026-12-10T08:32:32-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -78,6 +78,96 @@
    "topicId": "lingua-portuguesa-morfologia-sinonimia-e-antonimia-sinonimia-antonimia-e-substituicao-de-palavras-no-texto",
    "status": "revisando",
    "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-associacao-e-ordenacao-de-informacoes-quadros-logicos",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-verdades-e-mentiras-deducoes-a-partir-de-relacoes",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-sequencias-numericas-de-letras-e-figuras",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-orientacao-espacial-e-temporal-calendarios-relogios",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-argumentos-silogismos-e-validade",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-proposicoes-negacao-e-equivalencias",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-operacoes-e-expressoes-numericas",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-mmc-mdc-multiplos-e-divisores",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-fracoes-e-operacoes-com-fracoes-fracoes-em-problemas",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-razao-proporcao-e-divisao-proporcional",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-regra-de-tres-simples",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-porcentagem-acrescimos-e-descontos-sucessivos",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-media-moda-e-mediana",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-desvio-medio-amplitude-variancia-e-desvio-padrao",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T08:32:32-03:00",
    "origin": "diagnostico"
   }
  ],
@@ -224,6 +314,171 @@
    "durationSeconds": 24,
    "date": "2026-12-10",
    "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210083232-zg7d",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-associacao-e-ordenacao-de-informacoes-quadros-logicos",
+   "topicTitle": "Associação e ordenação de informações (quadros lógicos)",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Raciocínio lógico",
+   "type": "Questões",
+   "durationSeconds": 123,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-gl3z",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-verdades-e-mentiras-deducoes-a-partir-de-relacoes",
+   "topicTitle": "Verdades e mentiras; deduções a partir de relações",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Raciocínio lógico",
+   "type": "Questões",
+   "durationSeconds": 91,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-07tx",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-sequencias-numericas-de-letras-e-figuras",
+   "topicTitle": "Sequências numéricas, de letras e figuras",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Raciocínio lógico",
+   "type": "Questões",
+   "durationSeconds": 36,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-m9y8",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-orientacao-espacial-e-temporal-calendarios-relogios",
+   "topicTitle": "Orientação espacial e temporal (calendários, relógios)",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Raciocínio lógico",
+   "type": "Questões",
+   "durationSeconds": 338,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-2ra9",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-argumentos-silogismos-e-validade",
+   "topicTitle": "Argumentos, silogismos e validade",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Raciocínio lógico",
+   "type": "Questões",
+   "durationSeconds": 63,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-24gu",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-proposicoes-negacao-e-equivalencias",
+   "topicTitle": "Proposições, negação e equivalências",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Raciocínio lógico",
+   "type": "Questões",
+   "durationSeconds": 53,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-13pi",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-operacoes-e-expressoes-numericas",
+   "topicTitle": "Operações e expressões numéricas",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Aritmética",
+   "type": "Questões",
+   "durationSeconds": 35,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-vken",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-mmc-mdc-multiplos-e-divisores",
+   "topicTitle": "MMC, MDC, múltiplos e divisores",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Aritmética",
+   "type": "Questões",
+   "durationSeconds": 98,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-saxh",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-fracoes-e-operacoes-com-fracoes-fracoes-em-problemas",
+   "topicTitle": "Frações em problemas",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Aritmética",
+   "type": "Questões",
+   "durationSeconds": 36,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-ae63",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-razao-proporcao-e-divisao-proporcional",
+   "topicTitle": "Razão, proporção e divisão proporcional",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Aritmética",
+   "type": "Questões",
+   "durationSeconds": 185,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-ntyk",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-regra-de-tres-simples",
+   "topicTitle": "Regra de três simples",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Aritmética",
+   "type": "Questões",
+   "durationSeconds": 83,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-ypwk",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-porcentagem-acrescimos-e-descontos-sucessivos",
+   "topicTitle": "Porcentagem, acréscimos e descontos sucessivos",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Aritmética",
+   "type": "Questões",
+   "durationSeconds": 10,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-yhbt",
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-media-moda-e-mediana",
+   "topicTitle": "Média, moda e mediana",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Estatística",
+   "type": "Questões",
+   "durationSeconds": 78,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-yiut",
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-desvio-medio-amplitude-variancia-e-desvio-padrao",
+   "topicTitle": "Desvio médio, amplitude, variância e desvio padrão",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Estatística",
+   "type": "Questões",
+   "durationSeconds": 34,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210083232-2mkz",
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
+   "topicTitle": "Gráficos e tabelas",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "group": "Estatística",
+   "type": "Questões",
+   "durationSeconds": 97,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00"
   }
  ],
  "questionSessions": [
@@ -608,6 +863,441 @@
      "answer": "B"
     }
    ]
+  },
+  {
+   "id": "q-20261210083232-qwrs",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-associacao-e-ordenacao-de-informacoes-quadros-logicos",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Associação e ordenação de informações (quadros lógicos)",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 123,
+   "secondsPerQuestion": [
+    123
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 123,
+     "marked": "D",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-3k4i",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-verdades-e-mentiras-deducoes-a-partir-de-relacoes",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Verdades e mentiras; deduções a partir de relações",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 91,
+   "secondsPerQuestion": [
+    91
+   ],
+   "perQuestion": [
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 91,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-ruu9",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-sequencias-numericas-de-letras-e-figuras",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Sequências numéricas, de letras e figuras",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 36,
+   "secondsPerQuestion": [
+    36
+   ],
+   "perQuestion": [
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 36,
+     "marked": "D",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-jjz4",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-orientacao-espacial-e-temporal-calendarios-relogios",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Orientação espacial e temporal (calendários, relógios)",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 338,
+   "secondsPerQuestion": [
+    338
+   ],
+   "perQuestion": [
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 338,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-keji",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-argumentos-silogismos-e-validade",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Argumentos, silogismos e validade",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 63,
+   "secondsPerQuestion": [
+    63
+   ],
+   "perQuestion": [
+    {
+     "n": 5,
+     "correct": false,
+     "seconds": 63,
+     "marked": "E",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-ku0j",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-proposicoes-negacao-e-equivalencias",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Proposições, negação e equivalências",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 53,
+   "secondsPerQuestion": [
+    53
+   ],
+   "perQuestion": [
+    {
+     "n": 6,
+     "correct": false,
+     "seconds": 53,
+     "marked": "A",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-wl5n",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-operacoes-e-expressoes-numericas",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Operações e expressões numéricas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 35,
+   "secondsPerQuestion": [
+    35
+   ],
+   "perQuestion": [
+    {
+     "n": 7,
+     "correct": true,
+     "seconds": 35,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-5llb",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-mmc-mdc-multiplos-e-divisores",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "MMC, MDC, múltiplos e divisores",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 98,
+   "secondsPerQuestion": [
+    98
+   ],
+   "perQuestion": [
+    {
+     "n": 8,
+     "correct": false,
+     "seconds": 98,
+     "marked": "E",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-yxs5",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-fracoes-e-operacoes-com-fracoes-fracoes-em-problemas",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Frações em problemas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 36,
+   "secondsPerQuestion": [
+    36
+   ],
+   "perQuestion": [
+    {
+     "n": 9,
+     "correct": true,
+     "seconds": 36,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-4pv8",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-razao-proporcao-e-divisao-proporcional",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Razão, proporção e divisão proporcional",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 185,
+   "secondsPerQuestion": [
+    185
+   ],
+   "perQuestion": [
+    {
+     "n": 10,
+     "correct": false,
+     "seconds": 185,
+     "marked": "B",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-1roe",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-regra-de-tres-simples",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Regra de três simples",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 83,
+   "secondsPerQuestion": [
+    83
+   ],
+   "perQuestion": [
+    {
+     "n": 11,
+     "correct": true,
+     "seconds": 83,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-ztzo",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-porcentagem-acrescimos-e-descontos-sucessivos",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Porcentagem, acréscimos e descontos sucessivos",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 10,
+   "secondsPerQuestion": [
+    10
+   ],
+   "perQuestion": [
+    {
+     "n": 12,
+     "correct": true,
+     "seconds": 10,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-5dni",
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-media-moda-e-mediana",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Média, moda e mediana",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 78,
+   "secondsPerQuestion": [
+    78
+   ],
+   "perQuestion": [
+    {
+     "n": 13,
+     "correct": true,
+     "seconds": 78,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-olgs",
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-desvio-medio-amplitude-variancia-e-desvio-padrao",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Desvio médio, amplitude, variância e desvio padrão",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 34,
+   "secondsPerQuestion": [
+    34
+   ],
+   "perQuestion": [
+    {
+     "n": 14,
+     "correct": false,
+     "seconds": 34,
+     "marked": "C",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210083232-yvqm",
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
+   "discipline": "Matemática e Raciocínio Lógico",
+   "topicTitle": "Gráficos e tabelas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T08:32:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 97,
+   "secondsPerQuestion": [
+    97
+   ],
+   "perQuestion": [
+    {
+     "n": 15,
+     "correct": false,
+     "seconds": 97,
+     "marked": "E",
+     "answer": "C"
+    }
+   ]
   }
  ],
  "errors": [
@@ -755,6 +1445,114 @@
    "answer": "E",
    "seconds": 13,
    "n": 11
+  },
+  {
+   "id": "e-20261210083232-xnh1",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-argumentos-silogismos-e-validade",
+   "title": "Argumentos, silogismos e validade",
+   "reason": "Erro conceitual",
+   "note": "Q5",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210083232-keji",
+   "concept": "Conclusão possível × necessária em silogismo",
+   "asked": "Conclusão necessariamente verdadeira",
+   "reasoning": "'Existe professor que não é músico' é possível, mas os professores podem ser todos músicos. Só 'algum músico é leitor' decorre obrigatoriamente.",
+   "tip": "Procure um diagrama em que a alternativa falhe; se existir, ela não é necessária.",
+   "marked": "E",
+   "answer": "C",
+   "seconds": 63,
+   "n": 5
+  },
+  {
+   "id": "e-20261210083232-vfok",
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-proposicoes-negacao-e-equivalencias",
+   "title": "Proposições, negação e equivalências",
+   "reason": "Erro conceitual",
+   "note": "Q6",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210083232-ku0j",
+   "concept": "Negação da condicional: ~(p→q) ≡ p ∧ ~q",
+   "asked": "Negação de 'Se p, então q'",
+   "reasoning": "Negar a condicional não é negar as duas partes (isso é a inversa). A única situação em que 'se p então q' é falsa é p verdadeiro e q falso.",
+   "tip": "Negação da condicional: MANTÉM a 1ª E NEGA a 2ª (regra do 'MANÉ').",
+   "marked": "A",
+   "answer": "B",
+   "seconds": 53,
+   "n": 6
+  },
+  {
+   "id": "e-20261210083232-618e",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-mmc-mdc-multiplos-e-divisores",
+   "title": "MMC, MDC, múltiplos e divisores",
+   "reason": "Erro de cálculo",
+   "note": "Q8: Marcou 10h30 (270 min): provável fatoração errada; confirmar com ele.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210083232-5llb",
+   "concept": "MMC por fatoração",
+   "asked": "Próximo encontro de ciclos de 12, 18 e 30 min",
+   "reasoning": "mmc(12,18,30) = 2²·3²·5 = 180 min = 3 h → 9h.",
+   "tip": "Fatore e pegue cada primo com o maior expoente.",
+   "marked": "E",
+   "answer": "D",
+   "seconds": 98,
+   "n": 8
+  },
+  {
+   "id": "e-20261210083232-eiq5",
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-razao-proporcao-e-divisao-proporcional",
+   "title": "Razão, proporção e divisão proporcional",
+   "reason": "Erro conceitual",
+   "note": "Q10: 185 s; confirmar o raciocínio com ele.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210083232-4pv8",
+   "concept": "Divisão inversamente proporcional",
+   "asked": "Parte de quem tem 3 faltas",
+   "reasoning": "Inverso de 2, 3, 6 = 1/2, 1/3, 1/6 → ×6 = 3, 2, 1 (soma 6). 7.200/6 = 1.200 → 2 partes = 2.400.",
+   "tip": "Inverta, tire o mmc para virar inteiros e só então divida.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 185,
+   "n": 10
+  },
+  {
+   "id": "e-20261210083232-rowa",
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-desvio-medio-amplitude-variancia-e-desvio-padrao",
+   "title": "Desvio médio, amplitude, variância e desvio padrão",
+   "reason": "Fórmula esquecida",
+   "note": "Q14",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210083232-olgs",
+   "concept": "Desvio padrão = √variância",
+   "asked": "Desvio padrão de {2,4,6,8,10}",
+   "reasoning": "Média 6; soma dos desvios² = 40; variância = 40/5 = 8; DP = √8 = 2√2.",
+   "tip": "Variância é a média dos quadrados dos desvios; DP é a raiz dela.",
+   "marked": "C",
+   "answer": "B",
+   "seconds": 34,
+   "n": 14
+  },
+  {
+   "id": "e-20261210083232-l590",
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
+   "title": "Gráficos e tabelas",
+   "reason": "Erro de cálculo",
+   "note": "Q15: 32,5% sai de calcular 75 inscritos na 3ª série (37,5% de 160 = 60, não 75).",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210083232-yvqm",
+   "concept": "Porcentagem de valor e média ponderada",
+   "asked": "% do total inscrito na oficina",
+   "reasoning": "25% de 240 = 60; 30% de 200 = 60; 37,5% de 160 = 60 → 180/600 = 30%.",
+   "tip": "37,5% = 3/8.",
+   "marked": "E",
+   "answer": "C",
+   "seconds": 97,
+   "n": 15
   }
  ],
  "simulations": [],
@@ -779,6 +1577,29 @@
     "lingua-portuguesa-morfologia-pronomes-colocacao-pronominal",
     "lingua-portuguesa-reescrita-e-redacao-oficial-redacao-confronto-e-reconhecimento-de-frases-corretas-e-incorretas-organizacao-e-reorganizacao-de-oracoes-e-periodos-equivalencia-e-transformacao-de-estruturas-reescrita-e-equivalencia-de-estruturas",
     "lingua-portuguesa-morfologia-sinonimia-e-antonimia-sinonimia-antonimia-e-substituicao-de-palavras-no-texto"
+   ]
+  },
+  {
+   "id": "nota-20261210083232-wtow",
+   "date": "2026-12-10",
+   "title": "Diagnóstico de Mat/RL 1",
+   "text": "9/15 em 22:40 (1:31/questão), nenhum chute. Base de aritmética e lógica de dedução boa (quadro lógico, verdades e mentiras, sequências, frações, regra de três, porcentagem, média). Lacunas de conteúdo FCC: negação da condicional e silogismo (possível × necessário). Erros de cálculo/atenção em MMC e porcentagem; esqueceu a definição de desvio padrão. Calendário certo mas em 5:38: falta o atalho do resto da divisão por 7.",
+   "topicIds": [
+    "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-associacao-e-ordenacao-de-informacoes-quadros-logicos",
+    "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-verdades-e-mentiras-deducoes-a-partir-de-relacoes",
+    "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-sequencias-numericas-de-letras-e-figuras",
+    "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-orientacao-espacial-e-temporal-calendarios-relogios",
+    "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-argumentos-silogismos-e-validade",
+    "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-proposicoes-negacao-e-equivalencias",
+    "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-operacoes-e-expressoes-numericas",
+    "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-mmc-mdc-multiplos-e-divisores",
+    "matematica-e-raciocinio-logico-aritmetica-fracoes-e-operacoes-com-fracoes-fracoes-em-problemas",
+    "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-razao-proporcao-e-divisao-proporcional",
+    "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-regra-de-tres-simples",
+    "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-porcentagem-acrescimos-e-descontos-sucessivos",
+    "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-media-moda-e-mediana",
+    "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-desvio-medio-amplitude-variancia-e-desvio-padrao",
+    "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas"
    ]
   }
  ],
@@ -889,6 +1710,96 @@
    "topicId": "lingua-portuguesa-morfologia-sinonimia-e-antonimia-sinonimia-antonimia-e-substituicao-de-palavras-no-texto",
    "status": "revisando",
    "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-associacao-e-ordenacao-de-informacoes-quadros-logicos",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-estrutura-logica-de-relacoes-arbitrarias-entre-pessoas-lugares-objetos-ou-eventos-ficticios-verdades-e-mentiras-deducoes-a-partir-de-relacoes",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-sequencias-numericas-de-letras-e-figuras",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-raciocinio-verbal-matematico-sequencial-orientacao-espacial-e-temporal-formacao-de-conceitos-discriminacao-de-elementos-orientacao-espacial-e-temporal-calendarios-relogios",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-argumentos-silogismos-e-validade",
+   "status": "estudando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-raciocinio-logico-compreensao-do-processo-logico-que-a-partir-de-hipoteses-conduz-de-forma-valida-a-conclusoes-proposicoes-negacao-e-equivalencias",
+   "status": "estudando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-operacoes-e-expressoes-numericas",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-numeros-inteiros-e-racionais-operacoes-expressoes-numericas-multiplos-e-divisores-problemas-mmc-mdc-multiplos-e-divisores",
+   "status": "estudando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-fracoes-e-operacoes-com-fracoes-fracoes-em-problemas",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-razao-proporcao-e-divisao-proporcional",
+   "status": "estudando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-regra-de-tres-simples",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-aritmetica-razoes-e-proporcoes-divisao-em-partes-proporcionais-regra-de-tres-porcentagem-acrescimos-e-descontos-porcentagem-acrescimos-e-descontos-sucessivos",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-media-moda-e-mediana",
+   "status": "revisando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-desvio-medio-amplitude-variancia-e-desvio-padrao",
+   "status": "estudando",
+   "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
+   "status": "estudando",
+   "date": "2026-12-10T08:32:32-03:00",
    "origin": "diagnostico"
   }
  ]
