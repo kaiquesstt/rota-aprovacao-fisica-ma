@@ -2850,7 +2850,7 @@
    "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-calorimetria-e-mudancas-de-estado",
    "title": "Calorimetria e mudanças de estado",
    "reason": "Erro conceitual",
-   "note": "Q6",
+   "note": "Montou a equação certa, mas errou o sinal: 4T = −40 → T = −10 °C. Resultado negativo = sinal de que o calor não basta para derreter todo o gelo (hipótese falha).",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210135028-s96r",
@@ -2861,14 +2861,15 @@
    "marked": "B",
    "answer": "C",
    "seconds": 302,
-   "n": 6
+   "n": 6,
+   "cause": "Erro de cálculo"
   },
   {
    "id": "e-20261210135028-ay8d",
    "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-gas-ideal-e-teoria-cinetica",
    "title": "Gás ideal e teoria cinética",
    "reason": "Distração",
-   "note": "Q7",
+   "note": "Fez p/T com Celsius (2/27 = p/177): não converteu para kelvin. Não foi pressa.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210135028-tqyd",
@@ -2879,14 +2880,15 @@
    "marked": "E",
    "answer": "C",
    "seconds": 71,
-   "n": 7
+   "n": 7,
+   "cause": "Erro conceitual"
   },
   {
    "id": "e-20261210135028-ofpk",
    "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-2-lei-entropia-maquinas-termicas-e-carnot",
    "title": "2ª Lei, entropia, máquinas térmicas e Carnot",
    "reason": "Erro conceitual",
-   "note": "Q9",
+   "note": "Usou η = T_f/T_q (sem o \"1 −\") e em Celsius: 127/527 ≈ 24%.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210135028-dl99",
@@ -2897,7 +2899,8 @@
    "marked": "A",
    "answer": "B",
    "seconds": 49,
-   "n": 9
+   "n": 9,
+   "cause": "Fórmula esquecida"
   },
   {
    "id": "e-20261210135028-5665",
@@ -2922,7 +2925,7 @@
    "topicId": "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores",
    "title": "Associação de resistores",
    "reason": "Erro conceitual",
-   "note": "Q12",
+   "note": "Calculou o paralelo certo (3 Ω); provável: chegou a 9 Ω e marcou 9 A.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210135028-a6gw",
@@ -2933,7 +2936,8 @@
    "marked": "E",
    "answer": "C",
    "seconds": 90,
-   "n": 12
+   "n": 12,
+   "cause": "Distração"
   }
  ],
  "simulations": [],
@@ -3007,7 +3011,7 @@
    "id": "nota-20261210135028-rdl5",
    "date": "2026-12-10",
    "title": "Diagnóstico de Física 2 (Ondas, Termo, Eletro)",
-   "text": "4/12 em 16 min (1 acerto no chute), feito à noite após o trabalho. Acertou dilatação do furo, 1ª lei isotérmica e E/V no centro do quadrado (conceito qualitativo ok). Erros concentrados em relações quantitativas: T ∝ √L, tubo fechado λ/4, condição de interferência, teste de fusão na calorimetria, kelvin (gás e Carnot), associação mista. Termologia, que ele considera forte, teve 2 erros por Celsius: provavelmente cansaço/pressa (respostas rápidas) somado a fórmulas enferrujadas. Confirmar em revisão com descanso antes de concluir.",
+   "text": "4/12 em 16 min (1 acerto no chute), feito à noite após o trabalho. Acertou dilatação do furo, 1ª lei isotérmica e E/V no centro do quadrado (conceito qualitativo ok). Erros concentrados em relações quantitativas: T ∝ √L, tubo fechado λ/4, condição de interferência, teste de fusão na calorimetria, kelvin (gás e Carnot), associação mista. Pelos cálculos que ele mandou: calorimetria com equação certa e erro de sinal (T = −10 seria o alerta de gelo sobrando); gás e Carnot feitos em Celsius e Carnot sem o '1 −': lacuna real de uso do kelvin, não pressa; resistores com paralelo certo e provável troca de Ω por A.",
    "topicIds": [
     "fisica-ondulatoria-movimento-harmonico-simples-massa-mola-e-pendulo-simples",
     "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-grandezas-e-classificacao-das-ondas",
