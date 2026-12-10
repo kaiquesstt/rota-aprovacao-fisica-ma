@@ -1,13 +1,786 @@
 {
  "version": 1,
- "updatedAt": "2026-12-09T21:33:26-03:00",
- "progress": [],
- "sessions": [],
- "questionSessions": [],
- "errors": [],
+ "updatedAt": "2026-12-10T07:50:02-03:00",
+ "progress": [
+  {
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-inferencia-intencao-e-ponto-de-vista-do-autor",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-denotacao-e-conotacao-figuras-de-linguagem-intertextualidade-denotacao-conotacao-e-figuras-de-linguagem",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-vozes-do-verbo-e-transposicao-de-voz",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-conectivos-valor-semantico-e-substituicao",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-ortografia-e-acentuacao-emprego-do-sinal-indicativo-de-crase-crase-regra-geral-e-casos-obrigatorios",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-regencia-nominal-e-regencia-verbal-regencia-verbal",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-pontuacao-virgula",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-pronomes-colocacao-pronominal",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-reescrita-e-redacao-oficial-redacao-confronto-e-reconhecimento-de-frases-corretas-e-incorretas-organizacao-e-reorganizacao-de-oracoes-e-periodos-equivalencia-e-transformacao-de-estruturas-reescrita-e-equivalencia-de-estruturas",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-sinonimia-e-antonimia-sinonimia-antonimia-e-substituicao-de-palavras-no-texto",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  }
+ ],
+ "sessions": [
+  {
+   "id": "s-20261210075002-ncn0",
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
+   "topicTitle": "Ideia central, informações explícitas e implícitas",
+   "discipline": "Língua Portuguesa",
+   "group": "Texto e interpretação",
+   "type": "Questões",
+   "durationSeconds": 136,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-jwnp",
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-inferencia-intencao-e-ponto-de-vista-do-autor",
+   "topicTitle": "Inferência, intenção e ponto de vista do autor",
+   "discipline": "Língua Portuguesa",
+   "group": "Texto e interpretação",
+   "type": "Questões",
+   "durationSeconds": 27,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-znv4",
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-denotacao-e-conotacao-figuras-de-linguagem-intertextualidade-denotacao-conotacao-e-figuras-de-linguagem",
+   "topicTitle": "Denotação, conotação e figuras de linguagem",
+   "discipline": "Língua Portuguesa",
+   "group": "Texto e interpretação",
+   "type": "Questões",
+   "durationSeconds": 21,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-v1fa",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "discipline": "Língua Portuguesa",
+   "group": "Morfologia",
+   "type": "Questões",
+   "durationSeconds": 48,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-4czd",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-vozes-do-verbo-e-transposicao-de-voz",
+   "topicTitle": "Vozes do verbo e transposição de voz",
+   "discipline": "Língua Portuguesa",
+   "group": "Morfologia",
+   "type": "Questões",
+   "durationSeconds": 45,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-6hpv",
+   "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-conectivos-valor-semantico-e-substituicao",
+   "topicTitle": "Conectivos: valor semântico e substituição",
+   "discipline": "Língua Portuguesa",
+   "group": "Sintaxe",
+   "type": "Questões",
+   "durationSeconds": 62,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-3ybb",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "topicTitle": "Concordância verbal",
+   "discipline": "Língua Portuguesa",
+   "group": "Sintaxe",
+   "type": "Questões",
+   "durationSeconds": 46,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-xq86",
+   "topicId": "lingua-portuguesa-ortografia-e-acentuacao-emprego-do-sinal-indicativo-de-crase-crase-regra-geral-e-casos-obrigatorios",
+   "topicTitle": "Crase: regra geral e casos obrigatórios",
+   "discipline": "Língua Portuguesa",
+   "group": "Ortografia e acentuação",
+   "type": "Questões",
+   "durationSeconds": 16,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-itr7",
+   "topicId": "lingua-portuguesa-sintaxe-regencia-nominal-e-regencia-verbal-regencia-verbal",
+   "topicTitle": "Regência verbal",
+   "discipline": "Língua Portuguesa",
+   "group": "Sintaxe",
+   "type": "Questões",
+   "durationSeconds": 64,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-brii",
+   "topicId": "lingua-portuguesa-sintaxe-pontuacao-virgula",
+   "topicTitle": "Vírgula",
+   "discipline": "Língua Portuguesa",
+   "group": "Sintaxe",
+   "type": "Questões",
+   "durationSeconds": 45,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-l6o1",
+   "topicId": "lingua-portuguesa-morfologia-pronomes-colocacao-pronominal",
+   "topicTitle": "Colocação pronominal",
+   "discipline": "Língua Portuguesa",
+   "group": "Morfologia",
+   "type": "Questões",
+   "durationSeconds": 13,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-uet8",
+   "topicId": "lingua-portuguesa-reescrita-e-redacao-oficial-redacao-confronto-e-reconhecimento-de-frases-corretas-e-incorretas-organizacao-e-reorganizacao-de-oracoes-e-periodos-equivalencia-e-transformacao-de-estruturas-reescrita-e-equivalencia-de-estruturas",
+   "topicTitle": "Reescrita e equivalência de estruturas",
+   "discipline": "Língua Portuguesa",
+   "group": "Reescrita e redação oficial",
+   "type": "Questões",
+   "durationSeconds": 56,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  },
+  {
+   "id": "s-20261210075002-78ow",
+   "topicId": "lingua-portuguesa-morfologia-sinonimia-e-antonimia-sinonimia-antonimia-e-substituicao-de-palavras-no-texto",
+   "topicTitle": "Sinonímia, antonímia e substituição de palavras no texto",
+   "discipline": "Língua Portuguesa",
+   "group": "Morfologia",
+   "type": "Questões",
+   "durationSeconds": 24,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00"
+  }
+ ],
+ "questionSessions": [
+  {
+   "id": "q-20261210075002-dn1n",
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Ideia central, informações explícitas e implícitas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 136,
+   "secondsPerQuestion": [
+    136
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 136,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-5u9g",
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-inferencia-intencao-e-ponto-de-vista-do-autor",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Inferência, intenção e ponto de vista do autor",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 27,
+   "secondsPerQuestion": [
+    27
+   ],
+   "perQuestion": [
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 27,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-80j5",
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-denotacao-e-conotacao-figuras-de-linguagem-intertextualidade-denotacao-conotacao-e-figuras-de-linguagem",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Denotação, conotação e figuras de linguagem",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 21,
+   "secondsPerQuestion": [
+    21
+   ],
+   "perQuestion": [
+    {
+     "n": 3,
+     "correct": false,
+     "seconds": 21,
+     "marked": "C",
+     "answer": "A",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-qcnl",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 48,
+   "secondsPerQuestion": [
+    48
+   ],
+   "perQuestion": [
+    {
+     "n": 4,
+     "correct": false,
+     "seconds": 48,
+     "marked": "E",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-dgdh",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-vozes-do-verbo-e-transposicao-de-voz",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Vozes do verbo e transposição de voz",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 45,
+   "secondsPerQuestion": [
+    45
+   ],
+   "perQuestion": [
+    {
+     "n": 5,
+     "correct": false,
+     "seconds": 45,
+     "marked": "D",
+     "answer": "A",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-j17l",
+   "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-conectivos-valor-semantico-e-substituicao",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Conectivos: valor semântico e substituição",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 62,
+   "secondsPerQuestion": [
+    62
+   ],
+   "perQuestion": [
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 62,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-yyui",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 46,
+   "secondsPerQuestion": [
+    46
+   ],
+   "perQuestion": [
+    {
+     "n": 7,
+     "correct": false,
+     "seconds": 46,
+     "marked": "B",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-tl21",
+   "topicId": "lingua-portuguesa-ortografia-e-acentuacao-emprego-do-sinal-indicativo-de-crase-crase-regra-geral-e-casos-obrigatorios",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Crase: regra geral e casos obrigatórios",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 16,
+   "secondsPerQuestion": [
+    16
+   ],
+   "perQuestion": [
+    {
+     "n": 8,
+     "correct": false,
+     "seconds": 16,
+     "marked": "A",
+     "answer": "D",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-t6wa",
+   "topicId": "lingua-portuguesa-sintaxe-regencia-nominal-e-regencia-verbal-regencia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Regência verbal",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 64,
+   "secondsPerQuestion": [
+    64
+   ],
+   "perQuestion": [
+    {
+     "n": 9,
+     "correct": false,
+     "seconds": 64,
+     "marked": "A",
+     "answer": "B",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-5z2v",
+   "topicId": "lingua-portuguesa-sintaxe-pontuacao-virgula",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Vírgula",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 45,
+   "secondsPerQuestion": [
+    45
+   ],
+   "perQuestion": [
+    {
+     "n": 10,
+     "correct": false,
+     "seconds": 45,
+     "marked": "D",
+     "answer": "E"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-npp9",
+   "topicId": "lingua-portuguesa-morfologia-pronomes-colocacao-pronominal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Colocação pronominal",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 13,
+   "secondsPerQuestion": [
+    13
+   ],
+   "perQuestion": [
+    {
+     "n": 11,
+     "correct": false,
+     "seconds": 13,
+     "marked": "B",
+     "answer": "E",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-g89b",
+   "topicId": "lingua-portuguesa-reescrita-e-redacao-oficial-redacao-confronto-e-reconhecimento-de-frases-corretas-e-incorretas-organizacao-e-reorganizacao-de-oracoes-e-periodos-equivalencia-e-transformacao-de-estruturas-reescrita-e-equivalencia-de-estruturas",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Reescrita e equivalência de estruturas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 56,
+   "secondsPerQuestion": [
+    56
+   ],
+   "perQuestion": [
+    {
+     "n": 12,
+     "correct": true,
+     "seconds": 56,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210075002-v5h5",
+   "topicId": "lingua-portuguesa-morfologia-sinonimia-e-antonimia-sinonimia-antonimia-e-substituicao-de-palavras-no-texto",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Sinonímia, antonímia e substituição de palavras no texto",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T07:50:02-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 24,
+   "secondsPerQuestion": [
+    24
+   ],
+   "perQuestion": [
+    {
+     "n": 13,
+     "correct": true,
+     "seconds": 24,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  }
+ ],
+ "errors": [
+  {
+   "id": "e-20261210075002-w0g2",
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-denotacao-e-conotacao-figuras-de-linguagem-intertextualidade-denotacao-conotacao-e-figuras-de-linguagem",
+   "title": "Denotação, conotação e figuras de linguagem",
+   "reason": "Erro conceitual",
+   "note": "Q3: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210075002-80j5",
+   "concept": "Comparação × metáfora (conectivo 'como')",
+   "asked": "Figura em 'a memória funcionasse como um arquivo'",
+   "reasoning": "Aproximação explícita com conectivo (como, tal qual) = comparação; sem conectivo = metáfora.",
+   "tip": "Tem 'como'? Comparação.",
+   "marked": "C",
+   "answer": "A",
+   "seconds": 21,
+   "n": 3
+  },
+  {
+   "id": "e-20261210075002-zkjo",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "title": "Correlação de tempos e modos verbais",
+   "reason": "Erro conceitual",
+   "note": "Q4: Não marcou chute: achou que estava certo.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210075002-qcnl",
+   "concept": "Correlação subjuntivo × indicativo (concessiva com 'embora')",
+   "asked": "Frase com correlação verbal correta",
+   "reasoning": "Se + mais-que-perfeito do subj. (tivessem investigado) → futuro do pretérito (acreditaríamos). Embora + presente do subj. (seja) → oração principal no indicativo (serve), não 'servisse'.",
+   "tip": "Só a oração subordinada vai para o subjuntivo; a principal segue no indicativo.",
+   "marked": "E",
+   "answer": "D",
+   "seconds": 48,
+   "n": 4
+  },
+  {
+   "id": "e-20261210075002-7jmd",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-vozes-do-verbo-e-transposicao-de-voz",
+   "title": "Vozes do verbo e transposição de voz",
+   "reason": "Erro conceitual",
+   "note": "Q5: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210075002-dgdh",
+   "concept": "Passiva analítica: manter o tempo do auxiliar e concordar o particípio com o novo sujeito",
+   "asked": "Forma verbal da passiva de 'podem descrever fatos'",
+   "reasoning": "Objeto vira sujeito (fatos); auxiliar no mesmo tempo (podem) + ser + particípio concordando com fatos: podem ser descritos.",
+   "tip": "Mesmo tempo, + SER, particípio concorda com o objeto que virou sujeito.",
+   "marked": "D",
+   "answer": "A",
+   "seconds": 45,
+   "n": 5
+  },
+  {
+   "id": "e-20261210075002-0874",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q7: Não marcou chute: provavelmente concordou com 'aos pesquisadores'.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210075002-yyui",
+   "concept": "Sujeito oracional (verbo no singular) e sujeito posposto",
+   "asked": "Qual verbo vai para o plural",
+   "reasoning": "Em 'Não cabe aos pesquisadores julgar...', o sujeito é a oração 'julgar a sinceridade' (singular); 'aos pesquisadores' é objeto indireto. Em 'Existem diversas formas', o sujeito vem depois do verbo e é plural.",
+   "tip": "Ache o sujeito antes de flexionar: termo com preposição nunca é sujeito.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 46,
+   "n": 7
+  },
+  {
+   "id": "e-20261210075002-k7ws",
+   "topicId": "lingua-portuguesa-ortografia-e-acentuacao-emprego-do-sinal-indicativo-de-crase-crase-regra-geral-e-casos-obrigatorios",
+   "title": "Crase: regra geral e casos obrigatórios",
+   "reason": "Erro conceitual",
+   "note": "Q8: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210075002-tl21",
+   "concept": "Crase: 'a' singular antes de palavra no plural",
+   "asked": "Crase correta",
+   "reasoning": "'à lembranças' está errado: se houvesse artigo seria 'às lembranças'; 'a' sozinho antes de plural é só preposição. Correta: serve à reprodução (servir a + a reprodução).",
+   "tip": "Troque por masculino: 'serve ao objetivo' → tem crase.",
+   "marked": "A",
+   "answer": "D",
+   "seconds": 16,
+   "n": 8
+  },
+  {
+   "id": "e-20261210075002-f18j",
+   "topicId": "lingua-portuguesa-sintaxe-regencia-nominal-e-regencia-verbal-regencia-verbal",
+   "title": "Regência verbal",
+   "reason": "Erro conceitual",
+   "note": "Q9: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210075002-t6wa",
+   "concept": "Regência de preferir (preferir algo a algo, sem 'mais... do que')",
+   "asked": "Regência correta",
+   "reasoning": "Preferir não aceita 'mais' nem 'do que': prefere X a Y. Aspirar (desejar) pede 'a'. Implicar (acarretar) é direto; assistir (ver) pede 'a'; lembrar-se de.",
+   "tip": "Os 5 clássicos da FCC: preferir, aspirar, assistir, implicar, lembrar/esquecer.",
+   "marked": "A",
+   "answer": "B",
+   "seconds": 64,
+   "n": 9
+  },
+  {
+   "id": "e-20261210075002-opnl",
+   "topicId": "lingua-portuguesa-sintaxe-pontuacao-virgula",
+   "title": "Vírgula",
+   "reason": "Erro conceitual",
+   "note": "Q10: Não marcou chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210075002-5z2v",
+   "concept": "Vírgula antes (não depois) da conjunção adversativa 'mas'",
+   "asked": "Pontuação correta",
+   "reasoning": "'Não se trata de mentira, mas da natureza...': a vírgula separa as orações e fica antes do 'mas'. A correta isolava a expressão intercalada 'segundo os pesquisadores'.",
+   "tip": "Mas: vírgula antes. Expressão intercalada: vírgula dos dois lados.",
+   "marked": "D",
+   "answer": "E",
+   "seconds": 45,
+   "n": 10
+  },
+  {
+   "id": "e-20261210075002-a2hd",
+   "topicId": "lingua-portuguesa-morfologia-pronomes-colocacao-pronominal",
+   "title": "Colocação pronominal",
+   "reason": "Erro conceitual",
+   "note": "Q11: Chute rápido (13 s).",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210075002-npp9",
+   "concept": "Próclise obrigatória (palavras atrativas) e pronome no início da frase",
+   "asked": "Colocação correta",
+   "reasoning": "Não se começa frase com pronome oblíquo átono ('Me parece' está errado). 'que', 'não', 'jamais', 'quem' atraem o pronome para antes do verbo.",
+   "tip": "Atrativo antes? Próclise. Início de frase? Ênclise.",
+   "marked": "B",
+   "answer": "E",
+   "seconds": 13,
+   "n": 11
+  }
+ ],
  "simulations": [],
  "discursives": [],
- "tutorNotes": [],
+ "tutorNotes": [
+  {
+   "id": "nota-20261210075002-1c9s",
+   "date": "2026-12-10",
+   "title": "Diagnóstico de Português 1",
+   "text": "5/13 em 10:03 (46 s/questão, bem abaixo do orçamento da prova). Leitura e sentido estão bem: acertou ideia central, inferência, conectivos, reescrita e sinonímia. Todas as 8 questões de norma gramatical foram erradas (5 no chute: figuras, voz passiva, crase, regência, colocação; 3 com convicção: correlação verbal, concordância com sujeito oracional, vírgula antes do 'mas'). Ponto de partida claro: a gramática normativa, não a interpretação. Uma questão por unidade só aponta a direção; confirmar com listas por assunto.",
+   "topicIds": [
+    "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
+    "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-inferencia-intencao-e-ponto-de-vista-do-autor",
+    "lingua-portuguesa-texto-e-interpretacao-denotacao-e-conotacao-figuras-de-linguagem-intertextualidade-denotacao-conotacao-e-figuras-de-linguagem",
+    "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+    "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-vozes-do-verbo-e-transposicao-de-voz",
+    "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-conectivos-valor-semantico-e-substituicao",
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+    "lingua-portuguesa-ortografia-e-acentuacao-emprego-do-sinal-indicativo-de-crase-crase-regra-geral-e-casos-obrigatorios",
+    "lingua-portuguesa-sintaxe-regencia-nominal-e-regencia-verbal-regencia-verbal",
+    "lingua-portuguesa-sintaxe-pontuacao-virgula",
+    "lingua-portuguesa-morfologia-pronomes-colocacao-pronominal",
+    "lingua-portuguesa-reescrita-e-redacao-oficial-redacao-confronto-e-reconhecimento-de-frases-corretas-e-incorretas-organizacao-e-reorganizacao-de-oracoes-e-periodos-equivalencia-e-transformacao-de-estruturas-reescrita-e-equivalencia-de-estruturas",
+    "lingua-portuguesa-morfologia-sinonimia-e-antonimia-sinonimia-antonimia-e-substituicao-de-palavras-no-texto"
+   ]
+  }
+ ],
  "plan": {
   "updatedAt": "2026-12-09T21:33:26-03:00",
   "items": [
@@ -28,5 +801,84 @@
    }
   ]
  },
- "statusLog": []
+ "statusLog": [
+  {
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
+   "status": "revisando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-inferencia-intencao-e-ponto-de-vista-do-autor",
+   "status": "revisando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-texto-e-interpretacao-denotacao-e-conotacao-figuras-de-linguagem-intertextualidade-denotacao-conotacao-e-figuras-de-linguagem",
+   "status": "estudando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "estudando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-vozes-do-verbo-e-transposicao-de-voz",
+   "status": "estudando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-conectivos-valor-semantico-e-substituicao",
+   "status": "revisando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-ortografia-e-acentuacao-emprego-do-sinal-indicativo-de-crase-crase-regra-geral-e-casos-obrigatorios",
+   "status": "estudando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-regencia-nominal-e-regencia-verbal-regencia-verbal",
+   "status": "estudando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-pontuacao-virgula",
+   "status": "estudando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-pronomes-colocacao-pronominal",
+   "status": "estudando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-reescrita-e-redacao-oficial-redacao-confronto-e-reconhecimento-de-frases-corretas-e-incorretas-organizacao-e-reorganizacao-de-oracoes-e-periodos-equivalencia-e-transformacao-de-estruturas-reescrita-e-equivalencia-de-estruturas",
+   "status": "revisando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-sinonimia-e-antonimia-sinonimia-antonimia-e-substituicao-de-palavras-no-texto",
+   "status": "revisando",
+   "date": "2026-12-10T07:50:02-03:00",
+   "origin": "diagnostico"
+  }
+ ]
 }
