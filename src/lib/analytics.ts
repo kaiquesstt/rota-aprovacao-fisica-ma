@@ -95,47 +95,6 @@ export const dailySeries=(s:AppState,days=15)=>Array.from({length:days},(_,i)=>{
 
 // Mapa de calor: 5 semanas (segunda a domingo), terminando na semana atual
 export const activityHeatmap=(s:AppState,weeks=5)=>{const start=dateStr(weekStart(-(weeks-1)));return Array.from({length:weeks*7},(_,i)=>{const date=addDays(start,i);const future=date>today();const seconds=s.sessions.filter(x=>x.date===date).reduce((a,b)=>a+b.durationSeconds,0);const questions=s.questionSessions.filter(x=>x.date===date).reduce((a,b)=>a+b.total,0);return {date,future,minutes:Math.round(seconds/60),questions,score:future?-1:Math.min(4,Math.ceil((seconds/60+questions*1.5)/35))}})}
-// ---------- Prioridade ----------
-// Rendimento = questões esperadas por hora de estudo da disciplina (questões no edital ÷ horas estimadas no mapa).
-// Específicos têm peso 2 na nota objetiva (item 9.2). Português ganha um extra porque a redação
-// (eliminatória, mínimo 6) dá 3 pontos só para norma-padrão (item 10.4.2).
-export const REDACAO_BOOST=1.3
-const boostOf=(d:string)=>PART_WEIGHT[partOf(d)]*(d==='Língua Portuguesa'?REDACAO_BOOST:1)
-const disciplineHours:Record<string,number>=topics.reduce((a,t)=>{a[t.discipline]=(a[t.discipline]||0)+t.minutes/60;return a},{} as Record<string,number>)
-const rawYield=(d:string)=>(disciplineWeights[d]||0)/Math.max(1,disciplineHours[d]||1)
-const avgYield=Object.keys(disciplineWeights).reduce((a,d)=>a+rawYield(d),0)/Math.max(1,Object.keys(disciplineWeights).length)
-export const yieldFactor=(d:string)=>Math.max(.7,Math.min(1.6,rawYield(d)*boostOf(d)/avgYield))
-const PART_BONUS:Record<PartStatus,number>={risco:16,atencao:9,sem_dados:5,seguro:0}
-export type Priority={score:number;reasons:string[]}
-export function priorityInfo(s:AppState,t:Topic,ps=partStats(s)):Priority{
-  const p=getProgress(s,t.id),acc=accuracyForTopic(s,t.id),last=p.updatedAt?dateStr(new Date(p.updatedAt)):null,stale=last?Math.max(0,Math.min(30,daysBetween(last,today()))):30,errs=s.errors.filter(e=>e.topicId===t.id&&!e.resolved).length
-  const need=(acc===null?18:Math.max(0,(75-acc)*.9))+Math.min(25,stale*.85)+({nao_iniciado:22,estudando:14,revisando:8,dominado:0}[p.status])+Math.min(16,errs*4)
-  const pid=partOf(t.discipline),yf=yieldFactor(t.discipline),part=ps[pid],other=ps[pid==='basicos'?'especificos':'basicos']
-  // Parte ainda sem medição enquanto a outra já tem: empurra para medir antes que vire surpresa no corte
-  const unmeasured=part.status==='sem_dados'&&other.status!=='sem_dados'
-  const bonus=unmeasured?14:PART_BONUS[part.status]
-  const reasons:string[]=[]
-  if(partOf(t.discipline)==='especificos')reasons.push('Física: 30 questões com peso 2')
-  else if(t.discipline==='Língua Portuguesa')reasons.push('Português também decide a redação')
-  else if(yf>=1.05)reasons.push(`${t.discipline} rende bem por hora de estudo`)
-  if(part.status==='risco')reasons.push(`${part.label} abaixo da linha de corte (${part.accuracy}%)`)
-  else if(part.status==='atencao')reasons.push(`${part.label} com pouca margem sobre o corte (${part.accuracy}%)`)
-  if(unmeasured)reasons.push(`${part.label} ainda sem questões suficientes para medir o corte`)
-  if(errs)reasons.push(`${errs} erro(s) em aberto`)
-  if(acc!==null&&acc<60)reasons.push(`${acc}% de acertos neste conteúdo`)
-  if(p.status==='nao_iniciado'&&reasons.length<2)reasons.push('ainda não iniciado')
-  return {score:Math.round(Math.min(100,need*.8*yf+bonus)),reasons}
-}
-export const priorityScore=(s:AppState,t:Topic)=>priorityInfo(s,t).score
-// Fila sugerida: maiores prioridades, com no máximo `perDiscipline` unidades da mesma disciplina para não virar uma lista de uma matéria só
-export function suggestionQueue(s:AppState,n=8,perDiscipline=2,exclude:string[]=[]){
-  const ps=partStats(s),count:Record<string,number>={}
-  const ranked=topics.filter(t=>!exclude.includes(t.id)).map(t=>({t,...priorityInfo(s,t,ps)})).filter(x=>x.score>0).sort((a,b)=>b.score-a.score)
-  const out:typeof ranked=[]
-  for(const x of ranked){if(out.length>=n)break;if((count[x.t.discipline]||0)>=perDiscipline)continue;count[x.t.discipline]=(count[x.t.discipline]||0)+1;out.push(x)}
-  return out
-}
-export const nextTopic=(s:AppState)=>{const ps=partStats(s);let best:Topic|undefined,bs=-1;for(const t of topics){const sc=priorityInfo(s,t,ps).score;if(sc>bs||(sc===bs&&best&&(disciplineWeights[t.discipline]||0)>(disciplineWeights[best.discipline]||0))){best=t;bs=sc}}return best}
 export const xpInfo=(s:AppState)=>{const xp=Math.round(totalStudySeconds(s)/60)+totalQuestions(s)*2+topics.filter(t=>getProgress(s,t.id).status==='dominado').length*45+s.errors.filter(e=>e.resolved).length*20;const level=Math.floor(xp/500)+1;return {xp,level,current:xp%500,next:500}}
 export const recentActivity=(s:AppState)=>[
   ...s.sessions.map(x=>({date:x.createdAt||`${x.date}T12:00:00`,kind:'Estudo',title:x.topicTitle||'Sessão de estudo',detail:`${Math.round(x.durationSeconds/60)} min`})),
@@ -184,20 +143,6 @@ export function achievementData(s:AppState):AchievementInfo[]{
   return list.map(a=>{const raw=Number.isFinite(a.current)?a.current:0;const done=raw>=a.target&&(a.extra===undefined||a.extra);const pct=Math.max(0,Math.min(100,Math.round(raw/a.target*100)));return {...a,done,pct,currentLabel:`${raw}${a.suffix||''}`,targetLabel:`${a.target}${a.suffix||''}`}})
 }
 
-// ---------- Ritmo até a prova ----------
-export type Pace={remaining:number;total:number;dominated:number;days:number;neededPerDay:number;last7:number;ratePerDay:number;projected:number;onTrack:boolean;byDiscipline:Array<{name:string;remaining:number;total:number}>}
-export function paceInfo(s:AppState):Pace{
-  const total=topics.length,dominated=topics.filter(t=>getProgress(s,t.id).status==='dominado').length,remaining=total-dominated
-  const days=Math.max(1,daysToExam())
-  const since=addDays(today(),-6)
-  const last7=s.progress.filter(p=>p.status==='dominado'&&p.updatedAt&&dateStr(new Date(p.updatedAt))>=since).length
-  const ratePerDay=last7/7
-  const neededPerDay=remaining/days
-  const projected=Math.min(total,dominated+Math.round(ratePerDay*days))
-  const byDiscipline=Object.keys(disciplineWeights).map(name=>{const ts=topics.filter(t=>t.discipline===name);return {name,total:ts.length,remaining:ts.filter(t=>getProgress(s,t.id).status!=='dominado').length}})
-  return {remaining,total,dominated,days,neededPerDay,last7,ratePerDay,projected,onTrack:ratePerDay>=neededPerDay&&ratePerDay>0,byDiscipline}
-}
-
 // ---------- Itens do edital (nível intermediário do mapa) ----------
 export const itemsOfGroup=(group:string)=>[...new Set(topics.filter(t=>t.group===group).map(t=>t.officialItem))]
 
@@ -210,4 +155,42 @@ export function reviewQueue(s:AppState,n=8){
     const last=dates.at(-1)||today()
     return {t,last,days:daysBetween(last,today())}
   }).filter(x=>x.days>=REVIEW_AFTER_DAYS).sort((a,b)=>b.days-a.days).slice(0,n)
+}
+
+// ---------- Ganho esperado e pontos garantidos (categoria 3) ----------
+// Domínio estimado de uma unidade (0 a 1) pelo status; se houver questões, mistura com a taxa de acerto.
+export const MASTERY:Record<TopicStatus,number>={nao_iniciado:0,estudando:.35,revisando:.7,dominado:1}
+export function masteryOf(s:AppState,t:Topic){
+  const st=getProgress(s,t.id).status,acc=accuracyForTopic(s,t.id),base=MASTERY[st]
+  return acc===null||st==='dominado'?base:Math.round((base*.6+acc/100*.4)*100)/100
+}
+// Ganho esperado = pontos da unidade (de 80) × o quanto falta dominar
+export type Gain={t:Topic;weight:number;mastery:number;gain:number;openErrors:number}
+export function gainRanking(s:AppState,n=8,perDiscipline=2):Gain[]{
+  const rows=topics.map(t=>{const w=topicWeight(t),m=masteryOf(s,t);return {t,weight:w,mastery:m,gain:w*(1-m),openErrors:s.errors.filter(e=>e.topicId===t.id&&!e.resolved).length}})
+    .filter(x=>x.gain>0).sort((a,b)=>b.gain-a.gain||b.openErrors-a.openErrors)
+  const out:Gain[]=[],count:Record<string,number>={}
+  for(const x of rows){if(out.length>=n)break;if((count[x.t.discipline]||0)>=perDiscipline)continue;count[x.t.discipline]=(count[x.t.discipline]||0)+1;out.push(x)}
+  return out
+}
+export const securedPoints=(s:AppState)=>topics.reduce((a,t)=>a+topicWeight(t)*MASTERY[getProgress(s,t.id).status],0)
+// Pontos garantidos semana a semana, reconstruídos pelo histórico de status do diário
+export function pointsSeries(s:AppState,weeks=8){
+  const log=[...s.statusLog].sort((a,b)=>a.date.localeCompare(b.date)),byId=new Map(topics.map(t=>[t.id,t]))
+  return Array.from({length:weeks},(_,i)=>{
+    const end=addDays(dateStr(weekStart(i-(weeks-1))),6),st=new Map<string,TopicStatus>()
+    for(const e of log){if(e.date.slice(0,10)<=end)st.set(e.topicId,e.status)}
+    let pts=0;for(const [id,status] of st){const t=byId.get(id);if(t)pts+=topicWeight(t)*MASTERY[status]}
+    return {week:end.slice(8,10)+'/'+end.slice(5,7),points:Math.round(pts*10)/10}
+  })
+}
+export function pointsPace(s:AppState){
+  // Só calcula ritmo com pelo menos 2 semanas de histórico; usa até as últimas 4 semanas
+  const now=securedPoints(s),weeksLeft=Math.max(0,daysToExam()/7)
+  const first=[...s.statusLog].map(e=>e.date.slice(0,10)).sort()[0]
+  const span=first?daysBetween(first,today())/7:0
+  if(span<2)return {now,perWeek:0,projected:now,weeksLeft}
+  const w=Math.min(4,Math.floor(span)),series=pointsSeries(s,w+1)
+  const perWeek=Math.max(0,(now-series[0].points)/w)
+  return {now,perWeek,projected:Math.min(80,now+perWeek*weeksLeft),weeksLeft}
 }

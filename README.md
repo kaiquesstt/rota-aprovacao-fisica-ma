@@ -32,3 +32,10 @@ Formato do diário: `docs/DIARIO.md`.
 - **Pontos esperados** por unidade e por bloco (de 80 na nota objetiva): questões da disciplina × peso da parte × incidência. A cobertura do edital passa a ser ponderada por isso.
 - **Status com significado fixo**: Não visto, Lacuna, Em consolidação, Dominado; e origem (pelo diagnóstico ou por estudo).
 - Removida a estimativa de minutos por unidade da interface.
+
+## v2.2.0 — O que estudar agora
+- **Plano do tutor** na aba Hoje (próximas sessões com o motivo), gravado no diário com `tools/diario.py plano`.
+- **Fases da preparação** (Diagnóstico, Construção, Reta final) com a meta de redação de cada uma, em `src/data/phases.ts`.
+- **Pontos garantidos** (de 80) no lugar de "unidades por dia", com evolução semanal reconstruída pelo `statusLog` do diário. O ritmo só aparece com 2 semanas de histórico.
+- **Modelo de ganho transparente**: pontos da unidade × o quanto falta dominar, com a conta à mostra. Substitui a fórmula de prioridade antiga.
+- Barra lateral rola e fica compacta em telas mais baixas.

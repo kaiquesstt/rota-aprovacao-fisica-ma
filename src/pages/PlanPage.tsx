@@ -1,34 +1,40 @@
-import { CalendarDays, ClipboardCopy, Gauge, TrendingUp } from 'lucide-react'
-import { studyRequest } from '../lib/tutor'
+import { ClipboardCopy, Flag, Gauge, TrendingUp } from 'lucide-react'
+import { CartesianGrid, Line, LineChart, ReferenceLine, Tooltip, XAxis, YAxis } from 'recharts'
+import { askTutor, studyRequest } from '../lib/tutor'
 import { useAppStore } from '../store/useAppStore'
-import { EXAM_DATE_LABEL, REVIEW_AFTER_DAYS, paceInfo, reviewQueue, suggestionQueue } from '../lib/analytics'
+import { ChartBox } from '../components/ChartBox'
+import { EXAM_DATE_LABEL, REVIEW_AFTER_DAYS, gainRanking, getProgress, MASTERY, pointsPace, pointsSeries, reviewQueue } from '../lib/analytics'
+import { disciplineWeights, topics, topicWeight } from '../data/topics'
+import { PHASES, currentPhase } from '../data/phases'
+import { fmtDate, today } from '../lib/date'
 import type { PageId } from '../types'
 
 const n1=(x:number)=>x.toFixed(1).replace('.',',')
 
-export function PlanPage({go}:{go?:(p:PageId)=>void}){
+export function PlanPage(_:{go?:(p:PageId)=>void}){
   const s=useAppStore(x=>x.data)
-  const pace=paceInfo(s)
-  const queue=suggestionQueue(s,8,2)
-  const review=reviewQueue(s,8)
-  const pct=Math.round(pace.dominated/pace.total*100)
+  const pts=pointsPace(s),series=pointsSeries(s,8),gains=gainRanking(s,8,2),review=reviewQueue(s,8),phase=currentPhase(today())
+  const byDisc=Object.keys(disciplineWeights).map(name=>{const ts=topics.filter(t=>t.discipline===name),total=ts.reduce((a,t)=>a+topicWeight(t),0),got=ts.reduce((a,t)=>a+topicWeight(t)*MASTERY[getProgress(s,t.id).status],0);return {name,total,got}})
   return <div>
-    <div className="page-heading"><div><span className="eyebrow">RITMO ATÉ A PROVA</span><h1>Quanto falta e em que velocidade.</h1><p>Uma unidade dominada é uma lista de questões aprovada. O ritmo considera as unidades que você marcou como dominadas nos últimos 7 dias.</p></div></div>
+    <div className="page-heading"><div><span className="eyebrow">RITMO ATÉ A PROVA</span><h1>Pontos garantidos e para onde vão os próximos.</h1><p>Cada unidade vale os pontos que pode render na prova objetiva (de 80 ponderados). "Garantido" usa o status de cada unidade: Dominado conta inteiro, Em consolidação 70%, Lacuna 35%.</p></div></div>
     <div className="metric-row compact">
-      <div className="metric-card"><div className="metric-icon"><Gauge/></div><div><small>Necessário</small><strong>{n1(pace.neededPerDay)}/dia</strong><span>{pace.remaining} unidades em {pace.days} dias</span></div></div>
-      <div className="metric-card"><div className="metric-icon"><TrendingUp/></div><div><small>Seu ritmo</small><strong>{n1(pace.ratePerDay)}/dia</strong><span>{pace.last7} dominadas nos últimos 7 dias</span></div></div>
-      <div className="metric-card"><div className="metric-icon"><CalendarDays/></div><div><small>Projeção em {EXAM_DATE_LABEL.slice(0,5)}</small><strong>{pace.projected} de {pace.total}</strong><span>{pace.onTrack?'no ritmo atual, dá para cobrir tudo':'no ritmo atual, parte do edital fica de fora'}</span></div></div>
+      <div className="metric-card"><div className="metric-icon"><Gauge/></div><div><small>Garantidos hoje</small><strong>{n1(pts.now)} / 80</strong><span>nota 6 equivale a 48</span></div></div>
+      <div className="metric-card"><div className="metric-icon"><TrendingUp/></div><div><small>Ritmo</small><strong>{pts.perWeek>0?`+${n1(pts.perWeek)}/sem`:'—'}</strong><span>{pts.perWeek>0?'média das últimas semanas':'aparece com 2 semanas de histórico'}</span></div></div>
+      <div className="metric-card"><div className="metric-icon"><Flag/></div><div><small>Projeção em {EXAM_DATE_LABEL.slice(0,5)}</small><strong>{pts.perWeek>0?n1(pts.projected):'—'}</strong><span>{n1(pts.weeksLeft)} semanas até a prova</span></div></div>
     </div>
+    <section className="panel phases-panel"><div className="panel-title"><div><span className="eyebrow">FASES DA PREPARAÇÃO</span><h3>Referência, sem datas por assunto</h3></div></div>
+      <div className="phase-track">{PHASES.map(p=><article key={p.id} className={`phase ${p.id===phase.id?'current':today()>p.end?'done':''}`}><small>{fmtDate(p.start)} a {fmtDate(p.end)}</small><b>{p.name}</b><p>{p.goal}</p><p className="phase-redacao"><b>Redação:</b> {p.redacao}</p></article>)}</div>
+    </section>
     <div className="pace-grid">
-      <section className="panel"><div className="panel-title"><div><span className="eyebrow">POR DISCIPLINA</span><h3>{pace.dominated} de {pace.total} unidades dominadas ({pct}%)</h3></div></div>
-        <div className="pace-disciplines">{pace.byDiscipline.map(d=>{const done=d.total-d.remaining;return <div key={d.name}><div className="pace-row-head"><b>{d.name}</b><span>{done}/{d.total} · faltam {d.remaining} ({n1(d.remaining/pace.days)}/dia)</span></div><div className="pace-bar"><i style={{width:`${Math.round(done/Math.max(1,d.total)*100)}%`}}></i></div></div>})}</div>
-        {!pace.onTrack&&<div className="muted-box">Se o ritmo não fechar, priorize pelo peso: Física vale 30 questões com peso 2, e Português pesa também na redação, que elimina abaixo de 6. A fila ao lado já faz essa conta.</div>}
+      <section className="panel chart-panel"><div className="panel-title"><div><span className="eyebrow">EVOLUÇÃO</span><h3>Pontos garantidos por semana</h3></div></div>
+        <ChartBox height={240}>{({width,height})=><LineChart width={width} height={height} data={series} margin={{top:10,right:18,left:0,bottom:8}}><CartesianGrid strokeDasharray="3 3" stroke="#e6edf3"/><XAxis dataKey="week"/><YAxis domain={[0,80]}/><Tooltip/><ReferenceLine y={48} stroke="#e9ad3e" strokeDasharray="4 4"/><Line type="monotone" dataKey="points" stroke="#15a6b6" strokeWidth={3} dot={{r:3}}/></LineChart>}</ChartBox>
+        <div className="pace-disciplines">{byDisc.map(d=><div key={d.name}><div className="pace-row-head"><b>{d.name}</b><span>{n1(d.got)} de {n1(d.total)} pt</span></div><div className="pace-bar"><i style={{width:`${Math.round(d.got/Math.max(.01,d.total)*100)}%`}}></i></div></div>)}</div>
       </section>
-      <aside className="panel"><div className="panel-title"><div><span className="eyebrow">FILA SUGERIDA</span><h3>Próximas unidades</h3><p className="cut-note">No máximo duas por disciplina, para alternar matérias.</p></div></div>
-        <div className="queue-list">{queue.map(({t,reasons},i)=><div className="queue-row" key={t.id}><span className="queue-n">{i+1}</span><div><b>{t.title}</b><small>{t.discipline} • {t.officialItem}</small>{reasons.length>0&&<em>{reasons.slice(0,2).join(' · ')}</em>}</div><button title="Copiar pedido para o tutor" onClick={()=>studyRequest(t)}><ClipboardCopy size={15}/></button></div>)}</div>
+      <aside className="panel"><div className="panel-title"><div><span className="eyebrow">MODELO DE GANHO</span><h3>Onde estão os pontos</h3><p className="cut-note">Ganho = pontos da unidade × o quanto falta dominar. É a referência do tutor, não uma ordem. No máximo duas por disciplina.</p></div></div>
+        <div className="queue-list">{gains.map(({t,weight,mastery,gain,openErrors},i)=><div className="queue-row" key={t.id}><span className="queue-n">{i+1}</span><div><b>{t.title}</b><small>{t.discipline} • {t.group}</small><em>{n1(weight)} pt × {Math.round((1-mastery)*100)}% = {n1(gain)} pt{openErrors?` • ${openErrors} erro(s) em aberto`:''}</em></div><button title="Copiar pedido para o tutor" onClick={()=>studyRequest(t)}><ClipboardCopy size={15}/></button></div>)}</div>
       </aside>
     </div>
-    <section className="panel" style={{marginTop:18}}><div className="panel-title"><div><span className="eyebrow">REVISÃO MISTURADA</span><h3>Para revisar</h3><p className="cut-note">Unidades dominadas sem contato há {REVIEW_AFTER_DAYS} dias ou mais. Peça uma lista misturando algumas delas.</p></div></div>
+    <section className="panel" style={{marginTop:18}}><div className="panel-title"><div><span className="eyebrow">REVISÃO MISTURADA</span><h3>Para revisar</h3><p className="cut-note">Unidades dominadas sem contato há {REVIEW_AFTER_DAYS} dias ou mais.</p></div>{review.length>0&&<button className="secondary" onClick={()=>askTutor(`Tutor, quero uma revisão misturada com: ${review.slice(0,5).map(r=>r.t.title).join('; ')}.`)}><ClipboardCopy size={15}/> Pedir revisão</button>}</div>
       {review.length?<div className="review-list">{review.map(({t,days})=><div className="review-row" key={t.id}><div><b>{t.title}</b><small>{t.discipline} • {t.group}</small></div><span>há {days} dias</span></div>)}</div>:<div className="empty-state">Nenhuma unidade dominada precisando de revisão ainda.</div>}
     </section>
   </div>

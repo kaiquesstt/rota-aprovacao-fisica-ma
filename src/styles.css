@@ -224,3 +224,20 @@ textarea{font:inherit}
 .diary-nota{background:rgba(233,173,62,.12)}
 .inc-pill{display:inline-block;margin-left:8px;padding:1px 8px;border-radius:999px;font-size:.68rem;letter-spacing:.04em;text-transform:none;font-weight:700}
 .inc-3{background:#fde3d6;color:#a4421c}.inc-2{background:#e6f0fb;color:#2462a6}.inc-1{background:#eef1f4;color:#61707e}
+/* 2.2: barra lateral rola em telas baixas e fica mais compacta */
+@media (min-width:1181px){.sidebar{overflow-y:auto;overscroll-behavior:contain;scrollbar-width:thin}}
+@media (min-width:1181px) and (max-height:860px){.sidebar{padding:16px 14px}.sidebar .brand{margin-bottom:10px}.sidebar nav{gap:2px}.sidebar nav button{padding:9px 12px;font-size:14px}.sidebar-foot{margin-top:10px}.sidebar-foot b{font-size:22px}}
+/* 2.2: fases, plano do tutor */
+.phase-redacao{font-size:.9rem;opacity:.92}
+.today-hero .phase-redacao{margin-top:.4rem}
+.phases-panel{margin:16px 0}
+.phase-track{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.phase{border:1px solid var(--line);border-radius:16px;padding:14px;display:grid;gap:6px;opacity:.75}
+.phase small{opacity:.7}.phase p{margin:0;line-height:1.5;font-size:.92rem}
+.phase.current{opacity:1;border-color:#15a6b6;box-shadow:0 0 0 2px rgba(21,166,182,.18);background:rgba(21,166,182,.05)}
+.phase.done{opacity:.55}
+.plan-list{list-style:none;padding:0;margin:8px 0 14px;display:grid;gap:10px}
+.plan-list li{display:grid;gap:2px}.plan-list small{opacity:.75;line-height:1.45}
+.plan-kind{justify-self:start;font-size:.68rem;font-weight:800;letter-spacing:.05em;text-transform:uppercase;padding:2px 8px;border-radius:999px;background:#e6f0fb;color:#2462a6}
+.k-redacao{background:#fde3d6;color:#a4421c}.k-diagnostico{background:#efe7fb;color:#5b3aa6}.k-revisao{background:#e3f6ee;color:#13795b}
+@media (max-width:1180px){.phase-track{grid-template-columns:1fr}}

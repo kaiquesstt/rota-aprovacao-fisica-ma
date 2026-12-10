@@ -5,6 +5,7 @@
   python3 tools/diario.py redacao redacao.json   # redação corrigida
   python3 tools/diario.py simulado simulado.json
   python3 tools/diario.py nota "Título" "Texto" [AAAA-MM-DD]
+  python3 tools/diario.py plano plano.json       # próximas sessões: {"items":[{"title":..,"kind":"estudo","why":..,"topics":["título"]}]}
   python3 tools/diario.py status "Título exato da unidade" dominado|revisando|estudando|nao_iniciado [estudo|diagnostico]
   Status: estudando=Lacuna, revisando=Em consolidação. "origin":"diagnostico" no sessao.json marca a origem.
   python3 tools/diario.py resolver <id-do-erro> [<id> ...]
@@ -25,6 +26,7 @@ DIARY = ROOT / 'public' / 'diario.json'
 TOPICS = ROOT / 'src' / 'data' / 'topics.ts'
 CAUSES = ['Erro conceitual', 'Erro de cálculo', 'Interpretação', 'Fórmula esquecida', 'Distração']
 STATUSES = ['nao_iniciado', 'estudando', 'revisando', 'dominado']
+KINDS = ['diagnostico', 'estudo', 'revisao', 'redacao', 'simulado', 'prova-fcc']
 BRT = timezone(timedelta(hours=-3))
 
 def slug(s):
@@ -63,7 +65,8 @@ def now_iso():
 
 def load():
     d = json.loads(DIARY.read_text(encoding='utf-8')) if DIARY.exists() else {}
-    for k in ['progress', 'sessions', 'questionSessions', 'errors', 'simulations', 'discursives', 'tutorNotes']:
+    d.setdefault('plan', None)
+    for k in ['progress', 'sessions', 'questionSessions', 'errors', 'simulations', 'discursives', 'tutorNotes', 'statusLog']:
         d.setdefault(k, [])
     d.setdefault('version', 1)
     return d
@@ -76,6 +79,7 @@ def set_status(d, topic_id, status, when, origin='estudo'):
     if status not in STATUSES: sys.exit(f'Status inválido: {status}')
     if origin not in ('estudo', 'diagnostico'): sys.exit(f'Origem inválida: {origin}')
     d['progress'] = [p for p in d['progress'] if p['topicId'] != topic_id] + [{'topicId': topic_id, 'status': status, 'updatedAt': when, 'origin': origin}]
+    d['statusLog'].append({'topicId': topic_id, 'status': status, 'date': when, 'origin': origin})
 
 def add_note(d, title, text, date, topic_ids=None):
     d['tutorNotes'].append({'id': uid('nota'), 'date': date, 'title': title, 'text': text, **({'topicIds': topic_ids} if topic_ids else {})})
@@ -134,6 +138,13 @@ def main():
     if c == 'sessao': cmd_sessao(a[1])
     elif c == 'redacao': cmd_redacao(a[1])
     elif c == 'simulado': cmd_simulado(a[1])
+    elif c == 'plano':
+        src = json.loads(Path(a[1]).read_text(encoding='utf-8')); d = load(); items = []
+        for it in src['items']:
+            if it.get('kind') not in KINDS: sys.exit(f"Tipo inválido: {it.get('kind')}. Use: {KINDS}")
+            ids = [find_topic(x)['id'] for x in it.get('topics', [])]
+            items.append({'title': it['title'], 'kind': it['kind'], 'why': it['why'], **({'topicIds': ids} if ids else {})})
+        d['plan'] = {'updatedAt': now_iso(), 'items': items}; save(d); print(f'+ plano com {len(items)} item(ns)')
     elif c == 'nota':
         d = load(); add_note(d, a[1], a[2], a[3] if len(a) > 3 else datetime.now(BRT).strftime('%Y-%m-%d')); save(d); print('+ nota')
     elif c == 'status':

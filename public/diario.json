@@ -1,11 +1,32 @@
 {
  "version": 1,
- "updatedAt": null,
+ "updatedAt": "2026-12-09T21:33:26-03:00",
  "progress": [],
  "sessions": [],
  "questionSessions": [],
  "errors": [],
  "simulations": [],
  "discursives": [],
- "tutorNotes": []
+ "tutorNotes": [],
+ "plan": {
+  "updatedAt": "2026-12-09T21:33:26-03:00",
+  "items": [
+   {
+    "title": "Diagnóstico de Português (texto e sintaxe)",
+    "kind": "diagnostico",
+    "why": "Maior lacuna provável e pesa também na redação."
+   },
+   {
+    "title": "Redação diagnóstica",
+    "kind": "redacao",
+    "why": "Você foi eliminado pela redação no PA: medir já onde perde ponto."
+   },
+   {
+    "title": "Diagnóstico de Mecânica",
+    "kind": "diagnostico",
+    "why": "20 pontos em jogo; provavelmente dá para marcar quase tudo como dominado de uma vez."
+   }
+  ]
+ },
+ "statusLog": []
 }

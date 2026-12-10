@@ -7,14 +7,19 @@ import { CutPanel } from '../components/CutPanel'
 import { useAppStore } from '../store/useAppStore'
 import { INCIDENCE_LABEL, topics } from '../data/topics'
 import { overallAccuracy } from '../lib/analytics'
-import { achievementData, daysToExam, disciplineStats, nextTopic, paceInfo, suggestionQueue, priorityInfo, readinessInfo, recentActivity, statusCounts, streak, totalQuestions, totalStudySeconds, weightedCoverage, dailySeries, xpInfo } from '../lib/analytics'
+import { gainRanking, pointsPace } from '../lib/analytics'
+import { currentPhase } from '../data/phases'
+import { today, daysBetween } from '../lib/date'
+import { achievementData, daysToExam, disciplineStats, readinessInfo, recentActivity, statusCounts, streak, totalQuestions, totalStudySeconds, weightedCoverage, dailySeries, xpInfo } from '../lib/analytics'
 import { fmtDate, fmtDuration } from '../lib/date'
-import { studyRequest } from '../lib/tutor'
+import { askTutor } from '../lib/tutor'
+const KIND:Record<string,string>={diagnostico:'Diagnóstico',estudo:'Estudo',revisao:'Revisão',redacao:'Redação',simulado:'Simulado','prova-fcc':'Prova FCC'}
+const fmt=(x:number)=>x.toFixed(1).replace('.',',')
 import type { PageId } from '../types'
 
 export function HomePage({go}:{go:(p:PageId)=>void}){
-  const s=useAppStore(x=>x.data),note=[...s.tutorNotes].sort((a,b)=>b.date.localeCompare(a.date))[0]
-  const next=nextTopic(s),nextWhy=next?priorityInfo(s,next).reasons:[],ready=readinessInfo(s),qTotal=totalQuestions(s),pace=paceInfo(s),openErr=s.errors.filter(e=>!e.resolved).length,upNext=suggestionQueue(s,3,1,next?[next.id]:[]).map(x=>x.t),series=dailySeries(s,15),status=statusCounts(s),xp=xpInfo(s),disc=disciplineStats(s).filter(x=>x.totalTopics>0),recent=recentActivity(s),achievements=achievementData(s)
+  const s=useAppStore(x=>x.data),phase=currentPhase(today()),plan=s.plan,top=gainRanking(s,1,1)[0],pts=pointsPace(s),note=[...s.tutorNotes].sort((a,b)=>b.date.localeCompare(a.date))[0]
+  const ready=readinessInfo(s),qTotal=totalQuestions(s),openErr=s.errors.filter(e=>!e.resolved).length,series=dailySeries(s,15),status=statusCounts(s),xp=xpInfo(s),disc=disciplineStats(s).filter(x=>x.totalTopics>0),recent=recentActivity(s),achievements=achievementData(s)
   const [showAllAchievements,setShowAllAchievements]=useState(false)
   const unlocked=achievements.filter(a=>a.done).length
   const statusData=[{name:'Dominado',value:status.dominado,color:'#18a47c'},{name:'Em consolidação',value:status.revisando,color:'#4f9cf2'},{name:'Lacuna',value:status.estudando,color:'#e9ad3e'},{name:'Não visto',value:status.nao_iniciado,color:'#c8d5df'}]
@@ -22,8 +27,11 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
     <section className="home-main">
       <div className="page-heading"><div><span className="eyebrow">COMANDO DE ESTUDO</span><h1>Seu centro de controle para a aprovação em Física.</h1></div><div className="quote">“Disciplina hoje. Aprovação amanhã.”</div></div>
       <div className="today-row">
-        <article className="today-hero"><span className="eyebrow light">HOJE</span><h2>{new Date().toLocaleDateString('pt-BR',{weekday:'long',day:'2-digit',month:'long'})}</h2><p>Foco, constância e propósito. Você está construindo um resultado, sessão por sessão.</p><div className="mountain-art"><span></span><span></span><span></span></div><small>{daysToExam()} dias até a prova</small></article>
-        <article className="next-action"><div className="next-head"><div className="round-icon"><Zap size={21}/></div><div><span className="eyebrow">PRÓXIMA AÇÃO SUGERIDA</span><h2>{next?.title||'Escolher um conteúdo'}</h2></div></div><p>{next?`${next.discipline} • ${next.group} • incidência ${INCIDENCE_LABEL[next.incidence].toLowerCase()}`:'Abra o mapa de conteúdos para começar.'}</p>{nextWhy.length>0&&<p className="next-why">Por quê: {nextWhy.slice(0,3).join(' · ')}.</p>}<button className="cta" onClick={()=>{if(next)studyRequest(next)}}><ClipboardCopy size={17}/> Pedir ao tutor</button></article>
+        <article className="today-hero"><span className="eyebrow light">FASE ATUAL • {phase.name.toUpperCase()}</span><h2>{phase.name}</h2><p>{phase.goal}</p><p className="phase-redacao"><b>Redação:</b> {phase.redacao}</p><div className="mountain-art"><span></span><span></span><span></span></div><small>{Math.max(0,daysBetween(today(),phase.end))} dias nesta fase • {daysToExam()} até a prova</small></article>
+        <article className="next-action tutor-plan"><div className="next-head"><div className="round-icon"><Zap size={21}/></div><div><span className="eyebrow">{plan?'PLANO DO TUTOR':'SUGESTÃO DO MODELO'}</span><h2>{plan?'Próximas sessões':(top?.t.title||'Escolher um conteúdo')}</h2></div></div>
+          {plan?<ol className="plan-list">{plan.items.map((it,i)=><li key={i}><span className={`plan-kind k-${it.kind}`}>{KIND[it.kind]}</span><b>{it.title}</b><small>{it.why}</small></li>)}</ol>
+          :top?<p className="next-why">{top.t.discipline} • {top.t.group}. Ganho esperado: {fmt(top.weight)} pt × {Math.round((1-top.mastery)*100)}% a dominar = <b>{fmt(top.gain)} pt</b>. Na primeira sessão, o tutor monta o plano a partir do diagnóstico.</p>:null}
+          <button className="cta" onClick={()=>askTutor(plan?`Tutor, vamos para a próxima sessão do plano: ${plan.items[0]?.title}.`:`Tutor, quero começar${top?`: ${top.t.title}`:''}.`)}><ClipboardCopy size={17}/> Pedir ao tutor</button></article>
       </div>
       <div className="quick-actions">
         <button onClick={()=>go('questions')}><FileQuestion/><span><b>Questões</b><small>Blocos registrados pelo tutor</small></span></button>
@@ -52,9 +60,9 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
       </div>
     </section>
     <aside className="right-rail">
-      <article className="rail-card dark pace-rail"><div className="rail-title"><CalendarIcon/> <b>Ritmo até a prova</b></div><div className="pace-big"><strong>{pace.neededPerDay.toFixed(1).replace('.',',')}</strong><span>unidades por dia para dominar as {pace.remaining} que faltam em {pace.days} dias</span></div><div className={`pace-status ${pace.onTrack?'ok':'behind'}`}>{pace.last7?`Últimos 7 dias: ${pace.last7} dominada${pace.last7>1?'s':''} (${pace.ratePerDay.toFixed(1).replace('.',',')}/dia)`:'Nenhuma unidade dominada nos últimos 7 dias'}</div><div className="agenda-list">{upNext.map(t=><div key={t.id}><span>{t.discipline}</span><b>{t.title}</b></div>)}</div><button onClick={()=>go('plan')}>Ver ritmo completo →</button></article>
+      <article className="rail-card dark pace-rail"><div className="rail-title"><CalendarIcon/> <b>Pontos garantidos</b></div><div className="pace-big"><strong>{fmt(pts.now)}</strong><span>de 80 pontos ponderados da prova objetiva (precisa de 48 para a nota 6)</span></div><div className={`pace-status ${pts.projected>=48?'ok':'behind'}`}>{pts.perWeek>0?`+${fmt(pts.perWeek)} pt/semana nas últimas 4 semanas • projeção ${fmt(pts.projected)}`:'O ritmo aparece com 2 semanas de histórico'}</div><button onClick={()=>go('plan')}>Ver ritmo completo →</button></article>
       <article className="rail-card tutor-note"><span className="eyebrow">NOTA DO TUTOR</span>{note?<><h3>{note.title}</h3><small>{fmtDate(note.date)}</small><p>{note.text}</p><button className="text-btn" onClick={()=>go('history')}>Ver diário →</button></>:<p className="muted">As observações do tutor depois de cada sessão aparecem aqui.</p>}</article>
-      <article className="rail-card"><span className="eyebrow">RESUMO</span><h3>{status.dominado} de {topics.length} unidades dominadas</h3><p>{pace.remaining} unidades por dominar e {openErr} erro(s) em aberto.</p><button className="secondary" onClick={()=>go('performance')}>Abrir desempenho</button></article>
+      <article className="rail-card"><span className="eyebrow">RESUMO</span><h3>{status.dominado} de {topics.length} unidades dominadas</h3><p>{topics.length-status.dominado} unidades por dominar e {openErr} erro(s) em aberto.</p><button className="secondary" onClick={()=>go('performance')}>Abrir desempenho</button></article>
     </aside>
   </div>
 }

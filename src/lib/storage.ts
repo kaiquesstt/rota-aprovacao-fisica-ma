@@ -10,7 +10,7 @@ export const DIARY_URL=`${import.meta.env.BASE_URL}diario.json`
 export const DIARY_GITHUB_URL='https://github.com/kaiquesstt/rota-aprovacao-fisica-ma/blob/main/public/diario.json'
 
 export function defaultState():AppState{
-  return {version:'2.0.0',progress:[],sessions:[],questionSessions:[],errors:[],simulations:[],discursives:[],tutorNotes:[],achievementsSeen:[],settings:{theme:'light',displayName:''},meta:{}}
+  return {version:'2.0.0',progress:[],sessions:[],questionSessions:[],errors:[],simulations:[],discursives:[],tutorNotes:[],plan:null,statusLog:[],achievementsSeen:[],settings:{theme:'light',displayName:''},meta:{}}
 }
 
 const arr=<T,>(x:unknown):T[]=>Array.isArray(x)?x as T[]:[]
@@ -25,12 +25,12 @@ function normalizeDiscursives(x:unknown):DiscursiveRecord[]{
   }))
 }
 
-type Diary={updatedAt?:string;progress?:unknown;sessions?:unknown;questionSessions?:unknown;errors?:unknown;simulations?:unknown;discursives?:unknown;tutorNotes?:unknown}
+type Diary={updatedAt?:string;progress?:unknown;sessions?:unknown;questionSessions?:unknown;errors?:unknown;simulations?:unknown;discursives?:unknown;tutorNotes?:unknown;plan?:any;statusLog?:unknown}
 function fromDiary(d:Diary,prefs:Partial<AppState>,source:string):AppState{
   const base=defaultState()
   return {...base,
     progress:arr(d.progress),sessions:arr(d.sessions),questionSessions:arr(d.questionSessions),errors:arr(d.errors),
-    simulations:arr(d.simulations),discursives:normalizeDiscursives(d.discursives),tutorNotes:arr(d.tutorNotes),
+    simulations:arr(d.simulations),discursives:normalizeDiscursives(d.discursives),tutorNotes:arr(d.tutorNotes),plan:d.plan&&Array.isArray(d.plan.items)?d.plan:null,statusLog:arr(d.statusLog),
     achievementsSeen:arr<string>(prefs.achievementsSeen),settings:{...base.settings,...(prefs.settings||{})},
     meta:{diaryUpdatedAt:d.updatedAt,diarySource:source}}
 }

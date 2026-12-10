@@ -21,6 +21,10 @@ export interface Simulation { id:string; date:string; total?:number; correct?:nu
 export interface DiscursiveRecord { id:string; date:string; createdAt?:string; theme:string; topicId?:string; prompt?:string; answer?:string; lines:number; score:number|null; maxScore:number; notes?:string; feedback?:string }
 export interface AppSettings { theme:'light'|'dark'; displayName?:string }
 export interface AppMeta { diaryUpdatedAt?:string; diarySource?:string }
+export type PlanKind='diagnostico'|'estudo'|'revisao'|'redacao'|'simulado'|'prova-fcc'
+export interface PlanItem { title:string; kind:PlanKind; why:string; topicIds?:string[] }
+export interface TutorPlan { updatedAt:string; items:PlanItem[] }
+export interface StatusLogEntry { topicId:string; status:TopicStatus; date:string; origin?:'diagnostico'|'estudo' }
 export interface TutorNote { id:string; date:string; title:string; text:string; topicIds?:string[] }
 // Estado exibido pelo site. Os dados de estudo vêm do diário (public/diario.json), escrito pelo tutor;
 // só settings e achievementsSeen ficam no navegador.
@@ -33,6 +37,8 @@ export interface AppState {
   simulations:Simulation[]
   discursives:DiscursiveRecord[]
   tutorNotes:TutorNote[]
+  plan:TutorPlan|null
+  statusLog:StatusLogEntry[]
   achievementsSeen:string[]
   settings:AppSettings
   meta?:AppMeta
