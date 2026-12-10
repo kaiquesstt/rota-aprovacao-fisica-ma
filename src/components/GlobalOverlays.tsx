@@ -31,7 +31,7 @@ export function AchievementCelebration({achievement,onClose}:{achievement:Achiev
     <div className="celebration-card">
       <button className="celebration-close" onClick={onClose} aria-label="Fechar"><X size={20}/></button>
       <div className="celebration-kicker">CONQUISTA DESBLOQUEADA</div>
-      <div className="celebration-icon">{achievement.icon}</div>
+      <div className="celebration-seal"><img src={import.meta.env.BASE_URL+'img/selo.webp'} alt=""/><span>{achievement.icon}</span></div>
       <h2>{achievement.title}</h2>
       <p>{achievement.desc}</p>
       <div className="celebration-badge">+50 XP · marco registrado no caderno</div>

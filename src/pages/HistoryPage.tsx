@@ -24,6 +24,6 @@ export function HistoryPage(){
     {days.map(([date,items])=><article className="panel diary-day" key={date}><span className="eyebrow">{fmtDate(date)}</span>
       {items.sort((a,b)=>a.kind==='nota'?-1:b.kind==='nota'?1:0).map((x,i)=><div className={`diary-item diary-${x.kind}`} key={i}><small>{label[x.kind]}</small><b>{x.title}</b>{x.detail&&<span>{x.detail}</span>}{x.text&&<p>{x.text}</p>}</div>)}
     </article>)}
-    {!days.length&&<div className="empty-state"><NotebookPen/> O diário começa na primeira sessão com o tutor.</div>}
+    {!days.length&&<div className="empty-state nb-empty-big"><img src={import.meta.env.BASE_URL+'img/vazio.webp'} alt="" aria-hidden="true"/><p>O diário começa na primeira sessão com o tutor.</p></div>}
   </div>
 }

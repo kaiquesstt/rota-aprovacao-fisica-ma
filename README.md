@@ -61,4 +61,5 @@ Formato do diário: `docs/DIARIO.md`.
 - Visual novo "Caderno de laboratório": papel quadriculado, tinta, acento laranja-queimado, Fraunces/IBM Plex (fontes locais, funcionam offline). Camada em src/theme-caderno.css.
 - Hoje em uma tela: protocolo do dia (plano do tutor e fases), pontos garantidos em régua, "Desde a última vez" (o que mudou de fato), nota do tutor, constância (dias em 4 semanas, sem sequência que zera) e próximo marco.
 - Marcos reais (diagnósticos, redações, prova FCC real, erros resolvidos, pontos garantidos) em Ritmo; XP discreto na barra lateral, calculado pelo que foi feito; comemoração mantida.
+- Ilustrações de traço (fases, caderno vazio, selo de conquista, ícone do átomo) em public/img, com fundo removido para se misturar ao papel.
 - `diario.py resolver` grava resolvedAt.

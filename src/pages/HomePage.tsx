@@ -8,6 +8,8 @@ import type { PageId } from '../types'
 
 const KIND:Record<string,string>={diagnostico:'Diagnóstico',estudo:'Estudo',revisao:'Revisão',redacao:'Redação',simulado:'Simulado','prova-fcc':'Prova FCC'}
 const f1=(x:number)=>x.toFixed(1).replace('.',',')
+const IMG=import.meta.env.BASE_URL+'img/'
+const PHASE_IMG:Record<string,string>={diagnostico:'fase-diagnostico.webp',construcao:'fase-construcao.webp','reta-final':'fase-reta-final.webp'}
 const WEEKDAY=new Date().toLocaleDateString('pt-BR',{weekday:'long'}).toUpperCase()
 
 // Hoje: uma tela só. O que fazer (plano do tutor), onde estou (pontos) e o que melhorou (desde a última vez).
@@ -24,6 +26,7 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
       <div><span className="mono">{WEEKDAY} · {fmtDate(today()).replace(/\//g,'.')} · ENTRADA Nº {entry}</span>
         <h1>Fase {phaseIdx+1}, <em>{(first+' '+rest.join(' ')).trim().toLowerCase()}.</em></h1>
         <p>{phase.goal}</p></div>
+      <img className="nb-phase-img" src={IMG+(PHASE_IMG[phase.id]||PHASE_IMG.diagnostico)} alt="" aria-hidden="true"/>
       <div className="stamp"><b>{daysToExam()}</b> dias · prova {EXAM_DATE_LABEL.slice(0,5)}</div>
     </header>
     <div className="nb-grid">
@@ -42,7 +45,7 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
         <span className="mono small">- - - linha tracejada: 48 pts = nota 6{pts.perWeek>0?` · ritmo +${f1(pts.perWeek)}/sem`:''}</span>
         <h3 className="mt">Desde a última vez</h3>
         {since.items.length?<><span className="mono small">EM {fmtDate(since.date!)}</span><div className="nb-since">{since.items.map((x,i)=><div key={i}><span>{x.label}</span><b className={x.good?'':'neutral'}>{x.value}</b></div>)}</div></>
-          :<p className="nb-empty">Depois da primeira sessão, aqui aparece o que mudou: acertos, unidades que avançaram, erros resolvidos e pontos.</p>}
+          :<p className="nb-empty"><img className="nb-empty-img" src={IMG+'vazio.webp'} alt="" aria-hidden="true"/>Depois da primeira sessão, aqui aparece o que mudou: acertos, unidades que avançaram, erros resolvidos e pontos.</p>}
         <button className="nb-link" onClick={()=>go('performance')}>Ver desempenho →</button>
       </section>
       <section className="nb-card">
