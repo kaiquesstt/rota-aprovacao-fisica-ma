@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T13:50:28-03:00",
+ "updatedAt": "2026-12-10T14:12:32-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -312,6 +312,84 @@
    "topicId": "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores",
    "status": "estudando",
    "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-reflexao-espelhos-planos-e-esfericos",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-refracao-snell-e-reflexao-total",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-lentes-delgadas",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-olho-humano-e-defeitos-da-visao",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-quantizacao-planck-e-efeito-fotoeletrico",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-fisica-moderna-radiacao-suas-interacoes-e-aplicacoes-tecnologicas-radioatividade-decaimento-e-meia-vida",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-fisica-moderna-relatividade-restrita-postulados-dilatacao-do-tempo-e-contracao-do-comprimento",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-dualidade-e-de-broglie-modelo-de-bohr",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-sistema-solar-movimentos-da-terra-e-da-lua",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-estrelas-formacao-evolucao-e-fim",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ensino-de-fisica-historia-e-filosofia-da-ciencia-filosofia-da-ciencia-bacon-popper-kuhn-lakatos-bachelard",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-concepcoes-alternativas-e-mudanca-conceitual",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-aprendizagem-significativa-e-uso-de-tdic",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T14:12:32-03:00",
    "origin": "diagnostico"
   }
  ],
@@ -887,6 +965,149 @@
    "durationSeconds": 90,
    "date": "2026-12-10",
    "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210141232-6m5c",
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-reflexao-espelhos-planos-e-esfericos",
+   "topicTitle": "Reflexão: espelhos planos e esféricos",
+   "discipline": "Física",
+   "group": "Óptica",
+   "type": "Questões",
+   "durationSeconds": 281,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-jqnm",
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-refracao-snell-e-reflexao-total",
+   "topicTitle": "Refração, Snell e reflexão total",
+   "discipline": "Física",
+   "group": "Óptica",
+   "type": "Questões",
+   "durationSeconds": 125,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-hzes",
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-lentes-delgadas",
+   "topicTitle": "Lentes delgadas",
+   "discipline": "Física",
+   "group": "Óptica",
+   "type": "Questões",
+   "durationSeconds": 67,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-9dud",
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-olho-humano-e-defeitos-da-visao",
+   "topicTitle": "Olho humano e defeitos da visão",
+   "discipline": "Física",
+   "group": "Óptica",
+   "type": "Questões",
+   "durationSeconds": 11,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-mbbd",
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-quantizacao-planck-e-efeito-fotoeletrico",
+   "topicTitle": "Quantização, Planck e efeito fotoelétrico",
+   "discipline": "Física",
+   "group": "Física Moderna",
+   "type": "Questões",
+   "durationSeconds": 17,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-m488",
+   "topicId": "fisica-fisica-moderna-radiacao-suas-interacoes-e-aplicacoes-tecnologicas-radioatividade-decaimento-e-meia-vida",
+   "topicTitle": "Radioatividade, decaimento e meia-vida",
+   "discipline": "Física",
+   "group": "Física Moderna",
+   "type": "Questões",
+   "durationSeconds": 46,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-xxl3",
+   "topicId": "fisica-fisica-moderna-relatividade-restrita-postulados-dilatacao-do-tempo-e-contracao-do-comprimento",
+   "topicTitle": "Postulados, dilatação do tempo e contração do comprimento",
+   "discipline": "Física",
+   "group": "Física Moderna",
+   "type": "Questões",
+   "durationSeconds": 12,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-4euw",
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-dualidade-e-de-broglie-modelo-de-bohr",
+   "topicTitle": "Dualidade e de Broglie; modelo de Bohr",
+   "discipline": "Física",
+   "group": "Física Moderna",
+   "type": "Questões",
+   "durationSeconds": 7,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-kq2x",
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-sistema-solar-movimentos-da-terra-e-da-lua",
+   "topicTitle": "Sistema Solar, movimentos da Terra e da Lua",
+   "discipline": "Física",
+   "group": "Astronomia",
+   "type": "Questões",
+   "durationSeconds": 11,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-3481",
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-estrelas-formacao-evolucao-e-fim",
+   "topicTitle": "Estrelas: formação, evolução e fim",
+   "discipline": "Física",
+   "group": "Astronomia",
+   "type": "Questões",
+   "durationSeconds": 15,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-syr6",
+   "topicId": "fisica-ensino-de-fisica-historia-e-filosofia-da-ciencia-filosofia-da-ciencia-bacon-popper-kuhn-lakatos-bachelard",
+   "topicTitle": "Filosofia da ciência: Bacon, Popper, Kuhn, Lakatos, Bachelard",
+   "discipline": "Física",
+   "group": "Ensino de Física",
+   "type": "Questões",
+   "durationSeconds": 39,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-u6ii",
+   "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-concepcoes-alternativas-e-mudanca-conceitual",
+   "topicTitle": "Concepções alternativas e mudança conceitual",
+   "discipline": "Física",
+   "group": "Ensino de Física",
+   "type": "Questões",
+   "durationSeconds": 24,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210141232-vlyc",
+   "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-aprendizagem-significativa-e-uso-de-tdic",
+   "topicTitle": "Aprendizagem significativa e uso de TDIC",
+   "discipline": "Física",
+   "group": "Ensino de Física",
+   "type": "Questões",
+   "durationSeconds": 31,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00"
   }
  ],
  "questionSessions": [
@@ -2407,6 +2628,394 @@
      "answer": "C"
     }
    ]
+  },
+  {
+   "id": "q-20261210141232-0d2y",
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-reflexao-espelhos-planos-e-esfericos",
+   "discipline": "Física",
+   "topicTitle": "Reflexão: espelhos planos e esféricos",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 281,
+   "secondsPerQuestion": [
+    281
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 281,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-b97m",
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-refracao-snell-e-reflexao-total",
+   "discipline": "Física",
+   "topicTitle": "Refração, Snell e reflexão total",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 125,
+   "secondsPerQuestion": [
+    125
+   ],
+   "perQuestion": [
+    {
+     "n": 2,
+     "correct": false,
+     "seconds": 125,
+     "marked": "D",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-uk9k",
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-lentes-delgadas",
+   "discipline": "Física",
+   "topicTitle": "Lentes delgadas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 67,
+   "secondsPerQuestion": [
+    67
+   ],
+   "perQuestion": [
+    {
+     "n": 3,
+     "correct": false,
+     "seconds": 67,
+     "marked": "D",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-0d74",
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-olho-humano-e-defeitos-da-visao",
+   "discipline": "Física",
+   "topicTitle": "Olho humano e defeitos da visão",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 11,
+   "secondsPerQuestion": [
+    11
+   ],
+   "perQuestion": [
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 11,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-ljcq",
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-quantizacao-planck-e-efeito-fotoeletrico",
+   "discipline": "Física",
+   "topicTitle": "Quantização, Planck e efeito fotoelétrico",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 17,
+   "secondsPerQuestion": [
+    17
+   ],
+   "perQuestion": [
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 17,
+     "marked": "C",
+     "answer": "C",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-ruiv",
+   "topicId": "fisica-fisica-moderna-radiacao-suas-interacoes-e-aplicacoes-tecnologicas-radioatividade-decaimento-e-meia-vida",
+   "discipline": "Física",
+   "topicTitle": "Radioatividade, decaimento e meia-vida",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 46,
+   "secondsPerQuestion": [
+    46
+   ],
+   "perQuestion": [
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 46,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-35gh",
+   "topicId": "fisica-fisica-moderna-relatividade-restrita-postulados-dilatacao-do-tempo-e-contracao-do-comprimento",
+   "discipline": "Física",
+   "topicTitle": "Postulados, dilatação do tempo e contração do comprimento",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 12,
+   "secondsPerQuestion": [
+    12
+   ],
+   "perQuestion": [
+    {
+     "n": 7,
+     "correct": false,
+     "seconds": 12,
+     "marked": "A",
+     "answer": "C",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-jkqf",
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-dualidade-e-de-broglie-modelo-de-bohr",
+   "discipline": "Física",
+   "topicTitle": "Dualidade e de Broglie; modelo de Bohr",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 7,
+   "secondsPerQuestion": [
+    7
+   ],
+   "perQuestion": [
+    {
+     "n": 8,
+     "correct": false,
+     "seconds": 7,
+     "marked": "A",
+     "answer": "B",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-zcmx",
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-sistema-solar-movimentos-da-terra-e-da-lua",
+   "discipline": "Física",
+   "topicTitle": "Sistema Solar, movimentos da Terra e da Lua",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 11,
+   "secondsPerQuestion": [
+    11
+   ],
+   "perQuestion": [
+    {
+     "n": 9,
+     "correct": false,
+     "seconds": 11,
+     "marked": "A",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-mw6t",
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-estrelas-formacao-evolucao-e-fim",
+   "discipline": "Física",
+   "topicTitle": "Estrelas: formação, evolução e fim",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 15,
+   "secondsPerQuestion": [
+    15
+   ],
+   "perQuestion": [
+    {
+     "n": 10,
+     "correct": true,
+     "seconds": 15,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-ebq3",
+   "topicId": "fisica-ensino-de-fisica-historia-e-filosofia-da-ciencia-filosofia-da-ciencia-bacon-popper-kuhn-lakatos-bachelard",
+   "discipline": "Física",
+   "topicTitle": "Filosofia da ciência: Bacon, Popper, Kuhn, Lakatos, Bachelard",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 2,
+   "correct": 1,
+   "wrong": 1,
+   "accuracy": 50,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 39,
+   "secondsPerQuestion": [
+    24,
+    15
+   ],
+   "perQuestion": [
+    {
+     "n": 11,
+     "correct": false,
+     "seconds": 24,
+     "marked": "B",
+     "answer": "A"
+    },
+    {
+     "n": 12,
+     "correct": true,
+     "seconds": 15,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-tf2y",
+   "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-concepcoes-alternativas-e-mudanca-conceitual",
+   "discipline": "Física",
+   "topicTitle": "Concepções alternativas e mudança conceitual",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 24,
+   "secondsPerQuestion": [
+    24
+   ],
+   "perQuestion": [
+    {
+     "n": 13,
+     "correct": true,
+     "seconds": 24,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210141232-zb7q",
+   "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-aprendizagem-significativa-e-uso-de-tdic",
+   "discipline": "Física",
+   "topicTitle": "Aprendizagem significativa e uso de TDIC",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T14:12:32-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 31,
+   "secondsPerQuestion": [
+    31
+   ],
+   "perQuestion": [
+    {
+     "n": 14,
+     "correct": true,
+     "seconds": 31,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
   }
  ],
  "errors": [
@@ -2938,6 +3547,114 @@
    "seconds": 90,
    "n": 12,
    "cause": "Distração"
+  },
+  {
+   "id": "e-20261210141232-36yy",
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-refracao-snell-e-reflexao-total",
+   "title": "Refração, Snell e reflexão total",
+   "reason": "Erro conceitual",
+   "note": "Q2",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210141232-b97m",
+   "concept": "Ângulo limite: sen L = n_menor/n_maior",
+   "asked": "Ângulo limite vidro (√2) → ar",
+   "reasoning": "sen L = 1/√2 → L = 45°. Marcou 90° (ângulo de refração no limite, não o de incidência).",
+   "tip": "Ângulo limite é o de INCIDÊNCIA que faz a refração sair a 90°.",
+   "marked": "D",
+   "answer": "B",
+   "seconds": 125,
+   "n": 2
+  },
+  {
+   "id": "e-20261210141232-7fbj",
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-lentes-delgadas",
+   "title": "Lentes delgadas",
+   "reason": "Erro de cálculo",
+   "note": "Q3",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210141232-uk9k",
+   "concept": "Aumento linear A = −p'/p com p' negativo (imagem virtual)",
+   "asked": "Imagem de objeto entre foco e lente convergente",
+   "reasoning": "p' = −20 cm; A = −(−20)/10 = +2: virtual, direita, 2× maior (lupa). Marcou 2× menor (inverteu a razão).",
+   "tip": "Objeto entre F e lente convergente = lupa: sempre maior.",
+   "marked": "D",
+   "answer": "B",
+   "seconds": 67,
+   "n": 3
+  },
+  {
+   "id": "e-20261210141232-3qr4",
+   "topicId": "fisica-fisica-moderna-relatividade-restrita-postulados-dilatacao-do-tempo-e-contracao-do-comprimento",
+   "title": "Postulados, dilatação do tempo e contração do comprimento",
+   "reason": "Fórmula esquecida",
+   "note": "Q7: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210141232-35gh",
+   "concept": "Dilatação do tempo: Δt = γΔt₀, γ = 1/√(1 − v²/c²)",
+   "asked": "Duração na Terra de viagem de 8 anos próprios a 0,6c",
+   "reasoning": "γ = 1,25 → 10 anos. Marcou 6,4 (multiplicou por 0,8).",
+   "tip": "Tempo próprio é o menor de todos.",
+   "marked": "A",
+   "answer": "C",
+   "seconds": 12,
+   "n": 7
+  },
+  {
+   "id": "e-20261210141232-0zhg",
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-dualidade-e-de-broglie-modelo-de-bohr",
+   "title": "Dualidade e de Broglie; modelo de Bohr",
+   "reason": "Erro conceitual",
+   "note": "Q8: Chute (7 s).",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210141232-jkqf",
+   "concept": "Bohr: descer de nível emite fóton com a diferença de energia",
+   "asked": "Transição n=3 → n=2",
+   "reasoning": "E₃ − E₂ = −1,51 − (−3,40) = 1,89 eV emitido.",
+   "tip": "Sobe absorve, desce emite.",
+   "marked": "A",
+   "answer": "B",
+   "seconds": 7,
+   "n": 8
+  },
+  {
+   "id": "e-20261210141232-4fn0",
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-sistema-solar-movimentos-da-terra-e-da-lua",
+   "title": "Sistema Solar, movimentos da Terra e da Lua",
+   "reason": "Erro conceitual",
+   "note": "Q9: Concepção alternativa clássica; importante também para ele como professor.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210141232-zcmx",
+   "concept": "Estações do ano: inclinação do eixo, não distância ao Sol",
+   "asked": "Causa das estações",
+   "reasoning": "O eixo inclinado ~23,5° muda o ângulo de incidência e a duração do dia. A distância varia pouco e o periélio é em janeiro (verão no Sul, inverno no Norte).",
+   "tip": "Se fosse distância, os dois hemisférios teriam verão juntos.",
+   "marked": "A",
+   "answer": "B",
+   "seconds": 11,
+   "n": 9
+  },
+  {
+   "id": "e-20261210141232-fqvo",
+   "topicId": "fisica-ensino-de-fisica-historia-e-filosofia-da-ciencia-filosofia-da-ciencia-bacon-popper-kuhn-lakatos-bachelard",
+   "title": "Filosofia da ciência: Bacon, Popper, Kuhn, Lakatos, Bachelard",
+   "reason": "Erro conceitual",
+   "note": "Q11",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210141232-ebq3",
+   "concept": "Autores da filosofia da ciência: Kuhn (ciência normal/paradigma) × Popper (falsificacionismo)",
+   "asked": "Nome do período de 'quebra-cabeças' sob um paradigma em Kuhn",
+   "reasoning": "Kuhn: ciência normal → crise → revolução. Falsificacionismo é Popper; programa de pesquisa, Lakatos; obstáculo epistemológico, Bachelard.",
+   "tip": "Kuhn = paradigma; Popper = refutar; Lakatos = núcleo rígido; Bachelard = obstáculo.",
+   "marked": "B",
+   "answer": "A",
+   "seconds": 24,
+   "n": 11
   }
  ],
  "simulations": [],
@@ -3025,6 +3742,27 @@
     "fisica-eletricidade-eletrostatica-carga-processos-de-eletrizacao-e-lei-de-coulomb",
     "fisica-eletricidade-eletrostatica-campo-e-potencial-eletrico",
     "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores"
+   ]
+  },
+  {
+   "id": "nota-20261210141232-7bo4",
+   "date": "2026-12-10",
+   "title": "Diagnóstico de Física 3 (Óptica, Moderna, Astro, Ensino)",
+   "text": "8/14 em 11:26 (1 acerto no chute), 5ª lista do dia. Ensino de Física 3/4 (mudança conceitual, Ausubel, Popper ok; confundiu ciência normal de Kuhn com falsificacionismo). Óptica: espelhos e olho ok; erros em ângulo limite e aumento de lente (lupa). Moderna: meia-vida ok; relatividade e Bohr no chute. Astronomia: errou a causa das estações (concepção alternativa da distância). Da Q4 em diante quase tudo em 7-30 s: cansaço/pressa.",
+   "topicIds": [
+    "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-reflexao-espelhos-planos-e-esfericos",
+    "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-refracao-snell-e-reflexao-total",
+    "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-lentes-delgadas",
+    "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-olho-humano-e-defeitos-da-visao",
+    "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-quantizacao-planck-e-efeito-fotoeletrico",
+    "fisica-fisica-moderna-radiacao-suas-interacoes-e-aplicacoes-tecnologicas-radioatividade-decaimento-e-meia-vida",
+    "fisica-fisica-moderna-relatividade-restrita-postulados-dilatacao-do-tempo-e-contracao-do-comprimento",
+    "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-dualidade-e-de-broglie-modelo-de-bohr",
+    "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-sistema-solar-movimentos-da-terra-e-da-lua",
+    "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-estrelas-formacao-evolucao-e-fim",
+    "fisica-ensino-de-fisica-historia-e-filosofia-da-ciencia-filosofia-da-ciencia-bacon-popper-kuhn-lakatos-bachelard",
+    "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-concepcoes-alternativas-e-mudanca-conceitual",
+    "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-aprendizagem-significativa-e-uso-de-tdic"
    ]
   }
  ],
@@ -3369,6 +4107,84 @@
    "topicId": "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores",
    "status": "estudando",
    "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-reflexao-espelhos-planos-e-esfericos",
+   "status": "revisando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-optica-natureza-e-propagacao-da-luz-principios-da-optica-geometrica-leis-da-reflexao-e-refracao-refracao-snell-e-reflexao-total",
+   "status": "estudando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-lentes-delgadas",
+   "status": "estudando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-optica-optica-da-visao-instrumentos-opticos-e-aplicacoes-olho-humano-e-defeitos-da-visao",
+   "status": "revisando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-quantizacao-planck-e-efeito-fotoeletrico",
+   "status": "estudando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-fisica-moderna-radiacao-suas-interacoes-e-aplicacoes-tecnologicas-radioatividade-decaimento-e-meia-vida",
+   "status": "revisando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-fisica-moderna-relatividade-restrita-postulados-dilatacao-do-tempo-e-contracao-do-comprimento",
+   "status": "estudando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-fisica-moderna-dualidade-onda-particula-efeito-fotoeletrico-introducao-a-fisica-quantica-dualidade-e-de-broglie-modelo-de-bohr",
+   "status": "estudando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-sistema-solar-movimentos-da-terra-e-da-lua",
+   "status": "estudando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-astronomia-gravitacao-astronomia-e-evolucao-estelar-estrelas-formacao-evolucao-e-fim",
+   "status": "revisando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ensino-de-fisica-historia-e-filosofia-da-ciencia-filosofia-da-ciencia-bacon-popper-kuhn-lakatos-bachelard",
+   "status": "estudando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-concepcoes-alternativas-e-mudanca-conceitual",
+   "status": "revisando",
+   "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-aprendizagem-significativa-e-uso-de-tdic",
+   "status": "revisando",
+   "date": "2026-12-10T14:12:32-03:00",
    "origin": "diagnostico"
   }
  ]
