@@ -634,7 +634,7 @@
    "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
    "title": "Correlação de tempos e modos verbais",
    "reason": "Erro conceitual",
-   "note": "Q4: Não marcou chute: achou que estava certo.",
+   "note": "Não domina a diferença entre subjuntivo e indicativo: lacuna de base, começar pelos modos verbais.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210075002-qcnl",
@@ -670,7 +670,7 @@
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "title": "Concordância verbal",
    "reason": "Erro conceitual",
-   "note": "Q7: Não marcou chute: provavelmente concordou com 'aos pesquisadores'.",
+   "note": "Ficou em dúvida entre B e C: conhece a ideia de sujeito posposto, mas não identificou o sujeito oracional.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210075002-yyui",
@@ -724,7 +724,7 @@
    "topicId": "lingua-portuguesa-sintaxe-pontuacao-virgula",
    "title": "Vírgula",
    "reason": "Erro conceitual",
-   "note": "Q10: Não marcou chute.",
+   "note": "Sabia a regra (vírgula antes do mas), não lembrou na hora.",
    "date": "2026-12-10",
    "resolved": false,
    "questionSessionId": "q-20261210075002-5z2v",
@@ -735,7 +735,8 @@
    "marked": "D",
    "answer": "E",
    "seconds": 45,
-   "n": 10
+   "n": 10,
+   "cause": "Distração"
   },
   {
    "id": "e-20261210075002-a2hd",
