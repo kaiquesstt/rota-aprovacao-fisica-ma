@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T14:12:32-03:00",
+ "updatedAt": "2026-12-10T18:46:13-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -390,6 +390,90 @@
    "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-aprendizagem-significativa-e-uso-de-tdic",
    "status": "revisando",
    "updatedAt": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-franca-equinocial-e-fundacao-de-sao-luis",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-ocupacao-portuguesa-e-expulsao-dos-franceses-holandeses",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-economia-e-sociedade-colonial-escravidao-indigena-e-africana-producao-algodoeira-companhia-de-comercio-revolta-de-beckman-e-algodao",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-adesao-a-independencia-1823",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-balaiada-causas-personagens-e-consequencias",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-bumba-meu-boi-tambor-de-crioula-tambor-de-mina-e-reggae",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-literatura-e-personalidades-goncalves-dias-aluisio-azevedo",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-patrimonio-material-e-imaterial",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-formacao-territorial-localizacao-limites-divisao-politico-administrativa-e-regionalizacao-territorio-limites-e-regionalizacao-do-ma",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-relevo-clima-vegetacao-e-biomas-cerrado-amazonia-transicao",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-hidrografia-e-bacias-hidrograficas",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-litoral-lencois-e-ecossistemas-costeiros",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-infraestrutura-itaqui-carajas-norte-sul-e-alcantara",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T18:46:13-03:00",
    "origin": "diagnostico"
   }
  ],
@@ -1108,6 +1192,160 @@
    "durationSeconds": 31,
    "date": "2026-12-10",
    "createdAt": "2026-12-10T14:12:32-03:00"
+  },
+  {
+   "id": "s-20261210184613-sx5y",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-franca-equinocial-e-fundacao-de-sao-luis",
+   "topicTitle": "França Equinocial e fundação de São Luís",
+   "discipline": "Geografia e História do MA",
+   "group": "História do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 14,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-ycja",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-ocupacao-portuguesa-e-expulsao-dos-franceses-holandeses",
+   "topicTitle": "Ocupação portuguesa e expulsão dos franceses/holandeses",
+   "discipline": "Geografia e História do MA",
+   "group": "História do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 20,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-7uov",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-economia-e-sociedade-colonial-escravidao-indigena-e-africana-producao-algodoeira-companhia-de-comercio-revolta-de-beckman-e-algodao",
+   "topicTitle": "Companhia de Comércio, Revolta de Beckman e algodão",
+   "discipline": "Geografia e História do MA",
+   "group": "História do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 19,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-p139",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-adesao-a-independencia-1823",
+   "topicTitle": "Adesão à Independência (1823)",
+   "discipline": "Geografia e História do MA",
+   "group": "História do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 41,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-wo8g",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-balaiada-causas-personagens-e-consequencias",
+   "topicTitle": "Balaiada: causas, personagens e consequências",
+   "discipline": "Geografia e História do MA",
+   "group": "História do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 55,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-vfwn",
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-bumba-meu-boi-tambor-de-crioula-tambor-de-mina-e-reggae",
+   "topicTitle": "Bumba meu boi, Tambor de Crioula, Tambor de Mina e reggae",
+   "discipline": "Geografia e História do MA",
+   "group": "Cultura maranhense",
+   "type": "Questões",
+   "durationSeconds": 12,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-to7f",
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-literatura-e-personalidades-goncalves-dias-aluisio-azevedo",
+   "topicTitle": "Literatura e personalidades (Gonçalves Dias, Aluísio Azevedo...)",
+   "discipline": "Geografia e História do MA",
+   "group": "Cultura maranhense",
+   "type": "Questões",
+   "durationSeconds": 9,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-rprz",
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-patrimonio-material-e-imaterial",
+   "topicTitle": "Patrimônio material e imaterial",
+   "discipline": "Geografia e História do MA",
+   "group": "Cultura maranhense",
+   "type": "Questões",
+   "durationSeconds": 8,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-cmtv",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-formacao-territorial-localizacao-limites-divisao-politico-administrativa-e-regionalizacao-territorio-limites-e-regionalizacao-do-ma",
+   "topicTitle": "Território, limites e regionalização do MA",
+   "discipline": "Geografia e História do MA",
+   "group": "Geografia do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 20,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-u1je",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-relevo-clima-vegetacao-e-biomas-cerrado-amazonia-transicao",
+   "topicTitle": "Relevo, clima, vegetação e biomas (Cerrado, Amazônia, transição)",
+   "discipline": "Geografia e História do MA",
+   "group": "Geografia do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 88,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-i73f",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-hidrografia-e-bacias-hidrograficas",
+   "topicTitle": "Hidrografia e bacias hidrográficas",
+   "discipline": "Geografia e História do MA",
+   "group": "Geografia do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 18,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-0zzp",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-litoral-lencois-e-ecossistemas-costeiros",
+   "topicTitle": "Litoral, Lençóis e ecossistemas costeiros",
+   "discipline": "Geografia e História do MA",
+   "group": "Geografia do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 24,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-qek9",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-infraestrutura-itaqui-carajas-norte-sul-e-alcantara",
+   "topicTitle": "Infraestrutura: Itaqui, Carajás, Norte-Sul e Alcântara",
+   "discipline": "Geografia e História do MA",
+   "group": "Geografia do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 16,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
+  },
+  {
+   "id": "s-20261210184613-hjjq",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria",
+   "topicTitle": "Economia: agronegócio (MATOPIBA), babaçu, mineração e indústria",
+   "discipline": "Geografia e História do MA",
+   "group": "Geografia do Maranhão",
+   "type": "Questões",
+   "durationSeconds": 21,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00"
   }
  ],
  "questionSessions": [
@@ -3016,6 +3254,419 @@
      "answer": "B"
     }
    ]
+  },
+  {
+   "id": "q-20261210184613-0pm8",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-franca-equinocial-e-fundacao-de-sao-luis",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "França Equinocial e fundação de São Luís",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 14,
+   "secondsPerQuestion": [
+    14
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": false,
+     "seconds": 14,
+     "marked": "C",
+     "answer": "D",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-dr1p",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-ocupacao-portuguesa-e-expulsao-dos-franceses-holandeses",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Ocupação portuguesa e expulsão dos franceses/holandeses",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 20,
+   "secondsPerQuestion": [
+    20
+   ],
+   "perQuestion": [
+    {
+     "n": 2,
+     "correct": false,
+     "seconds": 20,
+     "marked": "B",
+     "answer": "C",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-qj1d",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-economia-e-sociedade-colonial-escravidao-indigena-e-africana-producao-algodoeira-companhia-de-comercio-revolta-de-beckman-e-algodao",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Companhia de Comércio, Revolta de Beckman e algodão",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 19,
+   "secondsPerQuestion": [
+    19
+   ],
+   "perQuestion": [
+    {
+     "n": 3,
+     "correct": false,
+     "seconds": 19,
+     "marked": "A",
+     "answer": "D",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-vhd9",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-adesao-a-independencia-1823",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Adesão à Independência (1823)",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 41,
+   "secondsPerQuestion": [
+    41
+   ],
+   "perQuestion": [
+    {
+     "n": 4,
+     "correct": false,
+     "seconds": 41,
+     "marked": "B",
+     "answer": "A",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-9d9y",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-balaiada-causas-personagens-e-consequencias",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Balaiada: causas, personagens e consequências",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 55,
+   "secondsPerQuestion": [
+    55
+   ],
+   "perQuestion": [
+    {
+     "n": 5,
+     "correct": false,
+     "seconds": 55,
+     "marked": "B",
+     "answer": "A",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-w6jr",
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-bumba-meu-boi-tambor-de-crioula-tambor-de-mina-e-reggae",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Bumba meu boi, Tambor de Crioula, Tambor de Mina e reggae",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 12,
+   "secondsPerQuestion": [
+    12
+   ],
+   "perQuestion": [
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 12,
+     "marked": "E",
+     "answer": "E"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-5254",
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-literatura-e-personalidades-goncalves-dias-aluisio-azevedo",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Literatura e personalidades (Gonçalves Dias, Aluísio Azevedo...)",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 9,
+   "secondsPerQuestion": [
+    9
+   ],
+   "perQuestion": [
+    {
+     "n": 7,
+     "correct": false,
+     "seconds": 9,
+     "marked": "B",
+     "answer": "D",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-0ehb",
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-patrimonio-material-e-imaterial",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Patrimônio material e imaterial",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 8,
+   "secondsPerQuestion": [
+    8
+   ],
+   "perQuestion": [
+    {
+     "n": 8,
+     "correct": true,
+     "seconds": 8,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-ccon",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-formacao-territorial-localizacao-limites-divisao-politico-administrativa-e-regionalizacao-territorio-limites-e-regionalizacao-do-ma",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Território, limites e regionalização do MA",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 20,
+   "secondsPerQuestion": [
+    20
+   ],
+   "perQuestion": [
+    {
+     "n": 9,
+     "correct": true,
+     "seconds": 20,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-bnn2",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-relevo-clima-vegetacao-e-biomas-cerrado-amazonia-transicao",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Relevo, clima, vegetação e biomas (Cerrado, Amazônia, transição)",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 88,
+   "secondsPerQuestion": [
+    88
+   ],
+   "perQuestion": [
+    {
+     "n": 10,
+     "correct": true,
+     "seconds": 88,
+     "marked": "D",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-c8js",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-hidrografia-e-bacias-hidrograficas",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Hidrografia e bacias hidrográficas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 18,
+   "secondsPerQuestion": [
+    18
+   ],
+   "perQuestion": [
+    {
+     "n": 11,
+     "correct": false,
+     "seconds": 18,
+     "marked": "E",
+     "answer": "A",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-npls",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-litoral-lencois-e-ecossistemas-costeiros",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Litoral, Lençóis e ecossistemas costeiros",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 24,
+   "secondsPerQuestion": [
+    24
+   ],
+   "perQuestion": [
+    {
+     "n": 12,
+     "correct": false,
+     "seconds": 24,
+     "marked": "A",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-1e0y",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-infraestrutura-itaqui-carajas-norte-sul-e-alcantara",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Infraestrutura: Itaqui, Carajás, Norte-Sul e Alcântara",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 16,
+   "secondsPerQuestion": [
+    16
+   ],
+   "perQuestion": [
+    {
+     "n": 13,
+     "correct": true,
+     "seconds": 16,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210184613-bewt",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria",
+   "discipline": "Geografia e História do MA",
+   "topicTitle": "Economia: agronegócio (MATOPIBA), babaçu, mineração e indústria",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T18:46:13-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 21,
+   "secondsPerQuestion": [
+    21
+   ],
+   "perQuestion": [
+    {
+     "n": 14,
+     "correct": false,
+     "seconds": 21,
+     "marked": "C",
+     "answer": "A"
+    }
+   ]
   }
  ],
  "errors": [
@@ -3655,6 +4306,159 @@
    "answer": "A",
    "seconds": 24,
    "n": 11
+  },
+  {
+   "id": "e-20261210184613-rpz8",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-franca-equinocial-e-fundacao-de-sao-luis",
+   "title": "França Equinocial e fundação de São Luís",
+   "reason": "Erro conceitual",
+   "note": "Q1: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-0pm8",
+   "concept": "São Luís fundada em 1612 por franceses (La Ravardière), França Equinocial",
+   "reasoning": "Única capital fundada por franceses; nome homenageia Luís XIII.",
+   "tip": "1612 = franceses.",
+   "marked": "C",
+   "answer": "D",
+   "seconds": 14,
+   "n": 1
+  },
+  {
+   "id": "e-20261210184613-74or",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-ocupacao-portuguesa-e-expulsao-dos-franceses-holandeses",
+   "title": "Ocupação portuguesa e expulsão dos franceses/holandeses",
+   "reason": "Erro conceitual",
+   "note": "Q2: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-dr1p",
+   "concept": "Batalha de Guaxenduba (1614): Jerônimo de Albuquerque expulsa os franceses",
+   "reasoning": "Guaxenduba 1614, rendição 1615; holandeses em São Luís 1641-1644.",
+   "tip": "Guaxenduba = expulsão dos franceses.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 20,
+   "n": 2
+  },
+  {
+   "id": "e-20261210184613-bstr",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-economia-e-sociedade-colonial-escravidao-indigena-e-africana-producao-algodoeira-companhia-de-comercio-revolta-de-beckman-e-algodao",
+   "title": "Companhia de Comércio, Revolta de Beckman e algodão",
+   "reason": "Erro conceitual",
+   "note": "Q3: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-qj1d",
+   "concept": "Revolta de Beckman (1684): contra o monopólio da Companhia de Comércio e os jesuítas",
+   "reasoning": "Estanco (monopólio) + restrição jesuíta à escravização indígena. Beckman enforcado.",
+   "tip": "Beckman = monopólio + jesuítas.",
+   "marked": "A",
+   "answer": "D",
+   "seconds": 19,
+   "n": 3
+  },
+  {
+   "id": "e-20261210184613-604u",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-adesao-a-independencia-1823",
+   "title": "Adesão à Independência (1823)",
+   "reason": "Erro conceitual",
+   "note": "Q4: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-vhd9",
+   "concept": "Adesão do MA à Independência: 28/07/1823, esquadra de Cochrane",
+   "reasoning": "Elite ligada a Lisboa; Cochrane bloqueia São Luís.",
+   "tip": "28 de julho (feriado estadual).",
+   "marked": "B",
+   "answer": "A",
+   "seconds": 41,
+   "n": 4
+  },
+  {
+   "id": "e-20261210184613-yxoh",
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-balaiada-causas-personagens-e-consequencias",
+   "title": "Balaiada: causas, personagens e consequências",
+   "reason": "Erro conceitual",
+   "note": "Q5: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-9d9y",
+   "concept": "Balaiada (1838-41): Raimundo Gomes, Balaio, Negro Cosme; repressão de Lima e Silva (Caxias)",
+   "reasoning": "Revolta popular regencial no interior; Lima e Silva vira Barão de Caxias.",
+   "tip": "Balaio + Cosme + Caxias.",
+   "marked": "B",
+   "answer": "A",
+   "seconds": 55,
+   "n": 5
+  },
+  {
+   "id": "e-20261210184613-p4o5",
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-literatura-e-personalidades-goncalves-dias-aluisio-azevedo",
+   "title": "Literatura e personalidades (Gonçalves Dias, Aluísio Azevedo...)",
+   "reason": "Erro conceitual",
+   "note": "Q7: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-5254",
+   "concept": "Aluísio Azevedo: O Mulato (1881), marco do Naturalismo, em São Luís",
+   "reasoning": "Gonçalves Dias: indianismo; Ferreira Gullar: Poema Sujo; Josué Montello: Os Tambores de São Luís.",
+   "tip": "O Mulato / O Cortiço = Aluísio.",
+   "marked": "B",
+   "answer": "D",
+   "seconds": 9,
+   "n": 7
+  },
+  {
+   "id": "e-20261210184613-724f",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-hidrografia-e-bacias-hidrograficas",
+   "title": "Hidrografia e bacias hidrográficas",
+   "reason": "Erro conceitual",
+   "note": "Q11: Chute (marcou Gurupi).",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-c8js",
+   "concept": "Rio Parnaíba: divisa MA-PI",
+   "reasoning": "Tocantins: divisa com TO (Imperatriz); Gurupi: divisa com PA.",
+   "tip": "Parnaíba = Piauí.",
+   "marked": "E",
+   "answer": "A",
+   "seconds": 18,
+   "n": 11
+  },
+  {
+   "id": "e-20261210184613-a7m5",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-litoral-lencois-e-ecossistemas-costeiros",
+   "title": "Litoral, Lençóis e ecossistemas costeiros",
+   "reason": "Erro conceitual",
+   "note": "Q12: Marcou 'invasão das marés' com convicção.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-npls",
+   "concept": "Lagoas dos Lençóis: água da chuva + lençol freático",
+   "reasoning": "Enchem no período chuvoso (jan-jun) e secam no estio; não são formadas pela maré.",
+   "tip": "Lagoas de chuva, não de mar.",
+   "marked": "A",
+   "answer": "D",
+   "seconds": 24,
+   "n": 12
+  },
+  {
+   "id": "e-20261210184613-0eil",
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria",
+   "title": "Economia: agronegócio (MATOPIBA), babaçu, mineração e indústria",
+   "reason": "Erro conceitual",
+   "note": "Q14: Marcou Mato Grosso no lugar de Maranhão (armadilha da sigla).",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210184613-bewt",
+   "concept": "MATOPIBA = Maranhão, Tocantins, Piauí, Bahia",
+   "reasoning": "Fronteira agrícola da soja no Cerrado; no MA, polo de Balsas.",
+   "tip": "MA é Maranhão, não Mato Grosso.",
+   "marked": "C",
+   "answer": "A",
+   "seconds": 21,
+   "n": 14
   }
  ],
  "simulations": [],
@@ -3763,6 +4567,28 @@
     "fisica-ensino-de-fisica-historia-e-filosofia-da-ciencia-filosofia-da-ciencia-bacon-popper-kuhn-lakatos-bachelard",
     "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-concepcoes-alternativas-e-mudanca-conceitual",
     "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-aprendizagem-significativa-e-uso-de-tdic"
+   ]
+  },
+  {
+   "id": "nota-20261210184613-uwl9",
+   "date": "2026-12-10",
+   "title": "Diagnóstico de Geo/Hist do MA 1",
+   "text": "5/14 em 6 min. História do MA 0/5 (todas no chute): conteúdo a construir do zero. Cultura 2/3 (boi e Centro Histórico ok, literatura no chute). Geografia 3/6: limites, biomas e Carajás ok; errou Parnaíba (chute), lagoas dos Lençóis (achou que eram de maré) e MATOPIBA (Mato Grosso no lugar de Maranhão). Disciplina boa para memorização espaçada em pílulas curtas.",
+   "topicIds": [
+    "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-franca-equinocial-e-fundacao-de-sao-luis",
+    "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-ocupacao-portuguesa-e-expulsao-dos-franceses-holandeses",
+    "geografia-e-historia-do-ma-historia-do-maranhao-economia-e-sociedade-colonial-escravidao-indigena-e-africana-producao-algodoeira-companhia-de-comercio-revolta-de-beckman-e-algodao",
+    "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-adesao-a-independencia-1823",
+    "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-balaiada-causas-personagens-e-consequencias",
+    "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-bumba-meu-boi-tambor-de-crioula-tambor-de-mina-e-reggae",
+    "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-literatura-e-personalidades-goncalves-dias-aluisio-azevedo",
+    "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-patrimonio-material-e-imaterial",
+    "geografia-e-historia-do-ma-geografia-do-maranhao-formacao-territorial-localizacao-limites-divisao-politico-administrativa-e-regionalizacao-territorio-limites-e-regionalizacao-do-ma",
+    "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-relevo-clima-vegetacao-e-biomas-cerrado-amazonia-transicao",
+    "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-hidrografia-e-bacias-hidrograficas",
+    "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-litoral-lencois-e-ecossistemas-costeiros",
+    "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-infraestrutura-itaqui-carajas-norte-sul-e-alcantara",
+    "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria"
    ]
   }
  ],
@@ -4185,6 +5011,90 @@
    "topicId": "fisica-ensino-de-fisica-metodologia-de-ensino-da-fisica-aprendizagem-significativa-e-uso-de-tdic",
    "status": "revisando",
    "date": "2026-12-10T14:12:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-franca-equinocial-e-fundacao-de-sao-luis",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-ocupacao-portuguesa-e-expulsao-dos-franceses-holandeses",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-economia-e-sociedade-colonial-escravidao-indigena-e-africana-producao-algodoeira-companhia-de-comercio-revolta-de-beckman-e-algodao",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-adesao-a-independencia-1823",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-historia-do-maranhao-independencia-e-formacao-da-provincia-balaiada-balaiada-causas-personagens-e-consequencias",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-bumba-meu-boi-tambor-de-crioula-tambor-de-mina-e-reggae",
+   "status": "revisando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-literatura-e-personalidades-goncalves-dias-aluisio-azevedo",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-cultura-maranhense-cultura-patrimonio-e-manifestacoes-culturais-literatura-e-personalidades-maranhenses-patrimonio-material-e-imaterial",
+   "status": "revisando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-formacao-territorial-localizacao-limites-divisao-politico-administrativa-e-regionalizacao-territorio-limites-e-regionalizacao-do-ma",
+   "status": "revisando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-relevo-clima-vegetacao-e-biomas-cerrado-amazonia-transicao",
+   "status": "revisando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-hidrografia-e-bacias-hidrograficas",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-fisicos-e-naturais-relevo-clima-solos-vegetacao-biomas-e-dominios-de-transicao-hidrografia-litoral-e-ecossistemas-costeiros-litoral-lencois-e-ecossistemas-costeiros",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-infraestrutura-itaqui-carajas-norte-sul-e-alcantara",
+   "status": "revisando",
+   "date": "2026-12-10T18:46:13-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "geografia-e-historia-do-ma-geografia-do-maranhao-aspectos-economicos-agropecuaria-extrativismo-industria-mineracao-servicos-turismo-infraestrutura-portos-e-ferrovias-economia-agronegocio-matopiba-babacu-mineracao-e-industria",
+   "status": "estudando",
+   "date": "2026-12-10T18:46:13-03:00",
    "origin": "diagnostico"
   }
  ]
