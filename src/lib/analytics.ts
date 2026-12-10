@@ -33,7 +33,7 @@ export const CUT_LINE=60
 export const CUT_GRADE=6
 export const PART_WEIGHT:Record<PartId,number>={basicos:1,especificos:2}
 export type PartStatus='sem_dados'|'risco'|'atencao'|'seguro'
-export type PartStat={id:PartId;label:string;questions:number;correct:number;accuracy:number|null;coverage:number;status:PartStatus;missing:number;disciplines:Array<{name:string;questions:number;accuracy:number|null;officialQuestions:number}>}
+export type PartStat={id:PartId;label:string;questions:number;correct:number;accuracy:number|null;coverage:number;status:PartStatus;missing:number;disciplines:Array<{name:string;questions:number;accuracy:number|null;officialQuestions:number;correct:number}>}
 const partStatus=(acc:number|null):PartStatus=>acc===null?'sem_dados':acc<55?'risco':acc<65?'atencao':'seguro'
 export function partStats(s:AppState):Record<PartId,PartStat>{
   const out={} as Record<PartId,PartStat>
@@ -47,7 +47,7 @@ export function partStats(s:AppState):Record<PartId,PartStat>{
       const ts=topics.filter(t=>t.discipline===name),w=disciplineWeights[name]||0
       if(ts.length){n+=ts.reduce((a,t)=>a+statusScore[getProgress(s,t.id).status],0)/ts.length*w;d+=w}
       const dq=qs.filter(q=>q.discipline===name),tot=dq.reduce((a,b)=>a+b.total,0),cor=dq.reduce((a,b)=>a+b.correct,0)
-      return {name,questions:tot,accuracy:tot?Math.round(cor/tot*100):null,officialQuestions:w}
+      return {name,questions:tot,accuracy:tot?Math.round(cor/tot*100):null,officialQuestions:w,correct:cor}
     })
     out[id]={id,label:PART_LABEL[id],questions,correct,accuracy,coverage:d?Math.round(n/d):0,status:partStatus(accuracy),missing:Math.max(0,MIN_PART_QUESTIONS-questions),disciplines}
   }
@@ -216,3 +216,50 @@ export function examTimeProjection(s:AppState){
   const objective=rows.reduce((a,r)=>a+(r.avg??BUDGET_SECONDS)*r.examQuestions,0)/60
   return {hasData,objectiveMinutes:Math.round(objective),leftForRedacao:Math.round(EXAM_MINUTES-CARD_MINUTES-objective),estimatedDisciplines:rows.filter(r=>r.avg===null).map(r=>r.name)}
 }
+
+// ---------- Leitura dos dados (categoria 6) ----------
+// Origem de um bloco: diagnóstico, estudo ou prova real da FCC (o termômetro mais honesto)
+export type Source='todas'|'estudo'|'diagnostico'|'fcc'
+export const SOURCE_LABEL:Record<Source,string>={todas:'Todas',estudo:'Estudo',diagnostico:'Diagnóstico',fcc:'Provas FCC reais'}
+type QS=AppState['questionSessions'][number]
+export const sourceOf=(q:QS):Exclude<Source,'todas'>=>/prova real/i.test(q.bank||'')?'fcc':q.origin==='diagnostico'?'diagnostico':'estudo'
+export const filterSource=(s:AppState,src:Source):AppState=>src==='todas'?s:{...s,questionSessions:s.questionSessions.filter(q=>sourceOf(q)===src)}
+// Intervalo de Wilson (95%) para uma proporção de acertos, em %
+export function wilson(c:number,n:number):[number,number]|null{
+  if(!n)return null
+  const z=1.96,p=c/n,den=1+z*z/n,mid=(p+z*z/(2*n))/den,half=z*Math.sqrt(p*(1-p)/n+z*z/(4*n*n))/den
+  return [Math.max(0,Math.round((mid-half)*100)),Math.min(100,Math.round((mid+half)*100))]
+}
+// Nota objetiva estimada com faixa: (G + 2E)/3, variância (Vg + 4Ve)/9 (aproximação normal)
+export function gradeEstimate(s:AppState){
+  const ps=partStats(s),g=ps.basicos,e=ps.especificos
+  if(g.accuracy===null||e.accuracy===null)return null
+  const pg=g.correct/g.questions,pe=e.correct/e.questions
+  const v=(pg*(1-pg)/g.questions+4*pe*(1-pe)/e.questions)/9,sd=Math.sqrt(v)
+  const val=(pg+2*pe)/3*10
+  return {value:Math.round(val*10)/10,lo:Math.max(0,Math.round((val-1.96*sd*10)*10)/10),hi:Math.min(10,Math.round((val+1.96*sd*10)*10)/10)}
+}
+// Por disciplina: acerto com faixa, pontos perdidos na prática (de 80) e cobertura em pontos por status
+export function disciplineReading(s:AppState){
+  return Object.entries(disciplineWeights).map(([name,examQ])=>{
+    const w=partOf(name)==='especificos'?PART_WEIGHT.especificos:PART_WEIGHT.basicos,maxPts=examQ*w
+    const qs=s.questionSessions.filter(q=>q.discipline===name),n=qs.reduce((a,q)=>a+q.total,0),c=qs.reduce((a,q)=>a+q.correct,0)
+    const byStatus={dominado:0,revisando:0,estudando:0,nao_iniciado:0} as Record<TopicStatus,number>
+    for(const t of topics.filter(t=>t.discipline===name))byStatus[getProgress(s,t.id).status]+=topicWeight(t)
+    return {name,examQ,maxPts,n,c,acc:n?Math.round(c/n*100):null,ci:wilson(c,n),lost:n?Math.round(maxPts*(1-c/n)*10)/10:null,byStatus}
+  })
+}
+// Semanas: questões, acerto da semana e média móvel de 3 semanas (ponderada pelas questões)
+export function weeklyReading(s:AppState,n=10){
+  const w=Array.from({length:n},(_,i)=>{const x=weekStats(s,i-(n-1));return {week:x.a.slice(8,10)+'/'+x.a.slice(5,7),questions:x.total,correct:x.correct,accuracy:x.total?x.acc:null as number|null}})
+  return w.map((x,i)=>{const win=w.slice(Math.max(0,i-2),i+1),t=win.reduce((a,b)=>a+b.questions,0);return {...x,moving:t?Math.round(win.reduce((a,b)=>a+b.correct,0)/t*100):null}})
+}
+// Chutes: com 5 alternativas, o acaso dá 20%; bem acima disso indica conhecimento parcial
+export function guessStats(s:AppState){
+  const g=s.questionSessions.flatMap(q=>q.perQuestion||[]).filter(p=>p.guess)
+  const c=g.filter(p=>p.correct).length
+  return {n:g.length,c,acc:g.length?Math.round(c/g.length*100):null,ci:wilson(c,g.length)}
+}
+// Pontos garantidos por parte (para o painel de corte)
+export const partSecured=(s:AppState,id:PartId)=>topics.filter(t=>partOf(t.discipline)===id).reduce((a,t)=>a+topicWeight(t)*MASTERY[getProgress(s,t.id).status],0)
+export const partMaxPoints=(id:PartId)=>Object.entries(disciplineWeights).filter(([d])=>partOf(d)===id).reduce((a,[,q])=>a+q*PART_WEIGHT[id],0)

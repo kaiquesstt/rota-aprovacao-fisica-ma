@@ -50,3 +50,9 @@ Formato do diário: `docs/DIARIO.md`.
 - Correção por subitem da grade FCC (item 10.4), evolução da nota com o mínimo 6 e problemas que se repetem.
 - Folha de redação em tools/redacao-modelo.html: sem corretor, linhas estimadas, cronômetro, planejamento e impressão de folha de 30 linhas.
 - Microtreinos registrados à parte; redações à mão marcadas como manuscritas.
+
+## v2.5 (leitura dos dados)
+- Faixa de incerteza (Wilson 95%) nos acertos e na nota objetiva estimada, visível ao passar o mouse.
+- Cobertura sempre em pontos de 80; barra empilhada por disciplina em pontos no lugar da pizza por unidades.
+- Filtro por origem (estudo, diagnóstico, provas FCC reais), acerto nos chutes e evolução semanal com média móvel.
+- "Onde perco pontos": acerto × peso de cada disciplina na prova.

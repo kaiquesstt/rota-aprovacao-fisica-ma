@@ -1,12 +1,14 @@
 import { useMemo, useState } from 'react'
-import { Bar, BarChart, CartesianGrid, Cell, ComposedChart, Legend, Line, Pie, PieChart, Tooltip, XAxis, YAxis } from 'recharts'
+import { Bar, CartesianGrid, ComposedChart, Legend, Line, Tooltip, XAxis, YAxis } from 'recharts'
 import { useAppStore } from '../store/useAppStore'
-import { BUDGET_SECONDS, EXAM_MINUTES, REDACAO_MINUTES, CARD_MINUTES, examTimeProjection, timeByDiscipline, activityHeatmap, dailySeries, disciplineStats, overallAccuracy, readinessInfo, statusCounts, totalQuestions, totalStudySeconds, weightedCoverage, xpInfo } from '../lib/analytics'
-import { fmtDate, fmtDuration, today } from '../lib/date'
+import { BUDGET_SECONDS, EXAM_MINUTES, REDACAO_MINUTES, CARD_MINUTES, SOURCE_LABEL, disciplineReading, examTimeProjection, filterSource, gradeEstimate, guessStats, securedPoints, sourceOf, timeByDiscipline, activityHeatmap, totalQuestions, weeklyReading, wilson, type Source } from '../lib/analytics'
+import { Est, ciTip } from '../components/Est'
+import { StatusPoints } from '../components/StatusPoints'
+import { fmtDate, today } from '../lib/date'
 import { MetricCard } from '../components/MetricCard'
 import { ChartBox } from '../components/ChartBox'
 import { CutPanel } from '../components/CutPanel'
-import { BarChart3, BookOpen, Clock3, FileQuestion, Target, Timer, Trophy } from 'lucide-react'
+import { BarChart3, BookOpen, Dices, FileQuestion, Target, Timer } from 'lucide-react'
 import { topics } from '../data/topics'
 import type { AppState } from '../types'
 
@@ -39,21 +41,46 @@ function SimulationsPanel({s}:{s:AppState}){
   return <article className="panel"><div className="panel-title"><div><span className="eyebrow">SIMULADOS</span><h3>Provas completas</h3></div><Target/></div>{s.simulations.slice().reverse().map(x=><div className="upcoming-row" key={x.id}><div><b>{x.name||'Simulado'}</b><small>{fmtDate(x.date)}{x.basicTotal||x.specificTotal?` · Gerais ${pct(x.basicCorrect||0,x.basicTotal||0)}% · Específicos ${pct(x.specificCorrect||0,x.specificTotal||0)}%`:''}</small></div><span>{x.percent}%</span></div>)}{!s.simulations.length&&<p className="muted">Nenhum simulado ainda. O tutor registra separando Gerais e Específicos, e o resultado entra no painel da nota objetiva acima.</p>}</article>
 }
 
+const f1=(x:number)=>x.toFixed(1).replace('.',',')
+
+// Onde perco pontos: acerto por disciplina (faixa no hover) convertido em pontos perdidos de 80
+export function LossPanel({s}:{s:AppState}){
+  const rows=disciplineReading(s),maxLost=Math.max(1,...rows.map(r=>r.lost||0))
+  return <article className="panel"><div className="panel-title"><div><span className="eyebrow">ONDE PERCO PONTOS</span><h3>Acerto nas questões × peso na prova</h3></div></div>
+    <p className="muted small-note">Pontos perdidos = pontos da disciplina na prova (questões × peso) × taxa de erro nas suas questões. Passe o mouse no acerto para ver a faixa provável.</p>
+    <div className="loss-rows">{rows.map(r=><div className="loss-row" key={r.name}><div><b>{r.name}</b><small>{r.examQ} q × peso {r.maxPts/r.examQ} = {r.maxPts} pts</small></div>
+      <span className="loss-acc">{r.acc===null?<small>sem questões</small>:<Est tip={ciTip(r.ci,r.n)}>{r.acc}%</Est>}<small>{r.n?`${r.n} q`:''}</small></span>
+      <div className="loss-bar"><span style={{width:`${r.lost===null?0:r.lost/maxLost*100}%`}}></span></div>
+      <strong>{r.lost===null?'—':`−${f1(r.lost)}`}<small> pts</small></strong></div>)}</div>
+  </article>
+}
+
+function WeeklyPanel({s}:{s:AppState}){
+  const data=weeklyReading(s,10),has=data.some(d=>d.questions>0),g=guessStats(s)
+  return <article className="panel chart-panel"><div className="panel-title"><div><span className="eyebrow">EVOLUÇÃO SEMANAL</span><h3>Questões e acerto por semana</h3></div></div>
+    {has?<ChartBox height={300}>{({width,height})=><ComposedChart width={width} height={height} data={data} margin={{top:12,right:18,left:0,bottom:4}}><CartesianGrid strokeDasharray="3 3" stroke="#e5edf3"/><XAxis dataKey="week"/><YAxis yAxisId="q" allowDecimals={false}/><YAxis yAxisId="p" orientation="right" domain={[0,100]} unit="%"/><Tooltip/><Legend/><Bar yAxisId="q" dataKey="questions" name="Questões" fill="#a9cdee" radius={[5,5,0,0]}/><Line yAxisId="p" dataKey="accuracy" name="Acerto da semana" stroke="#9db4c4" strokeDasharray="4 3" dot={{r:3}} connectNulls/><Line yAxisId="p" dataKey="moving" name="Média móvel (3 semanas)" stroke="#0b8fab" strokeWidth={3} dot={false} connectNulls/></ComposedChart>}</ChartBox>:<div className="chart-empty"><BarChart3 size={42}/><strong>O gráfico começa na primeira semana com questões</strong><span>A média móvel suaviza a oscilação natural de blocos curtos.</span></div>}
+    <div className="guess-box"><Dices size={18}/><div><b>Chutes</b><small>{g.n?<>Acertou <Est tip={ciTip(g.ci,g.n)}>{g.acc}%</Est> de {g.n} chute{g.n===1?'':'s'}. Pelo acaso seriam 20%; bem acima disso indica que você sabe mais do que imagina.</>:'Marque "Chutei esta" nas listas para medir quanto do chute é conhecimento parcial.'}</small></div></div>
+  </article>
+}
+
 export function PerformancePage(){
-  const s=useAppStore(x=>x.data),[days,setDays]=useState<15|30>(15)
-  const ready=readinessInfo(s),qTotal=totalQuestions(s),series=dailySeries(s,days),disc=disciplineStats(s),status=statusCounts(s),heat=activityHeatmap(s),xp=xpInfo(s)
-  const hasDaily=series.some(d=>d.questions>0||d.minutes>0)
-  const pie=[['Dominado',status.dominado,'#18a47c'],['Em consolidação',status.revisando,'#4f9cf2'],['Lacuna',status.estudando,'#e9ad3e'],['Não visto',status.nao_iniciado,'#c8d5df']].map(([name,value,color])=>({name,value,color}))
+  const all=useAppStore(x=>x.data),[src,setSrc]=useState<Source>('todas')
+  const s=useMemo(()=>filterSource(all,src),[all,src])
+  const counts=useMemo(()=>{const c={todas:all.questionSessions.length,estudo:0,diagnostico:0,fcc:0} as Record<Source,number>;for(const q of all.questionSessions)c[sourceOf(q)]++;return c},[all])
+  const est=gradeEstimate(s),qTotal=totalQuestions(s),correct=s.questionSessions.reduce((a,q)=>a+q.correct,0),heat=activityHeatmap(all),pts=securedPoints(all)
   return <div>
-    <div className="page-heading"><div><span className="eyebrow">DESEMPENHO</span><h1>Sua evolução, dia após dia.</h1><p>Questões, tempo, simulados e o mapa do edital, tudo registrado pelo tutor.</p></div></div>
-    <div className="metric-row performance"><MetricCard label="Prontidão" value={ready.value===null?'—':`${ready.value}%`} sub={ready.reason} icon={<Target/>}/><MetricCard label="Edital" value={`${weightedCoverage(s)}%`} icon={<BookOpen/>}/><MetricCard label="Acertos" value={qTotal?`${overallAccuracy(s)}%`:'—'} icon={<BarChart3/>}/><MetricCard label="Questões" value={totalQuestions(s)} icon={<FileQuestion/>}/><MetricCard label="Estudo" value={fmtDuration(totalStudySeconds(s))} icon={<Clock3/>}/><MetricCard label="Nível" value={xp.level} sub={`${xp.xp} XP`} icon={<Trophy/>}/></div>
-    <CutPanel s={s}/>
-    <div className="dashboard-grid two"><TimePanel s={s}/><SimulationsPanel s={s}/></div>
-    <BlocksPanel s={s}/>
-    <div className="dashboard-grid two">
-      <article className="panel chart-panel daily-chart-panel"><div className="panel-title"><div><span className="eyebrow">EVOLUÇÃO DIÁRIA</span><h3>Questões × acertos × estudo</h3></div><div className="range-switch"><button className={days===15?'active':''} onClick={()=>setDays(15)}>15 dias</button><button className={days===30?'active':''} onClick={()=>setDays(30)}>30 dias</button></div></div>{hasDaily?<ChartBox height={340}>{({width,height})=><ComposedChart width={width} height={height} data={series} margin={{top:12,right:24,left:0,bottom:8}}><CartesianGrid strokeDasharray="3 3" stroke="#e5edf3"/><XAxis dataKey="day" interval={days===15?1:2}/><YAxis yAxisId="left"/><YAxis yAxisId="right" orientation="right" domain={[0,100]}/><Tooltip/><Legend/><Bar yAxisId="left" dataKey="questions" name="Questões" fill="#6aa7ed" radius={[5,5,0,0]}/><Bar yAxisId="left" dataKey="minutes" name="Minutos" fill="#a9d8e2" radius={[5,5,0,0]}/><Line yAxisId="right" type="monotone" dataKey="accuracy" name="Acertos %" stroke="#18a47c" strokeWidth={3} dot={{r:3}} connectNulls/></ComposedChart>}</ChartBox>:<div className="chart-empty"><BarChart3 size={42}/><strong>Seu gráfico começa com o primeiro registro</strong><span>Salve uma sessão de estudo ou um bloco de questões para visualizar a evolução diária.</span></div>}</article>
-      <article className="panel chart-panel"><span className="eyebrow">STATUS</span><h3>Distribuição do mapa de conteúdos</h3><div className="donut-wrap"><div className="donut-chart-shell"><ChartBox height={280}>{({width,height})=><PieChart width={width} height={height}><Pie data={pie} dataKey="value" cx="50%" cy="50%" innerRadius={68} outerRadius={102}>{pie.map((p:any)=><Cell key={p.name} fill={p.color}/>)}</Pie><Tooltip/></PieChart>}</ChartBox></div><div className="legend-list">{pie.map((p:any)=><div key={p.name}><i style={{background:p.color}}></i><span>{p.name}</span><b>{p.value}</b></div>)}</div></div></article>
+    <div className="page-heading"><div><span className="eyebrow">DESEMPENHO</span><h1>Quanto eu faria hoje, e onde perco pontos.</h1><p>Números estimados mostram a faixa provável ao passar o mouse. Com poucas questões, a faixa é larga: o número é uma pista, não um veredito.</p></div>
+      <div className="range-switch src-switch">{(Object.keys(SOURCE_LABEL) as Source[]).map(k=><button key={k} className={src===k?'active':''} onClick={()=>setSrc(k)} disabled={k!=='todas'&&!counts[k]}>{SOURCE_LABEL[k]}{k!=='todas'&&counts[k]?` (${counts[k]})`:''}</button>)}</div></div>
+    <div className="metric-row four">
+      <MetricCard label="Nota objetiva estimada" value={est?<Est tip={`Faixa provável: ${f1(est.lo)} a ${f1(est.hi)} (95%).`}>{f1(est.value)}</Est>:'—'} sub={est?'mínimo 6,00':'medir as duas partes'} icon={<Target/>}/>
+      <MetricCard label="Acerto" value={qTotal?<Est tip={ciTip(wilson(correct,qTotal),qTotal)}>{Math.round(correct/qTotal*100)}%</Est>:'—'} sub={SOURCE_LABEL[src]} icon={<BarChart3/>}/>
+      <MetricCard label="Questões" value={qTotal} sub={`${s.questionSessions.length} blocos`} icon={<FileQuestion/>}/>
+      <MetricCard label="Pontos garantidos" value={f1(pts)} sub="de 80 (pelo status das unidades)" icon={<BookOpen/>}/>
     </div>
-    <div className="dashboard-grid two"><article className="panel chart-panel"><span className="eyebrow">ÁREAS</span><h3>Progresso por disciplina</h3><ChartBox height={320}>{({width,height})=><BarChart width={width} height={height} data={disc} margin={{top:12,right:18,left:0,bottom:8}}><CartesianGrid strokeDasharray="3 3" stroke="#e5edf3"/><XAxis dataKey="name" tick={{fontSize:11}}/><YAxis domain={[0,100]}/><Tooltip/><Legend/><Bar dataKey="score" name="Progresso" fill="#168fb2" radius={[6,6,0,0]}/><Bar dataKey="accuracy" name="Acertos" fill="#31b587" radius={[6,6,0,0]}/></BarChart>}</ChartBox></article><article className="panel"><span className="eyebrow">MAPA DE CALOR</span><h3>Últimas 5 semanas</h3><div className="heat5"><div className="heat5-days">{['S','T','Q','Q','S','S','D'].map((d,i)=><span key={i}>{d}</span>)}</div><div className="heat5-grid">{heat.map(d=><div key={d.date} className={`heat ${d.future?'future':`lv${d.score}`} ${d.date===today()?'is-today':''}`} title={d.future?fmtDate(d.date):`${fmtDate(d.date)}: ${d.minutes} min • ${d.questions} questões`}><small>{+d.date.slice(8,10)}</small></div>)}</div></div><div className="heat-legend"><span>menos</span>{[0,1,2,3,4].map(x=><i key={x} className={`heat lv${x}`}></i>)}<span>mais</span></div></article></div>
+    <CutPanel s={s}/>
+    <div className="dashboard-grid two"><LossPanel s={s}/><article className="panel"><span className="eyebrow">COBERTURA EM PONTOS</span><h3>Status das unidades, pesado pela prova</h3><StatusPoints s={all}/></article></div>
+    <div className="dashboard-grid two"><WeeklyPanel s={s}/><TimePanel s={s}/></div>
+    <div className="dashboard-grid two"><SimulationsPanel s={all}/><article className="panel"><span className="eyebrow">CONSTÂNCIA</span><h3>Últimas 5 semanas</h3><div className="heat5"><div className="heat5-days">{['S','T','Q','Q','S','S','D'].map((d,i)=><span key={i}>{d}</span>)}</div><div className="heat5-grid">{heat.map(d=><div key={d.date} className={`heat ${d.future?'future':`lv${d.score}`} ${d.date===today()?'is-today':''}`} title={d.future?fmtDate(d.date):`${fmtDate(d.date)}: ${d.minutes} min • ${d.questions} questões`}><small>{+d.date.slice(8,10)}</small></div>)}</div></div><div className="heat-legend"><span>menos</span>{[0,1,2,3,4].map(x=><i key={x} className={`heat lv${x}`}></i>)}<span>mais</span></div></article></div>
+    <BlocksPanel s={s}/>
   </div>
 }

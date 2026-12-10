@@ -102,7 +102,7 @@ def cmd_sessao(path):
         d['questionSessions'].append({'id': qid, 'topicId': t['id'], 'discipline': t['discipline'], 'topicTitle': t['title'],
             'bank': it.get('bank') or 'Lista própria', 'year': int(date[:4]), 'total': total, 'correct': correct,
             'wrong': total - correct, 'accuracy': round(correct / total * 100), 'date': date, 'createdAt': when,
-            'source': 'tutor', 'durationSeconds': dur, 'secondsPerQuestion': [int(q.get('seconds') or 0) for q in pq],
+            'source': 'tutor', 'origin': it.get('origin') or src.get('origin') or 'estudo', 'durationSeconds': dur, 'secondsPerQuestion': [int(q.get('seconds') or 0) for q in pq],
             **({'perQuestion': [{k: v for k, v in {'n': int(q.get('n') or i + 1), 'correct': bool(q.get('correct')), 'seconds': int(q.get('seconds') or 0),
                 'marked': q.get('marked'), 'answer': q.get('answer'), 'guess': bool(q.get('guess')) or None}.items() if v is not None} for i, q in enumerate(pq)]} if pq else {})})
         by_n = {int(q.get('n') or i + 1): q for i, q in enumerate(pq)}
