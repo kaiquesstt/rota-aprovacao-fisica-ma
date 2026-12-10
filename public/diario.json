@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T08:32:32-03:00",
+ "updatedAt": "2026-12-10T10:57:53-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -168,6 +168,78 @@
    "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
    "status": "estudando",
    "updatedAt": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-trabalho-e-teorema-trabalho-energia",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-potencia-rendimento-e-eficiencia-de-motores",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-centro-de-massa-e-momento-linear-impulso-e-conservacao-do-momento-linear-colisoes",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-rolamento-e-energia-de-rotacao",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-momento-angular-e-sua-conservacao",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-gravitacao-universal-conceitos-e-aplicacoes-campo-energia-potencial-gravitacional-e-satelites",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-estatica-conceitos-e-aplicacoes-equilibrio-do-ponto-material-e-do-corpo-extenso",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-pascal-arquimedes-e-empuxo",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T10:57:53-03:00",
    "origin": "diagnostico"
   }
  ],
@@ -479,6 +551,138 @@
    "durationSeconds": 97,
    "date": "2026-12-10",
    "createdAt": "2026-12-10T08:32:32-03:00"
+  },
+  {
+   "id": "s-20261210105753-yply",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "topicTitle": "Lançamento oblíquo e composição de movimentos",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 402,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-gqo8",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "topicTitle": "Dinâmica do movimento circular",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 211,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-7aix",
+   "topicId": "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-trabalho-e-teorema-trabalho-energia",
+   "topicTitle": "Trabalho e teorema trabalho-energia",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 237,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-18hc",
+   "topicId": "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-potencia-rendimento-e-eficiencia-de-motores",
+   "topicTitle": "Potência, rendimento e eficiência de motores",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 173,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-vu1w",
+   "topicId": "fisica-mecanica-centro-de-massa-e-momento-linear-impulso-e-conservacao-do-momento-linear-colisoes",
+   "topicTitle": "Colisões",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 311,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-w9k9",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao",
+   "topicTitle": "Torque, momento de inércia e dinâmica de rotação",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 40,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-9eho",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-rolamento-e-energia-de-rotacao",
+   "topicTitle": "Rolamento e energia de rotação",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 28,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-n7r0",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-momento-angular-e-sua-conservacao",
+   "topicTitle": "Momento angular e sua conservação",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 37,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-ruly",
+   "topicId": "fisica-mecanica-gravitacao-universal-conceitos-e-aplicacoes-campo-energia-potencial-gravitacional-e-satelites",
+   "topicTitle": "Campo, energia potencial gravitacional e satélites",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 177,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-9dvn",
+   "topicId": "fisica-mecanica-estatica-conceitos-e-aplicacoes-equilibrio-do-ponto-material-e-do-corpo-extenso",
+   "topicTitle": "Equilíbrio do ponto material e do corpo extenso",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 208,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-hvzc",
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-pascal-arquimedes-e-empuxo",
+   "topicTitle": "Pascal, Arquimedes e empuxo",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 9,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210105753-97rs",
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli",
+   "topicTitle": "Vazão, continuidade e Bernoulli",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 23,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00"
   }
  ],
  "questionSessions": [
@@ -1298,6 +1502,358 @@
      "answer": "C"
     }
    ]
+  },
+  {
+   "id": "q-20261210105753-kqpk",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "discipline": "Física",
+   "topicTitle": "Lançamento oblíquo e composição de movimentos",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 402,
+   "secondsPerQuestion": [
+    402
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": false,
+     "seconds": 402,
+     "marked": "C",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-yi1k",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Dinâmica do movimento circular",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 211,
+   "secondsPerQuestion": [
+    211
+   ],
+   "perQuestion": [
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 211,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-vqww",
+   "topicId": "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-trabalho-e-teorema-trabalho-energia",
+   "discipline": "Física",
+   "topicTitle": "Trabalho e teorema trabalho-energia",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 237,
+   "secondsPerQuestion": [
+    237
+   ],
+   "perQuestion": [
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 237,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-wj6h",
+   "topicId": "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-potencia-rendimento-e-eficiencia-de-motores",
+   "discipline": "Física",
+   "topicTitle": "Potência, rendimento e eficiência de motores",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 173,
+   "secondsPerQuestion": [
+    173
+   ],
+   "perQuestion": [
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 173,
+     "marked": "D",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-4ofv",
+   "topicId": "fisica-mecanica-centro-de-massa-e-momento-linear-impulso-e-conservacao-do-momento-linear-colisoes",
+   "discipline": "Física",
+   "topicTitle": "Colisões",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 311,
+   "secondsPerQuestion": [
+    311
+   ],
+   "perQuestion": [
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 311,
+     "marked": "D",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-6qw5",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao",
+   "discipline": "Física",
+   "topicTitle": "Torque, momento de inércia e dinâmica de rotação",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 40,
+   "secondsPerQuestion": [
+    40
+   ],
+   "perQuestion": [
+    {
+     "n": 6,
+     "correct": false,
+     "seconds": 40,
+     "marked": "A",
+     "answer": "C",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-2jm9",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-rolamento-e-energia-de-rotacao",
+   "discipline": "Física",
+   "topicTitle": "Rolamento e energia de rotação",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 28,
+   "secondsPerQuestion": [
+    28
+   ],
+   "perQuestion": [
+    {
+     "n": 7,
+     "correct": false,
+     "seconds": 28,
+     "marked": "E",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-fhri",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-momento-angular-e-sua-conservacao",
+   "discipline": "Física",
+   "topicTitle": "Momento angular e sua conservação",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 37,
+   "secondsPerQuestion": [
+    37
+   ],
+   "perQuestion": [
+    {
+     "n": 8,
+     "correct": false,
+     "seconds": 37,
+     "marked": "D",
+     "answer": "B",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-0jv6",
+   "topicId": "fisica-mecanica-gravitacao-universal-conceitos-e-aplicacoes-campo-energia-potencial-gravitacional-e-satelites",
+   "discipline": "Física",
+   "topicTitle": "Campo, energia potencial gravitacional e satélites",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 177,
+   "secondsPerQuestion": [
+    177
+   ],
+   "perQuestion": [
+    {
+     "n": 9,
+     "correct": true,
+     "seconds": 177,
+     "marked": "C",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-yjqw",
+   "topicId": "fisica-mecanica-estatica-conceitos-e-aplicacoes-equilibrio-do-ponto-material-e-do-corpo-extenso",
+   "discipline": "Física",
+   "topicTitle": "Equilíbrio do ponto material e do corpo extenso",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 208,
+   "secondsPerQuestion": [
+    208
+   ],
+   "perQuestion": [
+    {
+     "n": 10,
+     "correct": false,
+     "seconds": 208,
+     "marked": "C",
+     "answer": "D",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-jx7q",
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-pascal-arquimedes-e-empuxo",
+   "discipline": "Física",
+   "topicTitle": "Pascal, Arquimedes e empuxo",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 9,
+   "secondsPerQuestion": [
+    9
+   ],
+   "perQuestion": [
+    {
+     "n": 11,
+     "correct": false,
+     "seconds": 9,
+     "marked": "A",
+     "answer": "C",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210105753-afdp",
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli",
+   "discipline": "Física",
+   "topicTitle": "Vazão, continuidade e Bernoulli",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T10:57:53-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 23,
+   "secondsPerQuestion": [
+    23
+   ],
+   "perQuestion": [
+    {
+     "n": 12,
+     "correct": false,
+     "seconds": 23,
+     "marked": "A",
+     "answer": "D"
+    }
+   ]
   }
  ],
  "errors": [
@@ -1555,6 +2111,132 @@
    "seconds": 97,
    "n": 15,
    "cause": "Distração"
+  },
+  {
+   "id": "e-20261210105753-a3mf",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "title": "Lançamento oblíquo e composição de movimentos",
+   "reason": "Distração",
+   "note": "Q1: Calculou a velocidade certa e marcou a = 0 após 6:42; confirmar se foi pressa ou dúvida.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210105753-kqpk",
+   "concept": "Aceleração no topo do lançamento oblíquo é g",
+   "asked": "|v| e |a| no ponto mais alto",
+   "reasoning": "No topo só v_y = 0; v = v₀cosθ = 10√3 m/s e a = g = 10 m/s² durante todo o voo.",
+   "tip": "Aceleração do projétil é sempre g, em qualquer ponto.",
+   "marked": "C",
+   "answer": "D",
+   "seconds": 402,
+   "n": 1
+  },
+  {
+   "id": "e-20261210105753-k3y3",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao",
+   "title": "Torque, momento de inércia e dinâmica de rotação",
+   "reason": "Erro conceitual",
+   "note": "Q6: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210105753-6qw5",
+   "concept": "2ª lei de Newton na rotação: τ = Iα",
+   "asked": "α de disco com força tangencial",
+   "reasoning": "τ = F·R = 3 N·m; I = ½MR² = 0,5 kg·m²; α = τ/I = 6 rad/s².",
+   "tip": "Rotação é a translação com troca de nomes: F→τ, m→I, a→α.",
+   "marked": "A",
+   "answer": "C",
+   "seconds": 40,
+   "n": 6
+  },
+  {
+   "id": "e-20261210105753-bsfl",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-rolamento-e-energia-de-rotacao",
+   "title": "Rolamento e energia de rotação",
+   "reason": "Erro conceitual",
+   "note": "Q7",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210105753-2jm9",
+   "concept": "Rolamento: v depende só de I/MR², não de massa ou raio",
+   "asked": "Ordem de chegada no plano inclinado",
+   "reasoning": "mgh = ½mv²(1 + I/MR²). Esfera 2/5 < cilindro 1/2 < aro 1: esfera chega primeiro.",
+   "tip": "Quanto mais massa longe do eixo, mais lento rola.",
+   "marked": "E",
+   "answer": "C",
+   "seconds": 28,
+   "n": 7
+  },
+  {
+   "id": "e-20261210105753-86th",
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-momento-angular-e-sua-conservacao",
+   "title": "Momento angular e sua conservação",
+   "reason": "Erro conceitual",
+   "note": "Q8: Chute.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210105753-fhri",
+   "concept": "Conservação do momento angular e energia de rotação",
+   "asked": "Nova frequência e K de rotação",
+   "reasoning": "Iω constante: I/3 → ω×3 = 6 rot/s. K = L²/2I → triplica (trabalho muscular).",
+   "tip": "L conserva; K não precisa conservar.",
+   "marked": "D",
+   "answer": "B",
+   "seconds": 37,
+   "n": 8
+  },
+  {
+   "id": "e-20261210105753-9zyx",
+   "topicId": "fisica-mecanica-estatica-conceitos-e-aplicacoes-equilibrio-do-ponto-material-e-do-corpo-extenso",
+   "title": "Equilíbrio do ponto material e do corpo extenso",
+   "reason": "Erro conceitual",
+   "note": "Q10: Chute após 3:28.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210105753-yjqw",
+   "concept": "Equilíbrio de corpo extenso: soma dos momentos em relação a um apoio",
+   "asked": "Reação no apoio A",
+   "reasoning": "Momentos em A: N_B·4 = 200·2 + 600·1 → N_B = 250; N_A = 800 − 250 = 550 N.",
+   "tip": "Escolha o polo num apoio desconhecido para eliminá-lo.",
+   "marked": "C",
+   "answer": "D",
+   "seconds": 208,
+   "n": 10
+  },
+  {
+   "id": "e-20261210105753-6ulq",
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-pascal-arquimedes-e-empuxo",
+   "title": "Pascal, Arquimedes e empuxo",
+   "reason": "Erro conceitual",
+   "note": "Q11: Chute (9 s).",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210105753-jx7q",
+   "concept": "Fração submersa = d_corpo/d_líquido",
+   "asked": "Fração submersa em óleo",
+   "reasoning": "Na água 60% → d = 0,6; no óleo 0,6/0,8 = 75%.",
+   "tip": "Líquido menos denso → afunda mais.",
+   "marked": "A",
+   "answer": "C",
+   "seconds": 9,
+   "n": 11
+  },
+  {
+   "id": "e-20261210105753-4nse",
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli",
+   "title": "Vazão, continuidade e Bernoulli",
+   "reason": "Erro conceitual",
+   "note": "Q12: 23 s: provável pressa no fim da lista.",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210105753-afdp",
+   "concept": "Continuidade (A ∝ d²) e Bernoulli (mais velocidade, menos pressão)",
+   "asked": "Velocidade e pressão no estreitamento",
+   "reasoning": "d/2 → A/4 → v×4; na horizontal p + ½ρv² constante → pressão cai.",
+   "tip": "Área vai com o quadrado do diâmetro.",
+   "marked": "A",
+   "answer": "D",
+   "seconds": 23,
+   "n": 12
   }
  ],
  "simulations": [],
@@ -1602,6 +2284,26 @@
     "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-media-moda-e-mediana",
     "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-desvio-medio-amplitude-variancia-e-desvio-padrao",
     "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas"
+   ]
+  },
+  {
+   "id": "nota-20261210105753-6bn9",
+   "date": "2026-12-10",
+   "title": "Diagnóstico de Física 1 (Mecânica)",
+   "text": "5/12 em 30:56. Dinâmica de partícula e energia sólidas (circular, trabalho-energia com atrito, potência, colisão, Kepler), mas lentas (3 a 5 min cada). Lacunas claras: rotação de corpo rígido (torque, rolamento, momento angular), equilíbrio de corpo extenso e fluidos (empuxo, Bernoulli): todas erradas, 4 no chute. Q1 errada por marcar a = 0 no topo (provável deslize). Fim da lista com respostas em 9-28 s: sinal de cansaço após ~2h de sessão no dia.",
+   "topicIds": [
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+    "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+    "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-trabalho-e-teorema-trabalho-energia",
+    "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-potencia-rendimento-e-eficiencia-de-motores",
+    "fisica-mecanica-centro-de-massa-e-momento-linear-impulso-e-conservacao-do-momento-linear-colisoes",
+    "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao",
+    "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-rolamento-e-energia-de-rotacao",
+    "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-momento-angular-e-sua-conservacao",
+    "fisica-mecanica-gravitacao-universal-conceitos-e-aplicacoes-campo-energia-potencial-gravitacional-e-satelites",
+    "fisica-mecanica-estatica-conceitos-e-aplicacoes-equilibrio-do-ponto-material-e-do-corpo-extenso",
+    "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-pascal-arquimedes-e-empuxo",
+    "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli"
    ]
   }
  ],
@@ -1802,6 +2504,78 @@
    "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
    "status": "estudando",
    "date": "2026-12-10T08:32:32-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "status": "estudando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-trabalho-e-teorema-trabalho-energia",
+   "status": "revisando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-energia-mecanica-trabalho-e-potencia-conservacao-da-energia-eficiencia-de-motores-potencia-rendimento-e-eficiencia-de-motores",
+   "status": "revisando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-centro-de-massa-e-momento-linear-impulso-e-conservacao-do-momento-linear-colisoes",
+   "status": "revisando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao",
+   "status": "estudando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-rolamento-e-energia-de-rotacao",
+   "status": "estudando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-momento-angular-e-sua-conservacao",
+   "status": "estudando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-gravitacao-universal-conceitos-e-aplicacoes-campo-energia-potencial-gravitacional-e-satelites",
+   "status": "revisando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-estatica-conceitos-e-aplicacoes-equilibrio-do-ponto-material-e-do-corpo-extenso",
+   "status": "estudando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-pascal-arquimedes-e-empuxo",
+   "status": "estudando",
+   "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli",
+   "status": "estudando",
+   "date": "2026-12-10T10:57:53-03:00",
    "origin": "diagnostico"
   }
  ]
