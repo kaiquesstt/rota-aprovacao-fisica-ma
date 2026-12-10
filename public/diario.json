@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T10:57:53-03:00",
+ "updatedAt": "2026-12-10T13:50:28-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -240,6 +240,78 @@
    "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli",
    "status": "estudando",
    "updatedAt": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ondulatoria-movimento-harmonico-simples-massa-mola-e-pendulo-simples",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-grandezas-e-classificacao-das-ondas",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-acustica-som-cordas-tubos-e-efeito-doppler",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-reflexao-refracao-difracao-interferencia-e-ressonancia",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-escalas-termometricas-e-dilatacao",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-calorimetria-e-mudancas-de-estado",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-gas-ideal-e-teoria-cinetica",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-1-lei-da-termodinamica-e-transformacoes-gasosas",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-2-lei-entropia-maquinas-termicas-e-carnot",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-eletricidade-eletrostatica-carga-processos-de-eletrizacao-e-lei-de-coulomb",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-eletricidade-eletrostatica-campo-e-potencial-eletrico",
+   "status": "revisando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores",
+   "status": "estudando",
+   "updatedAt": "2026-12-10T13:50:28-03:00",
    "origin": "diagnostico"
   }
  ],
@@ -683,6 +755,138 @@
    "durationSeconds": 23,
    "date": "2026-12-10",
    "createdAt": "2026-12-10T10:57:53-03:00"
+  },
+  {
+   "id": "s-20261210135028-6mh5",
+   "topicId": "fisica-ondulatoria-movimento-harmonico-simples-massa-mola-e-pendulo-simples",
+   "topicTitle": "Massa-mola e pêndulo simples",
+   "discipline": "Física",
+   "group": "Ondulatória",
+   "type": "Questões",
+   "durationSeconds": 53,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-i9hs",
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-grandezas-e-classificacao-das-ondas",
+   "topicTitle": "Grandezas e classificação das ondas",
+   "discipline": "Física",
+   "group": "Ondulatória",
+   "type": "Questões",
+   "durationSeconds": 95,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-rctr",
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-acustica-som-cordas-tubos-e-efeito-doppler",
+   "topicTitle": "Acústica: som, cordas, tubos e efeito Doppler",
+   "discipline": "Física",
+   "group": "Ondulatória",
+   "type": "Questões",
+   "durationSeconds": 74,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-2tp2",
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-reflexao-refracao-difracao-interferencia-e-ressonancia",
+   "topicTitle": "Reflexão, refração, difração, interferência e ressonância",
+   "discipline": "Física",
+   "group": "Ondulatória",
+   "type": "Questões",
+   "durationSeconds": 27,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-kr8r",
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-escalas-termometricas-e-dilatacao",
+   "topicTitle": "Escalas termométricas e dilatação",
+   "discipline": "Física",
+   "group": "Termologia e Termodinâmica",
+   "type": "Questões",
+   "durationSeconds": 25,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-vunv",
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-calorimetria-e-mudancas-de-estado",
+   "topicTitle": "Calorimetria e mudanças de estado",
+   "discipline": "Física",
+   "group": "Termologia e Termodinâmica",
+   "type": "Questões",
+   "durationSeconds": 302,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-mys3",
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-gas-ideal-e-teoria-cinetica",
+   "topicTitle": "Gás ideal e teoria cinética",
+   "discipline": "Física",
+   "group": "Termologia e Termodinâmica",
+   "type": "Questões",
+   "durationSeconds": 71,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-5vxu",
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-1-lei-da-termodinamica-e-transformacoes-gasosas",
+   "topicTitle": "1ª Lei da Termodinâmica e transformações gasosas",
+   "discipline": "Física",
+   "group": "Termologia e Termodinâmica",
+   "type": "Questões",
+   "durationSeconds": 88,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-nbod",
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-2-lei-entropia-maquinas-termicas-e-carnot",
+   "topicTitle": "2ª Lei, entropia, máquinas térmicas e Carnot",
+   "discipline": "Física",
+   "group": "Termologia e Termodinâmica",
+   "type": "Questões",
+   "durationSeconds": 49,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-wou8",
+   "topicId": "fisica-eletricidade-eletrostatica-carga-processos-de-eletrizacao-e-lei-de-coulomb",
+   "topicTitle": "Carga, processos de eletrização e Lei de Coulomb",
+   "discipline": "Física",
+   "group": "Eletricidade",
+   "type": "Questões",
+   "durationSeconds": 63,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-x7x7",
+   "topicId": "fisica-eletricidade-eletrostatica-campo-e-potencial-eletrico",
+   "topicTitle": "Campo e potencial elétrico",
+   "discipline": "Física",
+   "group": "Eletricidade",
+   "type": "Questões",
+   "durationSeconds": 20,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
+  },
+  {
+   "id": "s-20261210135028-nvmr",
+   "topicId": "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores",
+   "topicTitle": "Associação de resistores",
+   "discipline": "Física",
+   "group": "Eletricidade",
+   "type": "Questões",
+   "durationSeconds": 90,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00"
   }
  ],
  "questionSessions": [
@@ -1854,6 +2058,355 @@
      "answer": "D"
     }
    ]
+  },
+  {
+   "id": "q-20261210135028-xuqw",
+   "topicId": "fisica-ondulatoria-movimento-harmonico-simples-massa-mola-e-pendulo-simples",
+   "discipline": "Física",
+   "topicTitle": "Massa-mola e pêndulo simples",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 53,
+   "secondsPerQuestion": [
+    53
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": false,
+     "seconds": 53,
+     "marked": "C",
+     "answer": "D"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-o2os",
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-grandezas-e-classificacao-das-ondas",
+   "discipline": "Física",
+   "topicTitle": "Grandezas e classificação das ondas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 95,
+   "secondsPerQuestion": [
+    95
+   ],
+   "perQuestion": [
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 95,
+     "marked": "B",
+     "answer": "B",
+     "guess": true
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-oam0",
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-acustica-som-cordas-tubos-e-efeito-doppler",
+   "discipline": "Física",
+   "topicTitle": "Acústica: som, cordas, tubos e efeito Doppler",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 74,
+   "secondsPerQuestion": [
+    74
+   ],
+   "perQuestion": [
+    {
+     "n": 3,
+     "correct": false,
+     "seconds": 74,
+     "marked": "E",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-0y5q",
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-reflexao-refracao-difracao-interferencia-e-ressonancia",
+   "discipline": "Física",
+   "topicTitle": "Reflexão, refração, difração, interferência e ressonância",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 27,
+   "secondsPerQuestion": [
+    27
+   ],
+   "perQuestion": [
+    {
+     "n": 4,
+     "correct": false,
+     "seconds": 27,
+     "marked": "A",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-r7x9",
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-escalas-termometricas-e-dilatacao",
+   "discipline": "Física",
+   "topicTitle": "Escalas termométricas e dilatação",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 25,
+   "secondsPerQuestion": [
+    25
+   ],
+   "perQuestion": [
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 25,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-s96r",
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-calorimetria-e-mudancas-de-estado",
+   "discipline": "Física",
+   "topicTitle": "Calorimetria e mudanças de estado",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 302,
+   "secondsPerQuestion": [
+    302
+   ],
+   "perQuestion": [
+    {
+     "n": 6,
+     "correct": false,
+     "seconds": 302,
+     "marked": "B",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-tqyd",
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-gas-ideal-e-teoria-cinetica",
+   "discipline": "Física",
+   "topicTitle": "Gás ideal e teoria cinética",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 71,
+   "secondsPerQuestion": [
+    71
+   ],
+   "perQuestion": [
+    {
+     "n": 7,
+     "correct": false,
+     "seconds": 71,
+     "marked": "E",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-jb86",
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-1-lei-da-termodinamica-e-transformacoes-gasosas",
+   "discipline": "Física",
+   "topicTitle": "1ª Lei da Termodinâmica e transformações gasosas",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 88,
+   "secondsPerQuestion": [
+    88
+   ],
+   "perQuestion": [
+    {
+     "n": 8,
+     "correct": true,
+     "seconds": 88,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-dl99",
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-2-lei-entropia-maquinas-termicas-e-carnot",
+   "discipline": "Física",
+   "topicTitle": "2ª Lei, entropia, máquinas térmicas e Carnot",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 49,
+   "secondsPerQuestion": [
+    49
+   ],
+   "perQuestion": [
+    {
+     "n": 9,
+     "correct": false,
+     "seconds": 49,
+     "marked": "A",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-h7cw",
+   "topicId": "fisica-eletricidade-eletrostatica-carga-processos-de-eletrizacao-e-lei-de-coulomb",
+   "discipline": "Física",
+   "topicTitle": "Carga, processos de eletrização e Lei de Coulomb",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 63,
+   "secondsPerQuestion": [
+    63
+   ],
+   "perQuestion": [
+    {
+     "n": 10,
+     "correct": false,
+     "seconds": 63,
+     "marked": "B",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-btpe",
+   "topicId": "fisica-eletricidade-eletrostatica-campo-e-potencial-eletrico",
+   "discipline": "Física",
+   "topicTitle": "Campo e potencial elétrico",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 20,
+   "secondsPerQuestion": [
+    20
+   ],
+   "perQuestion": [
+    {
+     "n": 11,
+     "correct": true,
+     "seconds": 20,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
+  },
+  {
+   "id": "q-20261210135028-a6gw",
+   "topicId": "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores",
+   "discipline": "Física",
+   "topicTitle": "Associação de resistores",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-10",
+   "createdAt": "2026-12-10T13:50:28-03:00",
+   "source": "tutor",
+   "origin": "diagnostico",
+   "durationSeconds": 90,
+   "secondsPerQuestion": [
+    90
+   ],
+   "perQuestion": [
+    {
+     "n": 12,
+     "correct": false,
+     "seconds": 90,
+     "marked": "E",
+     "answer": "C"
+    }
+   ]
   }
  ],
  "errors": [
@@ -2237,6 +2790,150 @@
    "answer": "D",
    "seconds": 23,
    "n": 12
+  },
+  {
+   "id": "e-20261210135028-cvwe",
+   "topicId": "fisica-ondulatoria-movimento-harmonico-simples-massa-mola-e-pendulo-simples",
+   "title": "Massa-mola e pêndulo simples",
+   "reason": "Fórmula esquecida",
+   "note": "Q1",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210135028-xuqw",
+   "concept": "Período do pêndulo: T ∝ √L",
+   "asked": "L para dobrar o período",
+   "reasoning": "T = 2π√(L/g): para 2T, L×4.",
+   "tip": "Grandeza sob raiz: dobrar o resultado = quadruplicar a grandeza.",
+   "marked": "C",
+   "answer": "D",
+   "seconds": 53,
+   "n": 1
+  },
+  {
+   "id": "e-20261210135028-3mx1",
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-acustica-som-cordas-tubos-e-efeito-doppler",
+   "title": "Acústica: som, cordas, tubos e efeito Doppler",
+   "reason": "Fórmula esquecida",
+   "note": "Q3",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210135028-oam0",
+   "concept": "Tubo fechado: L = λ/4 no fundamental",
+   "asked": "Frequência fundamental de tubo fechado",
+   "reasoning": "f = v/4L = 340/3,4 = 100 Hz. Marcou 400 Hz (usou λ = L).",
+   "tip": "Fechado: nó na ponta fechada, ventre na aberta → ¼ de onda.",
+   "marked": "E",
+   "answer": "B",
+   "seconds": 74,
+   "n": 3
+  },
+  {
+   "id": "e-20261210135028-x6s2",
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-reflexao-refracao-difracao-interferencia-e-ressonancia",
+   "title": "Reflexão, refração, difração, interferência e ressonância",
+   "reason": "Erro conceitual",
+   "note": "Q4",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210135028-0y5q",
+   "concept": "Condição de interferência pela diferença de caminho",
+   "asked": "Tipo de interferência com Δ = 1,5λ",
+   "reasoning": "Fontes em fase: Δ = nλ construtiva; Δ = (n+½)λ destrutiva. 0,6/0,4 = 1,5 → destrutiva.",
+   "tip": "Divida Δ por λ: inteiro = construtiva; meio = destrutiva.",
+   "marked": "A",
+   "answer": "B",
+   "seconds": 27,
+   "n": 4
+  },
+  {
+   "id": "e-20261210135028-2tnt",
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-calorimetria-e-mudancas-de-estado",
+   "title": "Calorimetria e mudanças de estado",
+   "reason": "Erro conceitual",
+   "note": "Q6",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210135028-s96r",
+   "concept": "Calorimetria com mudança de fase: testar se o calor basta",
+   "asked": "Estado final de gelo + água",
+   "reasoning": "Água cede no máx. 12.000 cal até 0 °C; fundir tudo exige 16.000. Funde 150 g; sobram 50 g de gelo a 0 °C.",
+   "tip": "Antes da equação, compare calor disponível × calor da mudança de fase.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 302,
+   "n": 6
+  },
+  {
+   "id": "e-20261210135028-ay8d",
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-gas-ideal-e-teoria-cinetica",
+   "title": "Gás ideal e teoria cinética",
+   "reason": "Distração",
+   "note": "Q7",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210135028-tqyd",
+   "concept": "Leis dos gases exigem temperatura em kelvin",
+   "asked": "Pressão após aquecimento isovolumétrico",
+   "reasoning": "p/T constante com T em K: 2·450/300 = 3 atm. Marcou a armadilha de Celsius.",
+   "tip": "Viu gás ou máquina térmica: converta para kelvin primeiro.",
+   "marked": "E",
+   "answer": "C",
+   "seconds": 71,
+   "n": 7
+  },
+  {
+   "id": "e-20261210135028-ofpk",
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-2-lei-entropia-maquinas-termicas-e-carnot",
+   "title": "2ª Lei, entropia, máquinas térmicas e Carnot",
+   "reason": "Erro conceitual",
+   "note": "Q9",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210135028-dl99",
+   "concept": "Rendimento de Carnot em kelvin: η = 1 − T_f/T_q",
+   "asked": "Rendimento máximo entre 527 °C e 127 °C",
+   "reasoning": "800 K e 400 K → η = 1 − 0,5 = 50%. Marcou 24% (≈ 127/527, razão em Celsius).",
+   "tip": "Carnot: kelvin sempre.",
+   "marked": "A",
+   "answer": "B",
+   "seconds": 49,
+   "n": 9
+  },
+  {
+   "id": "e-20261210135028-5665",
+   "topicId": "fisica-eletricidade-eletrostatica-carga-processos-de-eletrizacao-e-lei-de-coulomb",
+   "title": "Carga, processos de eletrização e Lei de Coulomb",
+   "reason": "Erro de cálculo",
+   "note": "Q10",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210135028-h7cw",
+   "concept": "Lei de Coulomb: F ∝ q₁q₂/d²",
+   "asked": "Nova força com cargas e distância dobradas",
+   "reasoning": "×2·×2 no numerador, ×4 no denominador → F.",
+   "tip": "Escreva o fator de cada grandeza antes de concluir.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 63,
+   "n": 10
+  },
+  {
+   "id": "e-20261210135028-1lfi",
+   "topicId": "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores",
+   "title": "Associação de resistores",
+   "reason": "Erro conceitual",
+   "note": "Q12",
+   "date": "2026-12-10",
+   "resolved": false,
+   "questionSessionId": "q-20261210135028-a6gw",
+   "concept": "Associação mista: resolver o paralelo, depois a série",
+   "asked": "Corrente total",
+   "reasoning": "6∥6 = 3 Ω; 3 + 6 = 9 Ω; i = 18/9 = 2 A. Marcou 9 A (≈ 18/2, os três como se em paralelo).",
+   "tip": "Redesenhe o circuito por etapas.",
+   "marked": "E",
+   "answer": "C",
+   "seconds": 90,
+   "n": 12
   }
  ],
  "simulations": [],
@@ -2304,6 +3001,26 @@
     "fisica-mecanica-estatica-conceitos-e-aplicacoes-equilibrio-do-ponto-material-e-do-corpo-extenso",
     "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-pascal-arquimedes-e-empuxo",
     "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli"
+   ]
+  },
+  {
+   "id": "nota-20261210135028-rdl5",
+   "date": "2026-12-10",
+   "title": "Diagnóstico de Física 2 (Ondas, Termo, Eletro)",
+   "text": "4/12 em 16 min (1 acerto no chute), feito à noite após o trabalho. Acertou dilatação do furo, 1ª lei isotérmica e E/V no centro do quadrado (conceito qualitativo ok). Erros concentrados em relações quantitativas: T ∝ √L, tubo fechado λ/4, condição de interferência, teste de fusão na calorimetria, kelvin (gás e Carnot), associação mista. Termologia, que ele considera forte, teve 2 erros por Celsius: provavelmente cansaço/pressa (respostas rápidas) somado a fórmulas enferrujadas. Confirmar em revisão com descanso antes de concluir.",
+   "topicIds": [
+    "fisica-ondulatoria-movimento-harmonico-simples-massa-mola-e-pendulo-simples",
+    "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-grandezas-e-classificacao-das-ondas",
+    "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-acustica-som-cordas-tubos-e-efeito-doppler",
+    "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-reflexao-refracao-difracao-interferencia-e-ressonancia",
+    "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-escalas-termometricas-e-dilatacao",
+    "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-calorimetria-e-mudancas-de-estado",
+    "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-gas-ideal-e-teoria-cinetica",
+    "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-1-lei-da-termodinamica-e-transformacoes-gasosas",
+    "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-2-lei-entropia-maquinas-termicas-e-carnot",
+    "fisica-eletricidade-eletrostatica-carga-processos-de-eletrizacao-e-lei-de-coulomb",
+    "fisica-eletricidade-eletrostatica-campo-e-potencial-eletrico",
+    "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores"
    ]
   }
  ],
@@ -2576,6 +3293,78 @@
    "topicId": "fisica-mecanica-mecanica-dos-fluidos-fluidostatica-e-fluidodinamica-vazao-continuidade-e-bernoulli",
    "status": "estudando",
    "date": "2026-12-10T10:57:53-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ondulatoria-movimento-harmonico-simples-massa-mola-e-pendulo-simples",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-grandezas-e-classificacao-das-ondas",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-acustica-som-cordas-tubos-e-efeito-doppler",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-ondulatoria-ondas-conceito-caracteristicas-classificacao-fenomenos-ondulatorios-e-acustica-reflexao-refracao-difracao-interferencia-e-ressonancia",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-escalas-termometricas-e-dilatacao",
+   "status": "revisando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-termometria-calorimetria-processos-de-transmissao-do-calor-mudancas-de-estado-calorimetria-e-mudancas-de-estado",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-gas-ideal-e-teoria-cinetica",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-1-lei-da-termodinamica-e-transformacoes-gasosas",
+   "status": "revisando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-termologia-e-termodinamica-teoria-cinetica-dos-gases-leis-da-termodinamica-maquinas-termicas-2-lei-entropia-maquinas-termicas-e-carnot",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-eletricidade-eletrostatica-carga-processos-de-eletrizacao-e-lei-de-coulomb",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-eletricidade-eletrostatica-campo-e-potencial-eletrico",
+   "status": "revisando",
+   "date": "2026-12-10T13:50:28-03:00",
+   "origin": "diagnostico"
+  },
+  {
+   "topicId": "fisica-eletricidade-eletrodinamica-leis-de-ohm-efeito-joule-elementos-e-associacao-de-resistores-e-geradores-potencia-circuitos-simples-leis-de-kirchhoff-associacao-de-resistores",
+   "status": "estudando",
+   "date": "2026-12-10T13:50:28-03:00",
    "origin": "diagnostico"
   }
  ]
