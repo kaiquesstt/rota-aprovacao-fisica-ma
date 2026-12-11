@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T08:21:44-03:00",
+ "updatedAt": "2026-12-11T08:36:27-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -16,12 +16,6 @@
   },
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-denotacao-e-conotacao-figuras-de-linguagem-intertextualidade-denotacao-conotacao-e-figuras-de-linguagem",
-   "status": "estudando",
-   "updatedAt": "2026-12-10T07:50:02-03:00",
-   "origin": "diagnostico"
-  },
-  {
-   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
    "status": "estudando",
    "updatedAt": "2026-12-10T07:50:02-03:00",
    "origin": "diagnostico"
@@ -553,6 +547,18 @@
    "status": "estudando",
    "updatedAt": "2026-12-10T19:28:37-03:00",
    "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-flexao-nominal-e-verbal",
+   "status": "revisando",
+   "updatedAt": "2026-12-11T08:36:27-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
+   "updatedAt": "2026-12-11T08:36:27-03:00",
+   "origin": "estudo"
   }
  ],
  "sessions": [
@@ -1567,6 +1573,28 @@
    "durationSeconds": 15,
    "date": "2026-12-10",
    "createdAt": "2026-12-10T19:28:37-03:00"
+  },
+  {
+   "id": "s-20261211083627-q5vu",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-flexao-nominal-e-verbal",
+   "topicTitle": "Flexão nominal e verbal",
+   "discipline": "Língua Portuguesa",
+   "group": "Morfologia",
+   "type": "Questões",
+   "durationSeconds": 73,
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T08:36:27-03:00"
+  },
+  {
+   "id": "s-20261211083627-n94s",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "discipline": "Língua Portuguesa",
+   "group": "Morfologia",
+   "type": "Questões",
+   "durationSeconds": 198,
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T08:36:27-03:00"
   }
  ],
  "questionSessions": [
@@ -4269,6 +4297,128 @@
      "answer": "E"
     }
    ]
+  },
+  {
+   "id": "q-20261211083627-wich",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-flexao-nominal-e-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Flexão nominal e verbal",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 4,
+   "correct": 4,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T08:36:27-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 73,
+   "secondsPerQuestion": [
+    13,
+    21,
+    20,
+    19
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 13,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 21,
+     "marked": "E",
+     "answer": "E"
+    },
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 20,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 10,
+     "correct": true,
+     "seconds": 19,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261211083627-50jw",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 6,
+   "correct": 6,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T08:36:27-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 198,
+   "secondsPerQuestion": [
+    28,
+    23,
+    16,
+    13,
+    38,
+    80
+   ],
+   "perQuestion": [
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 28,
+     "marked": "A",
+     "answer": "A"
+    },
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 23,
+     "marked": "A",
+     "answer": "A"
+    },
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 16,
+     "marked": "E",
+     "answer": "E"
+    },
+    {
+     "n": 7,
+     "correct": true,
+     "seconds": 13,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 8,
+     "correct": true,
+     "seconds": 38,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 9,
+     "correct": true,
+     "seconds": 80,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
   }
  ],
  "errors": [
@@ -5403,6 +5553,16 @@
     "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-lgpd",
     "informatica-seguranca-e-ia-ia-generativa-copilot-e-gemini-e-uso-responsavel-lgpd-governo-digital-governo-digital-documentos-e-assinaturas-eletronicas"
    ]
+  },
+  {
+   "id": "nota-20261211083627-713x",
+   "date": "2026-12-11",
+   "title": "Modos e tempos verbais 1",
+   "text": "10/10 em 4:31, logo após o resumo (analogia medida/hipótese/protocolo). Entendeu a regra central (subjuntivo só na oração da hipótese) e as formas irregulares (vir, mantiver). Feito com o resumo fresco: rever em alguns dias, misturado com concordância e reescrita, para confirmar retenção.",
+   "topicIds": [
+    "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-flexao-nominal-e-verbal",
+    "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+   ]
   }
  ],
  "plan": {
@@ -5991,6 +6151,18 @@
    "status": "estudando",
    "date": "2026-12-10T19:28:37-03:00",
    "origin": "diagnostico"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-flexao-nominal-e-verbal",
+   "status": "revisando",
+   "date": "2026-12-11T08:36:27-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
+   "date": "2026-12-11T08:36:27-03:00",
+   "origin": "estudo"
   }
  ]
 }
