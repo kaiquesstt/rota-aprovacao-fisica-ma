@@ -4524,25 +4524,21 @@
    "topicTitle": "Dinâmica do movimento circular",
    "bank": "Questões de concurso (PDF de estudo)",
    "year": 2026,
-   "total": 9,
+   "total": 5,
    "correct": 3,
-   "wrong": 6,
-   "accuracy": 33,
+   "wrong": 2,
+   "accuracy": 60,
    "date": "2026-12-11",
    "createdAt": "2026-12-11T10:22:48-03:00",
    "source": "tutor",
    "origin": "estudo",
-   "durationSeconds": 58,
+   "durationSeconds": 53,
    "secondsPerQuestion": [
     9,
     20,
     9,
     5,
-    10,
-    5,
-    0,
-    0,
-    0
+    10
    ],
    "perQuestion": [
     {
@@ -4580,34 +4576,6 @@
      "seconds": 10,
      "marked": "C",
      "answer": "C"
-    },
-    {
-     "n": 12,
-     "correct": false,
-     "seconds": 5,
-     "marked": "—",
-     "answer": "B"
-    },
-    {
-     "n": 13,
-     "correct": false,
-     "seconds": 0,
-     "marked": "—",
-     "answer": "A"
-    },
-    {
-     "n": 14,
-     "correct": false,
-     "seconds": 0,
-     "marked": "—",
-     "answer": "B"
-    },
-    {
-     "n": 15,
-     "correct": false,
-     "seconds": 0,
-     "marked": "—",
-     "answer": "A"
     }
    ]
   }
@@ -5558,21 +5526,6 @@
    "answer": "C",
    "seconds": 9,
    "n": 8
-  },
-  {
-   "id": "e-20261211102248-u49d",
-   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
-   "title": "Dinâmica do movimento circular",
-   "reason": "Distração",
-   "note": "Q12: Ficaram em branco: confirmar se não deu tempo ou se travou.",
-   "date": "2026-12-11",
-   "resolved": false,
-   "questionSessionId": "q-20261211102248-gjvz",
-   "concept": "Questões 12 a 15 sem resposta",
-   "marked": "—",
-   "answer": "B",
-   "seconds": 5,
-   "n": 12
   }
  ],
  "simulations": [],
@@ -5828,7 +5781,7 @@
    "id": "nota-20261211102248-j79x",
    "date": "2026-12-11",
    "title": "Movimento circular (PDF) bloco 1",
-   "text": "8/11 respondidas (12 a 15 em branco). Cinemática do MCU firme (5/6): só errou aceleração média vetorial. Dinâmica 3/5: errou sistema de dois corpos ligados e a independência da massa na curva plana. Estudo pelo PDF escolhido por ele (achou a aula densa). Tempos não confiáveis: o cronômetro parava enquanto ele lia o PDF em outra aba.",
+   "text": "8/11 (12 a 15 não feitas por falta de tempo; ficam para o próximo bloco). Cinemática do MCU firme (5/6): só errou aceleração média vetorial. Dinâmica 3/5: errou sistema de dois corpos ligados e a independência da massa na curva plana. Estudo pelo PDF escolhido por ele (achou a aula densa). Tempos não confiáveis: o cronômetro parava enquanto ele lia o PDF em outra aba.",
    "topicIds": [
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
