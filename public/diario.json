@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-10T19:28:48-03:00",
+ "updatedAt": "2026-12-11T08:21:44-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -5166,7 +5166,95 @@
   }
  ],
  "simulations": [],
- "discursives": [],
+ "discursives": [
+  {
+   "id": "red-20261211082144-a2uj",
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T08:21:44-03:00",
+   "theme": "O papel da escola no enfrentamento da desinformação",
+   "prompt": "Redação diagnóstica (2 textos de apoio: excesso de informação × falta de critério; regulação das plataformas × formação escolar).",
+   "answer": "A sociedade atual está imersa em um mar de conteúdos rápidos e curtos, onde informações polêmicas, por vezes com dados imprecisos ou interpretação tendenciosa, se tornam \"virais\" e pela divulgação se aceita como verdade. Cabe a escola educar seus discentes, afim de, desenvolver capacidades que possam filtrar o que se lê e escuta constantemente para assim a socialmente formar seres críticos e ativos.\nEm primeira análise, com o advento da tecnologia a divulgação em larga escala de informações com imagens e videos tornou o acesso ao conhecimento facilitado e popular, culminando em uma população com mais disponibilidade à dados do mundo todo. Contudo, esse fato também pode apresentar um lado negativo como uma \"faca de dois gumes\", quando o ser passivo que recebe as noticiais e a admite como verdade absoluta sem demandar energia para a sua checagem.\nA escola possui um papel central na formação de seres mais adaptados a essa realidade de informações atuais. Desde a renovação educacional tradicionalista e tecnicista um de seus pilares foca em formar seres críticos e desenvolvidos para atuarem na sociedade, incluindo assim nos seus deveres desenvolver estudantes que possam lidar com informações falsas e divulgar a verdade ou pelo menos assumir a discussão do oposto.\nAssim as escolas devem prover dentro das aulas regulares e atividades extraclasse momentos de discussão e checagem de fatos, promovendo exercicios que possam gerar costume de ler e interpretar dados. Atividades como tribunais simulados, gincanas de conhecimento, jogos de FATO ou FAKE, podem desenvolver essa habilidade juntamento com os objetos de conhecimento das disciplinas.",
+   "lines": 27,
+   "score": 6.05,
+   "maxScore": 10,
+   "notes": "",
+   "feedback": "Diagnóstico: estrutura dissertativa já existe (introdução com tese, desenvolvimento, proposta concreta com exemplos de professor). Pontos a construir: dialogar com o texto 2 (plataformas/poder público × escola), desenvolver os argumentos com causa e exemplo (o argumento dos vídeos curtos do plano não entrou no texto), períodos longos que perdem o verbo principal, repetição de 'seres' e desvios de crase, acentuação e concordância. Usou só 22 dos 60 min: sobra tempo para revisar.",
+   "kind": "redacao",
+   "mode": "digitada",
+   "minutes": 22,
+   "plan": "Recorte: gerar o costume de checar e discutir. Tese: a escola precisa criar momentos para acostumar os alunos a ler e checar fatos. Arg. 1: vídeos curtos geram preguiça de pesquisar. Arg. 2: a escola precisa assumir seu papel. Conclusão: atividades dinâmicas desenvolvem essas habilidades.",
+   "problems": [
+    {
+     "criterion": "interpretacao",
+     "concept": "Não dialogou com o texto de apoio 2",
+     "excerpt": "(ausente)",
+     "fix": "Mencione a posição de que a solução é regular plataformas e responda: 'Embora a regulação seja necessária, ela não substitui a formação de leitores críticos, papel da escola.'"
+    },
+    {
+     "criterion": "progressao",
+     "concept": "Argumento afirmado sem desenvolvimento",
+     "excerpt": "Desde a renovação educacional tradicionalista e tecnicista um de seus pilares foca em formar seres críticos",
+     "fix": "Troque a afirmação histórica vaga por causa + exemplo: por que a escola é o lugar (convivência, mediação do professor, método científico) e um caso concreto."
+    },
+    {
+     "criterion": "progressao",
+     "concept": "Ideia do planejamento não entrou no texto",
+     "excerpt": "Arg. 1 do plano: vídeos curtos geram preguiça de pesquisar",
+     "fix": "Era o argumento mais forte e original: transforme-o no 2º parágrafo."
+    },
+    {
+     "criterion": "coesao",
+     "concept": "Período sem oração principal (fragmento)",
+     "excerpt": "quando o ser passivo que recebe as noticiais e a admite como verdade absoluta sem demandar energia para a sua checagem.",
+     "fix": "'...lado negativo: o leitor passivo recebe as notícias e as admite como verdade absoluta, sem checá-las.'"
+    },
+    {
+     "criterion": "coesao",
+     "concept": "Trecho truncado / sintaxe confusa",
+     "excerpt": "para assim a socialmente formar seres críticos e ativos",
+     "fix": "'...e, assim, formar cidadãos críticos e ativos.'"
+    },
+    {
+     "criterion": "vocabulario",
+     "concept": "Repetição vocabular",
+     "excerpt": "seres críticos / o ser passivo / seres mais adaptados / seres críticos",
+     "fix": "Alternar: estudantes, cidadãos, leitores, jovens."
+    },
+    {
+     "criterion": "morfossintaxe",
+     "concept": "Crase",
+     "excerpt": "Cabe a escola / disponibilidade à dados",
+     "fix": "Cabe à escola (caber a + a escola); disponibilidade de dados (sem crase antes de plural sem artigo)."
+    },
+    {
+     "criterion": "morfossintaxe",
+     "concept": "Concordância verbal",
+     "excerpt": "informações... se tornam 'virais' e pela divulgação se aceita como verdade / as noticiais e a admite",
+     "fix": "são aceitas como verdade; as notícias e as admite."
+    },
+    {
+     "criterion": "morfossintaxe",
+     "concept": "Ortografia e acentuação",
+     "excerpt": "afim de, / videos / exercicios / juntamento",
+     "fix": "a fim de (finalidade, sem vírgula depois); vídeos; exercícios; juntamente."
+    },
+    {
+     "criterion": "morfossintaxe",
+     "concept": "Vírgula",
+     "excerpt": "Assim as escolas devem / com o advento da tecnologia a divulgação",
+     "fix": "Assim, as escolas...; Em primeira análise, com o advento da tecnologia, a divulgação..."
+    }
+   ],
+   "criteria": {
+    "recorte": 1.5,
+    "interpretacao": 1.0,
+    "progressao": 1.8,
+    "vocabulario": 0.5,
+    "coesao": 1.0,
+    "morfossintaxe": 0.25
+   }
+  }
+ ],
  "tutorNotes": [
   {
    "id": "nota-20261210075002-1c9s",
