@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T08:36:27-03:00",
+ "updatedAt": "2026-12-11T10:22:48-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -167,12 +167,6 @@
   {
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
    "status": "estudando",
-   "updatedAt": "2026-12-10T10:57:53-03:00",
-   "origin": "diagnostico"
-  },
-  {
-   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
-   "status": "revisando",
    "updatedAt": "2026-12-10T10:57:53-03:00",
    "origin": "diagnostico"
   },
@@ -558,6 +552,18 @@
    "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
    "status": "revisando",
    "updatedAt": "2026-12-11T08:36:27-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "status": "revisando",
+   "updatedAt": "2026-12-11T10:22:48-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "status": "estudando",
+   "updatedAt": "2026-12-11T10:22:48-03:00",
    "origin": "estudo"
   }
  ],
@@ -1595,6 +1601,28 @@
    "durationSeconds": 198,
    "date": "2026-12-11",
    "createdAt": "2026-12-11T08:36:27-03:00"
+  },
+  {
+   "id": "s-20261211102248-a1t2",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "topicTitle": "Movimento circular",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 58,
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T10:22:48-03:00"
+  },
+  {
+   "id": "s-20261211102248-2ul1",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "topicTitle": "Dinâmica do movimento circular",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 58,
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T10:22:48-03:00"
   }
  ],
  "questionSessions": [
@@ -4419,6 +4447,169 @@
      "answer": "A"
     }
    ]
+  },
+  {
+   "id": "q-20261211102248-22vu",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Movimento circular",
+   "bank": "Questões de concurso (PDF de estudo)",
+   "year": 2026,
+   "total": 6,
+   "correct": 5,
+   "wrong": 1,
+   "accuracy": 83,
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T10:22:48-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 58,
+   "secondsPerQuestion": [
+    23,
+    4,
+    6,
+    10,
+    3,
+    12
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 23,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 4,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 6,
+     "marked": "C",
+     "answer": "C"
+    },
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 10,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 3,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 11,
+     "correct": false,
+     "seconds": 12,
+     "marked": "A",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261211102248-gjvz",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Dinâmica do movimento circular",
+   "bank": "Questões de concurso (PDF de estudo)",
+   "year": 2026,
+   "total": 9,
+   "correct": 3,
+   "wrong": 6,
+   "accuracy": 33,
+   "date": "2026-12-11",
+   "createdAt": "2026-12-11T10:22:48-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 58,
+   "secondsPerQuestion": [
+    9,
+    20,
+    9,
+    5,
+    10,
+    5,
+    0,
+    0,
+    0
+   ],
+   "perQuestion": [
+    {
+     "n": 6,
+     "correct": false,
+     "seconds": 9,
+     "marked": "B",
+     "answer": "E"
+    },
+    {
+     "n": 7,
+     "correct": true,
+     "seconds": 20,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 8,
+     "correct": false,
+     "seconds": 9,
+     "marked": "D",
+     "answer": "C"
+    },
+    {
+     "n": 9,
+     "correct": true,
+     "seconds": 5,
+     "marked": "E",
+     "answer": "E",
+     "guess": true
+    },
+    {
+     "n": 10,
+     "correct": true,
+     "seconds": 10,
+     "marked": "C",
+     "answer": "C"
+    },
+    {
+     "n": 12,
+     "correct": false,
+     "seconds": 5,
+     "marked": "—",
+     "answer": "B"
+    },
+    {
+     "n": 13,
+     "correct": false,
+     "seconds": 0,
+     "marked": "—",
+     "answer": "A"
+    },
+    {
+     "n": 14,
+     "correct": false,
+     "seconds": 0,
+     "marked": "—",
+     "answer": "B"
+    },
+    {
+     "n": 15,
+     "correct": false,
+     "seconds": 0,
+     "marked": "—",
+     "answer": "A"
+    }
+   ]
   }
  ],
  "errors": [
@@ -5313,6 +5504,75 @@
    "answer": "E",
    "seconds": 15,
    "n": 13
+  },
+  {
+   "id": "e-20261211102248-wrhn",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Q11",
+   "date": "2026-12-11",
+   "resolved": false,
+   "questionSessionId": "q-20261211102248-22vu",
+   "concept": "Aceleração média vetorial: Δv muda de direção mesmo com |v| constante",
+   "asked": "|a média| de carro a 15 m/s numa curva de 90° em 5√2 s",
+   "reasoning": "v inicial e final perpendiculares: |Δv| = √(15² + 15²) = 15√2; a = 15√2/(5√2) = 3 m/s².",
+   "tip": "Velocidade constante em módulo não significa aceleração zero: subtraia os VETORES.",
+   "marked": "A",
+   "answer": "C",
+   "seconds": 12,
+   "n": 11
+  },
+  {
+   "id": "e-20261211102248-nvjb",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Q6",
+   "date": "2026-12-11",
+   "resolved": false,
+   "questionSessionId": "q-20261211102248-gjvz",
+   "concept": "Força centrípeta em sistema com dois corpos ligados (mesmo ω, raios diferentes)",
+   "asked": "Tração na fita interna (F2) com duas patinadoras",
+   "reasoning": "Externa (raio 2R): T₁ = mω²·2R = 120 → mω²R = 60. Interna (raio R): T₂ − T₁ = mω²R → T₂ = 120 + 60 = 180 N.",
+   "tip": "Isole cada corpo: a resultante para o centro é a centrípeta dele.",
+   "marked": "B",
+   "answer": "E",
+   "seconds": 9,
+   "n": 6
+  },
+  {
+   "id": "e-20261211102248-gje1",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Q8",
+   "date": "2026-12-11",
+   "resolved": false,
+   "questionSessionId": "q-20261211102248-gjvz",
+   "concept": "Velocidade máxima na curva plana: v = √(μgR), não depende da massa",
+   "asked": "Julgar afirmações sobre carro em curva plana",
+   "reasoning": "μmg = mv²/R → v = √(μgR): massa cancela (II errada); v ∝ √R (III certa); F_c ∝ v² (I certa).",
+   "tip": "Atrito e centrípeta são ambos ∝ m: a massa cancela.",
+   "marked": "D",
+   "answer": "C",
+   "seconds": 9,
+   "n": 8
+  },
+  {
+   "id": "e-20261211102248-u49d",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Distração",
+   "note": "Q12: Ficaram em branco: confirmar se não deu tempo ou se travou.",
+   "date": "2026-12-11",
+   "resolved": false,
+   "questionSessionId": "q-20261211102248-gjvz",
+   "concept": "Questões 12 a 15 sem resposta",
+   "marked": "—",
+   "answer": "B",
+   "seconds": 5,
+   "n": 12
   }
  ],
  "simulations": [],
@@ -5562,6 +5822,16 @@
    "topicIds": [
     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-flexao-nominal-e-verbal",
     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+   ]
+  },
+  {
+   "id": "nota-20261211102248-j79x",
+   "date": "2026-12-11",
+   "title": "Movimento circular (PDF) bloco 1",
+   "text": "8/11 respondidas (12 a 15 em branco). Cinemática do MCU firme (5/6): só errou aceleração média vetorial. Dinâmica 3/5: errou sistema de dois corpos ligados e a independência da massa na curva plana. Estudo pelo PDF escolhido por ele (achou a aula densa). Tempos não confiáveis: o cronômetro parava enquanto ele lia o PDF em outra aba.",
+   "topicIds": [
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+    "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
    ]
   }
  ],
@@ -6162,6 +6432,18 @@
    "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
    "status": "revisando",
    "date": "2026-12-11T08:36:27-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-11T10:22:48-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "status": "estudando",
+   "date": "2026-12-11T10:22:48-03:00",
    "origin": "estudo"
   }
  ]
