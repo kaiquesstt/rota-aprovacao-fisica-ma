@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-11T10:22:48-03:00",
+ "updatedAt": "2026-12-15T16:59:52-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -557,13 +557,13 @@
   {
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
    "status": "revisando",
-   "updatedAt": "2026-12-11T10:22:48-03:00",
+   "updatedAt": "2026-12-15T16:59:43-03:00",
    "origin": "estudo"
   },
   {
    "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
-   "status": "estudando",
-   "updatedAt": "2026-12-11T10:22:48-03:00",
+   "status": "revisando",
+   "updatedAt": "2026-12-15T16:59:43-03:00",
    "origin": "estudo"
   }
  ],
@@ -4578,6 +4578,42 @@
      "answer": "C"
     }
    ]
+  },
+  {
+   "id": "q-20261215165943-1ioq",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Movimento circular",
+   "bank": "ChatGPT · apostila Gran (aulas 1-5)",
+   "year": 2026,
+   "total": 28,
+   "correct": 27,
+   "wrong": 1,
+   "accuracy": 96,
+   "date": "2026-12-15",
+   "createdAt": "2026-12-15T16:59:43-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261215165943-idh9",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Dinâmica do movimento circular",
+   "bank": "ChatGPT · apostila Gran (aula 6)",
+   "year": 2026,
+   "total": 7,
+   "correct": 7,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-15",
+   "createdAt": "2026-12-15T16:59:43-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
   }
  ],
  "errors": [
@@ -5526,6 +5562,140 @@
    "answer": "C",
    "seconds": 9,
    "n": 8
+  },
+  {
+   "id": "e-20261215165943-8fnl",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 2, discursiva 8: supôs v tangencial igual para dois pontos do mesmo disco e concluiu f diferente.",
+   "date": "2026-12-15",
+   "resolved": true,
+   "questionSessionId": "q-20261215165943-1ioq",
+   "concept": "Mesmo disco (ω igual) × corpos independentes (v igual)",
+   "asked": "Pontos a 5 cm e 15 cm do centro de um disco rígido: quem tem maior frequência?",
+   "reasoning": "No mesmo disco rígido todos os pontos giram juntos: T, f e ω iguais; v = ωR cresce com o raio (vB = 3vA).",
+   "tip": "Primeiro pergunte o que está preso a quê: mesmo eixo → ω igual; mesma rapidez → v igual.",
+   "resolvedAt": "2026-12-15"
+  },
+  {
+   "id": "e-20261215165943-kc7e",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 3, objetiva 4: corpos independentes de mesma rapidez com RB = 2RA; aplicou a regra do disco.",
+   "date": "2026-12-15",
+   "resolved": false,
+   "questionSessionId": "q-20261215165943-1ioq",
+   "concept": "Mesmo disco (ω igual) × corpos independentes (v igual)",
+   "reasoning": "v igual → ωA·RA = ωB·RB → ωB = ωA/2.",
+   "tip": "Mesma rapidez: ω é inversamente proporcional ao raio.",
+   "marked": "B",
+   "answer": "C"
+  },
+  {
+   "id": "e-20261215165943-g1va",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Distração",
+   "note": "Aula 2, discursiva 7: calculou f e número de voltas, mas não deu o período (T = 1/150 s ≈ 6,67 ms).",
+   "date": "2026-12-15",
+   "resolved": false,
+   "questionSessionId": "q-20261215165943-1ioq",
+   "concept": "Responder todos os itens pedidos",
+   "tip": "Antes de entregar, risque no enunciado cada grandeza pedida."
+  },
+  {
+   "id": "e-20261215165943-in7o",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Interpretação",
+   "note": "Aula 3, discursiva 7: calculou vA/vB = 0,2 quando a razão pedida era vB/vA = 5 (a conclusão escrita estava certa).",
+   "date": "2026-12-15",
+   "resolved": true,
+   "questionSessionId": "q-20261215165943-1ioq",
+   "concept": "Razão pedida (B/A × A/B)",
+   "tip": "Escreva a razão pedida no topo da conta antes de dividir.",
+   "resolvedAt": "2026-12-15"
+  },
+  {
+   "id": "e-20261215165943-7c2h",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro de cálculo",
+   "note": "Aula 4, discursiva 7E/F: usou vA no cálculo de aB (deu 65,7 m/s² em vez de 59.157,6 m/s²) e a razão saiu 0,0033 em vez de 3.",
+   "date": "2026-12-15",
+   "resolved": false,
+   "questionSessionId": "q-20261215165943-1ioq",
+   "concept": "Conferir substituição de valores",
+   "reasoning": "Mesmo disco: aB/aA = RB/RA = 3, previsível antes da conta.",
+   "tip": "Estime a razão pela proporção antes de calcular: 65 contra 20.000 denuncia o erro."
+  },
+  {
+   "id": "e-20261215165943-07cl",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Distração",
+   "note": "Aula 4, discursiva 8: analisou só a situação de corredores com v igual; faltou a do mesmo disco.",
+   "date": "2026-12-15",
+   "resolved": false,
+   "questionSessionId": "q-20261215165943-1ioq",
+   "concept": "Responder todos os itens pedidos",
+   "tip": "Quando o enunciado pede duas situações, monte a tabela das duas."
+  },
+  {
+   "id": "e-20261215165943-j657",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 5, discursiva 8C: escreveu v = −4 m/s como módulo.",
+   "date": "2026-12-15",
+   "resolved": true,
+   "questionSessionId": "q-20261215165943-1ioq",
+   "concept": "Módulo × sinal da velocidade",
+   "reasoning": "Módulo é |ω|·R = 4 m/s; −4 é o valor escalar com sinal (sentido horário).",
+   "tip": "Pediu módulo? Sem sinal.",
+   "resolvedAt": "2026-12-15"
+  },
+  {
+   "id": "e-20261215165943-i6q5",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 5, discursiva 8E: deu os deslocamentos (+6 e −3 rad) quando pedia as posições finais.",
+   "date": "2026-12-15",
+   "resolved": true,
+   "questionSessionId": "q-20261215165943-1ioq",
+   "concept": "Posição (θ0 + ωt) × deslocamento (ωt)",
+   "reasoning": "θA = π/2 + 6 ≈ 7,57 rad; θB = π − 3 ≈ 0,14 rad.",
+   "tip": "Quanto girou? Δθ = ωt. Onde está? θ = θ0 + ωt.",
+   "resolvedAt": "2026-12-15"
+  },
+  {
+   "id": "e-20261215165943-2s5r",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 6, discursiva 9E: respondeu T = 50 N no topo; a conta dá T = −2 N, ou seja, a corda fica frouxa a 6 m/s.",
+   "date": "2026-12-15",
+   "resolved": false,
+   "questionSessionId": "q-20261215165943-idh9",
+   "concept": "Resultante radial no topo: T + P = Fcp (corda não empurra)",
+   "reasoning": "Topo: T + mg = mv²/R → T = 18 − 20 = −2 N. Corda só puxa: a condição é impossível. Limite: T = 0 → v mín = √(gR) ≈ 6,32 m/s.",
+   "tip": "No topo, peso e tração apontam para o centro. Tração negativa = corda frouxa."
+  },
+  {
+   "id": "e-20261215165943-67a9",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 6, discursiva 10E: comparou forças centrípetas sem considerar mB = 3mA.",
+   "date": "2026-12-15",
+   "resolved": false,
+   "questionSessionId": "q-20261215165943-idh9",
+   "concept": "Proporção com várias variáveis (incluir a massa)",
+   "reasoning": "FB/FA = (mB/mA)(aB/aA) = 3 × 1/2 = 1,5.",
+   "tip": "Na razão de forças, liste m, R, ω e v de cada corpo antes de cancelar."
   }
  ],
  "simulations": [],
@@ -5786,39 +5956,50 @@
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
    ]
+  },
+  {
+   "id": "nota-20261215165943-urnx",
+   "date": "2026-12-15",
+   "title": "Movimento circular no ChatGPT (aulas 1 a 6)",
+   "text": "Estudo detalhado da apostila do Gran Cursos no ChatGPT: 34 de 35 objetivas (97%). O ponto que mais voltou foi saber quando igualar ω (mesmo eixo) e quando igualar v (mesma rapidez ou correia); errou na aula 2 e na 3 e acertou nas aulas 5 e 6, mas vale conferir de novo nas polias (aula 8). Equação horária, módulo e sinal ficaram resolvidos na aula 6. Em aberto: tração no topo do looping (corda não empurra) e razões com a massa. A aula 7 (velocidade crítica em curvas) está sem resposta e cobre o erro de v = √(μgR) do dia 11. Status: as duas unidades em consolidação até MCUV e polias.",
+   "topicIds": [
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+    "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-10T19:28:48-03:00",
+  "updatedAt": "2026-12-15T16:59:52-03:00",
   "items": [
    {
-    "title": "Redação diagnóstica",
-    "kind": "redacao",
-    "why": "Último passo do diagnóstico: medir sua escrita em cada critério da grade FCC (o tema vale 7 dos 10 pontos)."
-   },
-   {
-    "title": "Português: modos e tempos verbais (indicativo × subjuntivo)",
+    "title": "Física: fechar movimento circular (aula 7, polias e MCUV)",
     "kind": "estudo",
-    "why": "Base que destrava correlação verbal, concordância e reescrita; foi a lacuna mais clara do diagnóstico.",
+    "why": "Responder a aula 7 (velocidade crítica) e seguir para polias, onde volta a dúvida ω igual × v igual. Depois, as questões 12 a 15 do PDF que ficaram sem fazer.",
     "topicIds": [
-     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
     ]
    },
    {
     "title": "Física: rotação de corpo rígido (torque, rolamento, momento angular)",
     "kind": "estudo",
-    "why": "Bloco inteiro errado no diagnóstico e com peso 2 nos Específicos.",
+    "why": "Continuação natural do movimento circular. O bloco inteiro foi errado no diagnóstico e vale peso 2 nos Específicos.",
     "topicIds": [
      "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao"
     ]
    },
    {
+    "title": "Português: modos e tempos verbais (indicativo × subjuntivo)",
+    "kind": "estudo",
+    "why": "Você acertou as duas listas do dia 11. Falta uma rodada mista com reescrita para consolidar.",
+    "topicIds": [
+     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+    ]
+   },
+   {
     "title": "História do MA em pílulas (linha do tempo 1612-1841)",
     "kind": "estudo",
-    "why": "Página em branco: memória espaçada em blocos curtos rende rápido.",
-    "topicIds": [
-     "geografia-e-historia-do-ma-historia-do-maranhao-povos-originarios-e-colonizacao-franca-equinocial-e-ocupacao-portuguesa-fundacao-de-sao-luis-franca-equinocial-e-fundacao-de-sao-luis"
-    ]
+    "why": "Página em branco: memória espaçada em blocos curtos rende rápido."
    }
   ]
  },
@@ -6397,6 +6578,18 @@
    "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
    "status": "estudando",
    "date": "2026-12-11T10:22:48-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-15T16:59:43-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-15T16:59:43-03:00",
    "origin": "estudo"
   }
  ]

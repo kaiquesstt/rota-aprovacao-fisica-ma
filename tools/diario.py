@@ -114,7 +114,7 @@ def cmd_sessao(path):
             if cause not in CAUSES: sys.exit(f'Causa inválida: {cause}. Use: {CAUSES}')
             pqn = by_n.get(int(e.get('n') or 0), {})
             rec = {'id': uid('e'), 'topicId': t['id'], 'title': t['title'], 'reason': cause,
-                'note': f"Q{e.get('n')}: {e.get('note','')}".rstrip(': '), 'date': date, 'resolved': False, 'questionSessionId': qid}
+                'note': (f"Q{e.get('n')}: " if e.get('n') else '') + e.get('note', ''), 'date': date, 'resolved': False, 'questionSessionId': qid}
             # caderno de erros: o que pedia, o que marcou, a correta, o raciocínio certo e a dica
             for k in ['concept', 'asked', 'reasoning', 'tip']:
                 if e.get(k): rec[k] = e[k]
