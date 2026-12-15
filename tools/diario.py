@@ -9,6 +9,7 @@
   python3 tools/diario.py status "Título exato da unidade" dominado|revisando|estudando|nao_iniciado [estudo|diagnostico]
   Status: estudando=Lacuna, revisando=Em consolidação. "origin":"diagnostico" no sessao.json marca a origem.
   python3 tools/diario.py resolver <id-do-erro> [<id> ...]
+  python3 tools/diario.py prova suspensa ["nota"] | prova AAAA-MM-DD   # situação/data da prova
   python3 tools/diario.py unidades [filtro]      # lista títulos exatos
 
 sessao.json: {"date":"AAAA-MM-DD", "items":[{"topic":"MRU e MRUV","discipline":"Física","total":10,
@@ -20,7 +21,7 @@ sessao.json: {"date":"AAAA-MM-DD", "items":[{"topic":"MRU e MRUV","discipline":"
 O relatório "Copiar para o tutor" de tools/lista-modelo.html já sai neste formato; o tutor só
 acrescenta status, errors e note. marked/answer/seconds dos erros vêm do perQuestion se omitidos.
 """
-import json, re, sys, unicodedata, random, string
+import json, re, sys, unicodedata, random, string, datetime
 from datetime import datetime, timezone, timedelta
 from pathlib import Path
 
@@ -189,6 +190,14 @@ def main():
         for e in d['errors']:
             if e['id'] in a[1:]: e['resolved'] = True; e['resolvedAt'] = now_iso()[:10]; n += 1
         save(d); print(f'{n} erro(s) resolvido(s)')
+    elif c == 'prova':
+        d = load()
+        if len(a) > 1 and a[1] == 'suspensa':
+            d['exam'] = {'status': 'suspenso', 'date': None, 'note': a[2] if len(a) > 2 else 'Edital suspenso'}
+        else:
+            datetime.date.fromisoformat(a[1])
+            d['exam'] = {'status': 'marcada', 'date': a[1], 'note': a[2] if len(a) > 2 else ''}
+        save(d); print('prova:', d['exam'])
     elif c == 'unidades':
         f = norm(a[1]) if len(a) > 1 else ''
         for t in TOP:

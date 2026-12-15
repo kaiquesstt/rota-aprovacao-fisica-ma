@@ -36,7 +36,7 @@ export function AchievementCelebration({achievement,onClose}:{achievement:Achiev
       <p>{achievement.desc}</p>
       <div className="celebration-badge">+50 XP · marco registrado no caderno</div>
       <strong>Parabéns, Kaique!</strong>
-      <span>Mais um passo comprovado em direção a 04/04.</span>
+      <span>Mais um passo comprovado rumo à aprovação.</span>
     </div>
   </div>
 }

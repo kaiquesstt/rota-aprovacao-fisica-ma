@@ -1,6 +1,7 @@
 import type { AppState, Topic, TopicStatus } from '../types'
 import { topics, disciplineWeights, topicWeight } from '../data/topics'
 import { addDays, daysBetween, today, weekStart, dateStr } from './date'
+import { daysToExam as daysToExamFn } from './exam'
 
 const statusScore:Record<TopicStatus,number>={nao_iniciado:0,estudando:45,revisando:72,dominado:100}
 export const getProgress=(s:AppState,id:string)=>s.progress.find(p=>p.topicId===id)||{topicId:id,status:'nao_iniciado' as TopicStatus,updatedAt:null}
@@ -73,9 +74,7 @@ export function readinessInfo(s:AppState):Readiness{
   return {value:Math.round(comps.reduce((a,c)=>a+c[1]*c[2],0)/w),reason:`Baseada em ${comps.map(c=>c[0]).join(', ')}`,parts:comps.map(c=>c[0])}
 }
 export const readiness=(s:AppState)=>readinessInfo(s).value
-export const EXAM_DATE='2027-04-04'
-export const EXAM_DATE_LABEL='04/04/2027'
-export const daysToExam=()=>Math.max(0,daysBetween(today(),EXAM_DATE))
+export { daysToExam } from './exam'
 // Progresso visual = só o status (Dominado = 100%). Os acertos aparecem separados, para não descontar duas vezes.
 export const topicVisualScore=(s:AppState,t:Topic)=>statusScore[getProgress(s,t.id).status]
 export const disciplineStats=(s:AppState)=>Object.keys(disciplineWeights).map(d=>{const ts=topics.filter(t=>t.discipline===d);const score=ts.length?Math.round(ts.reduce((a,t)=>a+topicVisualScore(s,t),0)/ts.length):0;const q=s.questionSessions.filter(x=>x.discipline===d);const total=q.reduce((a,b)=>a+b.total,0);const correct=q.reduce((a,b)=>a+b.correct,0);return {name:d,score,accuracy:total?Math.round(correct/total*100):0,questions:total,dominated:ts.filter(t=>getProgress(s,t.id).status==='dominado').length,totalTopics:ts.length}})
@@ -209,13 +208,13 @@ export function pointsSeries(s:AppState,weeks=8){
 }
 export function pointsPace(s:AppState){
   // Só calcula ritmo com pelo menos 2 semanas de histórico; usa até as últimas 4 semanas
-  const now=securedPoints(s),weeksLeft=Math.max(0,daysToExam()/7)
+  const now=securedPoints(s),dte=daysToExamFn(),weeksLeft=dte===null?null:Math.max(0,dte/7)
   const first=[...s.statusLog].map(e=>e.date.slice(0,10)).sort()[0]
   const span=first?daysBetween(first,today())/7:0
-  if(span<2)return {now,perWeek:0,projected:now,weeksLeft}
+  if(span<2)return {now,perWeek:0,projected:weeksLeft===null?null:now,weeksLeft}
   const w=Math.min(4,Math.floor(span)),series=pointsSeries(s,w+1)
   const perWeek=Math.max(0,(now-series[0].points)/w)
-  return {now,perWeek,projected:Math.min(80,now+perWeek*weeksLeft),weeksLeft}
+  return {now,perWeek,projected:weeksLeft===null?null:Math.min(80,now+perWeek*weeksLeft),weeksLeft}
 }
 
 // ---------- Tempo por questão × orçamento da prova (categoria 4) ----------

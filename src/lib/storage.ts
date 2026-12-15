@@ -1,5 +1,6 @@
 import type { AppState, DiscursiveRecord } from '../types'
 import { dateStr, today } from './date'
+import { setExam } from './exam'
 
 // Os dados de estudo vêm do diário (public/diario.json), escrito pelo tutor no repositório.
 // No navegador ficam só as preferências e uma cópia do último diário, para abrir sem internet.
@@ -28,9 +29,10 @@ function normalizeDiscursives(x:unknown):DiscursiveRecord[]{
   }))
 }
 
-type Diary={updatedAt?:string;progress?:unknown;sessions?:unknown;questionSessions?:unknown;errors?:unknown;simulations?:unknown;discursives?:unknown;tutorNotes?:unknown;plan?:any;statusLog?:unknown}
+type Diary={updatedAt?:string;progress?:unknown;sessions?:unknown;questionSessions?:unknown;errors?:unknown;simulations?:unknown;discursives?:unknown;tutorNotes?:unknown;plan?:any;statusLog?:unknown;exam?:any}
 function fromDiary(d:Diary,prefs:Partial<AppState>,source:string):AppState{
   const base=defaultState()
+  setExam(d.exam)
   return {...base,
     progress:arr(d.progress),sessions:arr(d.sessions),questionSessions:arr(d.questionSessions),errors:arr(d.errors),
     simulations:arr(d.simulations),discursives:normalizeDiscursives(d.discursives),tutorNotes:arr(d.tutorNotes),plan:d.plan&&Array.isArray(d.plan.items)?d.plan:null,statusLog:arr(d.statusLog),

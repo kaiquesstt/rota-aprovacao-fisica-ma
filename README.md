@@ -1,6 +1,6 @@
 # Rota da Aprovação MA — Física SEDUC-MA
 
-Plataforma de estudos para o concurso de **Professor de Física da SEDUC-MA** (Edital nº 01/2026 SEAD/MA, banca FCC, prova em 04/04/2027). Adaptada da versão SEDUC-PA ([rota-aprovacao-fisica](https://github.com/kaiquesstt/rota-aprovacao-fisica)).
+Plataforma de estudos para o concurso de **Professor de Física da SEDUC-MA** (Edital nº 01/2026 SEAD/MA, banca FCC, edital suspenso em 11/12/2026; a data da prova fica em `exam` no diário). Adaptada da versão SEDUC-PA ([rota-aprovacao-fisica](https://github.com/kaiquesstt/rota-aprovacao-fisica)).
 
 ## O que mudou em relação à versão PA
 - **Conteúdos** refeitos pelo edital do MA: 146 unidades. Gerais: Língua Portuguesa, Matemática e Raciocínio Lógico, Geografia e História do MA, Informática. Específicos: Física (inclui relatividade, astronomia e evolução estelar, matriz energética, história e filosofia da ciência e metodologia de ensino).

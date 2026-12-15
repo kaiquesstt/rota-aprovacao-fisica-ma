@@ -1,7 +1,8 @@
 import { ClipboardCopy } from 'lucide-react'
 import { useAppStore } from '../store/useAppStore'
-import { gainRanking, pointsPace, sinceLast, activeDays, activityWindow, achievementData, daysToExam, EXAM_DATE_LABEL } from '../lib/analytics'
-import { PHASES, currentPhase } from '../data/phases'
+import { gainRanking, pointsPace, sinceLast, activeDays, activityWindow, achievementData } from '../lib/analytics'
+import { daysToExam, examLabel, studyDay } from '../lib/exam'
+import { phases, currentPhase } from '../data/phases'
 import { today, daysBetween, fmtDate } from '../lib/date'
 import { askTutor } from '../lib/tutor'
 import type { PageId } from '../types'
@@ -19,7 +20,7 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
   const since=sinceLast(s),act=activeDays(s),win=activityWindow(s)
   const next=achievementData(s).filter(a=>!a.done).sort((a,b)=>b.pct-a.pct)[0]
   const entry=new Set([...s.questionSessions.map(q=>q.date),...s.discursives.map(d=>d.date),...s.tutorNotes.map(n=>n.date)]).size+1
-  const phaseIdx=PHASES.findIndex(p=>p.id===phase.id)
+  const PH=phases(),phaseIdx=PH.findIndex(p=>p.id===phase.id),dte=daysToExam()
   const [first,...rest]=phase.name.split(' ')
   return <div className="nb-home">
     <header className="nb-head">
@@ -27,12 +28,12 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
         <h1>Fase {phaseIdx+1}, <em>{(first+' '+rest.join(' ')).trim().toLowerCase()}.</em></h1>
         <p>{phase.goal}</p></div>
       <img className="nb-phase-img" src={IMG+(PHASE_IMG[phase.id]||PHASE_IMG.diagnostico)} alt="" aria-hidden="true"/>
-      <div className="stamp"><b>{daysToExam()}</b> dias · prova {EXAM_DATE_LABEL.slice(0,5)}</div>
+      {dte!==null?<div className="stamp"><b>{dte}</b> dias · prova {examLabel().slice(0,5)}</div>:<div className="stamp"><b>Dia {studyDay()}</b> · edital suspenso</div>}
     </header>
     <div className="nb-grid">
       <section className="nb-card">
         <span className="mono">PROTOCOLO DO DIA</span><h3>{plan?'Próximas sessões':'Por onde começar'}</h3>
-        <div className="nb-phases">{PHASES.map((p,i)=><div key={p.id} className={i===phaseIdx?'on':i<phaseIdx?'done':''}>{String(i+1).padStart(2,'0')} {p.name.toUpperCase()}</div>)}</div>
+        <div className="nb-phases">{PH.map((p,i)=><div key={p.id} className={i===phaseIdx?'on':i<phaseIdx?'done':''}>{String(i+1).padStart(2,'0')} {p.name.toUpperCase()}</div>)}</div>
         {plan?<div className="nb-tasks">{plan.items.map((it,i)=><div className="nb-task" key={i}><i></i><div><span className={`k k-${it.kind}`}>{KIND[it.kind]}</span><b>{it.title}</b><small>{it.why}</small></div></div>)}</div>
           :top?<p className="nb-why">{top.t.title} ({top.t.discipline}): ganho esperado de <b>{f1(top.gain)} pt</b>. Na primeira sessão, o tutor monta o plano a partir do diagnóstico.</p>:null}
         <div className="nb-red"><span className="mono">REDAÇÃO NESTA FASE</span><p>{phase.redacao}</p></div>
@@ -55,7 +56,7 @@ export function HomePage({go}:{go:(p:PageId)=>void}){
         <span className="mono small">{act} DIA{act===1?'':'S'} EM 4 SEMANAS</span>
         <div className="nb-dots">{win.map(d=><i key={d.date} className={`${d.on?'on':''} ${d.date===today()?'today':''}`} title={fmtDate(d.date)}></i>)}</div>
         {next&&<div className="nb-next"><span className="mono small">PRÓXIMO MARCO</span><div><span className="ic">{next.icon}</span><div><b>{next.title}</b><small>{next.desc}</small><div className="nb-mini"><span style={{width:`${next.pct}%`}}></span></div></div></div><button className="nb-link" onClick={()=>go('plan')}>Todos os marcos →</button></div>}
-        <span className="mono small faint">{Math.max(0,daysBetween(today(),phase.end))} dias nesta fase</span>
+        <span className="mono small faint">{phase.end?`${Math.max(0,daysBetween(today(),phase.end))} dias para o fim desta fase`:phase.start?`${daysBetween(phase.start,today())+1}º dia desta fase · sem prazo até sair a nova data`:''}</span>
       </section>
     </div>
   </div>

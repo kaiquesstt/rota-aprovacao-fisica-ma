@@ -3,9 +3,10 @@ import { CartesianGrid, Line, LineChart, ReferenceLine, Tooltip, XAxis, YAxis } 
 import { askTutor, studyRequest } from '../lib/tutor'
 import { useAppStore } from '../store/useAppStore'
 import { ChartBox } from '../components/ChartBox'
-import { achievementData, xpReal, EXAM_DATE_LABEL, REVIEW_AFTER_DAYS, gainRanking, getProgress, MASTERY, pointsPace, pointsSeries, reviewQueue } from '../lib/analytics'
+import { achievementData, xpReal, REVIEW_AFTER_DAYS, gainRanking, getProgress, MASTERY, pointsPace, pointsSeries, reviewQueue } from '../lib/analytics'
 import { disciplineWeights, topics, topicWeight } from '../data/topics'
-import { PHASES, currentPhase } from '../data/phases'
+import { phases, currentPhase } from '../data/phases'
+import { examLabel, exam, RETA_FINAL_DAYS } from '../lib/exam'
 import { fmtDate, today } from '../lib/date'
 import type { PageId } from '../types'
 
@@ -20,10 +21,10 @@ export function PlanPage(_:{go?:(p:PageId)=>void}){
     <div className="metric-row compact">
       <div className="metric-card"><div className="metric-icon"><Gauge/></div><div><small>Garantidos hoje</small><strong>{n1(pts.now)} / 80</strong><span>nota 6 equivale a 48</span></div></div>
       <div className="metric-card"><div className="metric-icon"><TrendingUp/></div><div><small>Ritmo</small><strong>{pts.perWeek>0?`+${n1(pts.perWeek)}/sem`:'—'}</strong><span>{pts.perWeek>0?'média das últimas semanas':'aparece com 2 semanas de histórico'}</span></div></div>
-      <div className="metric-card"><div className="metric-icon"><Flag/></div><div><small>Projeção em {EXAM_DATE_LABEL.slice(0,5)}</small><strong>{pts.perWeek>0?n1(pts.projected):'—'}</strong><span>{n1(pts.weeksLeft)} semanas até a prova</span></div></div>
+      <div className="metric-card"><div className="metric-icon"><Flag/></div><div><small>{pts.weeksLeft===null?'Projeção':`Projeção em ${examLabel().slice(0,5)}`}</small><strong>{pts.weeksLeft!==null&&pts.perWeek>0&&pts.projected!==null?n1(pts.projected):'—'}</strong><span>{pts.weeksLeft===null?`sem data de prova (${exam().note||'edital suspenso'})`:`${n1(pts.weeksLeft)} semanas até a prova`}</span></div></div>
     </div>
     <section className="panel phases-panel"><div className="panel-title"><div><span className="eyebrow">FASES DA PREPARAÇÃO</span><h3>Referência, sem datas por assunto</h3></div></div>
-      <div className="phase-track">{PHASES.map(p=><article key={p.id} className={`phase ${p.id===phase.id?'current':today()>p.end?'done':''}`}><small>{fmtDate(p.start)} a {fmtDate(p.end)}</small><b>{p.name}</b><p>{p.goal}</p><p className="phase-redacao"><b>Redação:</b> {p.redacao}</p></article>)}</div>
+      <div className="phase-track">{phases().map(p=><article key={p.id} className={`phase ${p.id===phase.id?'current':p.end&&today()>p.end?'done':''}`}><small>{p.start&&p.end?`${fmtDate(p.start)} a ${fmtDate(p.end)}`:p.start?`desde ${fmtDate(p.start)} · até 5 semanas antes da prova`:`últimas ${RETA_FINAL_DAYS/7} semanas antes da prova`}</small><b>{p.name}</b><p>{p.goal}</p><p className="phase-redacao"><b>Redação:</b> {p.redacao}</p></article>)}</div>
     </section>
     <div className="pace-grid">
       <section className="panel chart-panel"><div className="panel-title"><div><span className="eyebrow">EVOLUÇÃO</span><h3>Pontos garantidos por semana</h3></div></div>

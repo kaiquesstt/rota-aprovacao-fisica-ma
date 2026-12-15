@@ -31,3 +31,7 @@ Registro: `{"theme","kind":"redacao|microtreino","piece","mode":"digitada|manusc
 
 ## Origem dos blocos
 `diario.py sessao` grava `origin` (diagnostico|estudo) em cada bloco; `bank` contendo "prova real" marca prova FCC real. O filtro de Desempenho usa esses dois campos.
+
+## Data da prova
+
+`python3 tools/diario.py prova suspensa "nota"` deixa o site sem contagem regressiva (mostra o dia de preparação). Quando sair a nova data: `python3 tools/diario.py prova 2027-MM-DD`. A reta final começa 5 semanas antes da data.
