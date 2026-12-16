@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T16:36:58-03:00",
+ "updatedAt": "2026-12-16T18:11:47-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -555,15 +555,15 @@
    "origin": "estudo"
   },
   {
-   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
    "status": "revisando",
-   "updatedAt": "2026-12-16T16:36:58-03:00",
+   "updatedAt": "2026-12-16T18:11:47-03:00",
    "origin": "estudo"
   },
   {
-   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
    "status": "revisando",
-   "updatedAt": "2026-12-16T16:36:58-03:00",
+   "updatedAt": "2026-12-16T18:11:47-03:00",
    "origin": "estudo"
   }
  ],
@@ -4650,6 +4650,42 @@
    "origin": "estudo",
    "durationSeconds": 0,
    "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261216181147-5ctp",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Movimento circular",
+   "bank": "ChatGPT · apostila Gran (aula 9, MCUV)",
+   "year": 2026,
+   "total": 8,
+   "correct": 4,
+   "wrong": 4,
+   "accuracy": 50,
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T18:11:47-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261216181147-b6ve",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Dinâmica do movimento circular",
+   "bank": "ChatGPT · aula 9 (discursiva 11, por item)",
+   "year": 2026,
+   "total": 6,
+   "correct": 5,
+   "wrong": 1,
+   "accuracy": 83,
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T18:11:47-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
   }
  ],
  "errors": [
@@ -5588,7 +5624,7 @@
    "reason": "Erro conceitual",
    "note": "Q8",
    "date": "2026-12-11",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261211102248-gjvz",
    "concept": "Velocidade máxima na curva plana: v = √(μgR), não depende da massa",
    "asked": "Julgar afirmações sobre carro em curva plana",
@@ -5597,7 +5633,8 @@
    "marked": "D",
    "answer": "C",
    "seconds": 9,
-   "n": 8
+   "n": 8,
+   "resolvedAt": "2026-12-16"
   },
   {
    "id": "e-20261215165943-8fnl",
@@ -5715,11 +5752,12 @@
    "reason": "Erro conceitual",
    "note": "Aula 6, discursiva 9E: respondeu T = 50 N no topo; a conta dá T = −2 N, ou seja, a corda fica frouxa a 6 m/s.",
    "date": "2026-12-15",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261215165943-idh9",
    "concept": "Resultante radial no topo: T + P = Fcp (corda não empurra)",
    "reasoning": "Topo: T + mg = mv²/R → T = 18 − 20 = −2 N. Corda só puxa: a condição é impossível. Limite: T = 0 → v mín = √(gR) ≈ 6,32 m/s.",
-   "tip": "No topo, peso e tração apontam para o centro. Tração negativa = corda frouxa."
+   "tip": "No topo, peso e tração apontam para o centro. Tração negativa = corda frouxa.",
+   "resolvedAt": "2026-12-16"
   },
   {
    "id": "e-20261215165943-67a9",
@@ -5742,11 +5780,12 @@
    "reason": "Erro conceitual",
    "note": "Aula 7, discursiva 10G: v = 3 m/s no topo; viu que a corda fica frouxa, mas não chegou a T = −5,5 N nem disse que a tração física vale zero.",
    "date": "2026-12-16",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261216163658-3tku",
    "concept": "Resultante radial no topo: T + P = Fcp (corda não empurra)",
    "reasoning": "T + mg = mv²/R → T = 4,5 − 10 = −5,5 N. Negativo = a corda teria de empurrar: trajetória circular impossível, tração real 0.",
-   "tip": "Conta deu T < 0? Não é resposta: é o aviso de que a corda afrouxa."
+   "tip": "Conta deu T < 0? Não é resposta: é o aviso de que a corda afrouxa.",
+   "resolvedAt": "2026-12-16"
   },
   {
    "id": "e-20261216163658-lzvf",
@@ -5755,11 +5794,12 @@
    "reason": "Erro conceitual",
    "note": "Aula 7, discursiva 10F: tratou a velocidade dada no topo como a mínima e confundiu conservação da energia mecânica com a da cinética.",
    "date": "2026-12-16",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261216163658-3tku",
    "concept": "Energia mecânica no círculo vertical",
    "reasoning": "Mínima no topo: T = 0 → v = √(gR). Base: Em,base = Em,topo com Ep = mg·2R → v_base,mín = √(5gR).",
-   "tip": "Topo pede dinâmica (T = 0); base pede energia (soma 2R de altura)."
+   "tip": "Topo pede dinâmica (T = 0); base pede energia (soma 2R de altura).",
+   "resolvedAt": "2026-12-16"
   },
   {
    "id": "e-20261216163658-svuj",
@@ -5794,11 +5834,111 @@
    "reason": "Erro conceitual",
    "note": "Aula 8, discursiva 10 (não feita): looping de 2 kg e R = 5 m com corda; mínima no topo, energia mínima, velocidade e tração na base.",
    "date": "2026-12-16",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261216163658-gvnx",
    "concept": "Energia mecânica no círculo vertical",
    "reasoning": "v_topo = √(gR) = 5√2; Em = mg·2R + mv²/2 = 200 + 50 = 250 J; v_base = √(5gR) ≈ 15,8 m/s; T_base = mg + mv²/R = 120 N.",
-   "tip": "Roteiro fixo: topo (T = 0) → energia → base (T − P = mv²/R)."
+   "tip": "Roteiro fixo: topo (T = 0) → energia → base (T − P = mv²/R).",
+   "resolvedAt": "2026-12-16"
+  },
+  {
+   "id": "e-20261216181147-eh4a",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 9, objetiva 1: marcou que o módulo da aceleração resultante é constante no MCUV.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216181147-5ctp",
+   "concept": "MCUV: o que é constante (α e at), o que varia (ω, acp, aR)",
+   "reasoning": "α constante → at = |α|R constante. ω varia → acp = ω²R varia → aR = √(at² + acp²) também varia.",
+   "tip": "Uniforme no MCUV é a TAXA (α), não o vetor aceleração.",
+   "marked": "D",
+   "answer": "C"
+  },
+  {
+   "id": "e-20261216181147-qiam",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Interpretação",
+   "note": "Aula 9, objetiva 6: ω = −5 rad/s e α = +2 rad/s²; viu o sentido horário, mas disse que o módulo de ω aumenta (ele diminui até parar em 2,5 s). Na discursiva 10 acertou o mesmo fenômeno.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216181147-5ctp",
+   "concept": "Módulo × sinal da velocidade",
+   "reasoning": "Sinais opostos de ω e α = movimento retardado: −5, −3, −1, 0 e depois inverte.",
+   "tip": "Compare os sinais de ω e α antes de olhar o número: opostos = freando.",
+   "marked": "C",
+   "answer": "B"
+  },
+  {
+   "id": "e-20261216181147-2fy9",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 9, objetiva 7: no mesmo disco, com RB = 3RA, acertou acp B = 3·acp A mas inverteu a tangencial (at B = at A/3).",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216181147-5ctp",
+   "concept": "Mesmo disco (ω igual) × corpos independentes (v igual)",
+   "reasoning": "Mesmo disco → mesmo ω e mesmo α. at = αR e acp = ω²R: as duas são proporcionais a R, então ambas triplicam.",
+   "tip": "Mesmo disco: tudo que é linear (v, at, acp) cresce com R.",
+   "marked": "C",
+   "answer": "D"
+  },
+  {
+   "id": "e-20261216181147-uv7i",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 9, objetiva 8 (revisão): coroa 48, pinhão 16, 60 RPM; respondeu 20 RPM em vez de 180 RPM. É a mesma inversão da aula 8, a dificuldade que mais se repete.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216181147-5ctp",
+   "concept": "Coroa e pinhão: f × dentes é constante",
+   "reasoning": "48 × 60 = 16 × f → f = 180 RPM. Corrente = correia: mesma v na borda, então f·Z é constante.",
+   "tip": "Pinhão pequeno = gira mais. Se a roda saiu mais lenta que o pedal com pinhão menor, inverteu.",
+   "marked": "A",
+   "answer": "D"
+  },
+  {
+   "id": "e-20261216181147-a8p2",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Interpretação",
+   "note": "Aula 9, discursiva 9C: contou as voltas com a posição final (32 + π/6) em vez do deslocamento (32 rad): 5,18 em vez de 5,09.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216181147-5ctp",
+   "concept": "Posição (θ0 + ωt) × deslocamento (ωt)",
+   "reasoning": "n = Δθ/2π = 32/2π ≈ 5,09. A posição inicial π/6 não é movimento feito no intervalo.",
+   "tip": "Voltas e distância vêm de Δθ, nunca de θ."
+  },
+  {
+   "id": "e-20261216181147-0xcz",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro de cálculo",
+   "note": "Aula 9, discursiva 9F: com at = 1,2 e acp = 78,4 m/s², deu aR = 7,38 m/s² (o certo é 78,41). A direção estava certa.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216181147-5ctp",
+   "concept": "Conferir ordem de grandeza do resultado",
+   "reasoning": "aR = √(1,2² + 78,4²) ≈ 78,41. Com componentes perpendiculares, a maior componente ≤ aR ≤ soma: 78,4 ≤ aR ≤ 79,6.",
+   "tip": "Antes de marcar, faça o teste rápido: a resultante nunca é menor que a maior componente."
+  },
+  {
+   "id": "e-20261216181147-uiq6",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Erro de cálculo",
+   "note": "Aula 9, discursiva 11E: m = 1,5 kg, R = 2 m, v = 10 m/s na base; respondeu T = 765 N (o certo é 90 N). Mandou sem as contas, então não deu para achar o passo errado.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216181147-b6ve",
+   "concept": "Tração na base: T − P = mv²/R",
+   "reasoning": "P = 15 N; Fcp = 1,5·100/2 = 75 N; T = 75 + 15 = 90 N.",
+   "tip": "Escreva P e Fcp separados antes de somar; 765 N para 1,5 kg é 50 vezes o peso, sinal de conta trocada."
   }
  ],
  "simulations": [],
@@ -6079,15 +6219,25 @@
     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular"
    ]
+  },
+  {
+   "id": "nota-20261216181147-j15m",
+   "date": "2026-12-16",
+   "title": "Movimento circular no ChatGPT (aula 9, MCUV)",
+   "text": "Última aula do assunto. Objetivas: 4 de 8 (acumulado 52 de 57). A queda veio de interpretação, não das contas: as equações do MCUV saíram certas (objetivas 2 a 5 e discursiva 10 inteira, inclusive a parada com inversão de sentido e a distância total em duas etapas). A grande virada foi na dinâmica com energia: velocidade mínima no topo, energia mínima, velocidade na base e tração negativa = corda frouxa, tudo certo; só a tração na base saiu 765 N em vez de 90 N. Dei como resolvidos os erros de looping, energia e velocidade crítica. O que segue aberto: coroa e pinhão (errou pela 2ª vez, a dificuldade mais persistente), aceleração tangencial no mesmo disco (∝ R), sinais de ω e α na leitura de alternativa, voltas por Δθ e não por θ, e conferir a ordem de grandeza (7,38 em vez de 78,41). Próximo: fechar com a lista cronometrada do PDF (bloco 2, Q12 a 26), que cobra justamente MCUV e transmissões no formato FCC.",
+   "topicIds": [
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+    "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
+   ]
   }
  ],
  "plan": {
   "updatedAt": "2026-12-15T16:59:52-03:00",
   "items": [
    {
-    "title": "Física: fechar movimento circular (MCUV e looping com energia)",
+    "title": "Física: fechar movimento circular (lista FCC do PDF, bloco 2)",
     "kind": "estudo",
-    "why": "Aulas 7 e 8 feitas (polias consolidadas). Falta a aula 9 (MCUV) e treinar o looping: v mínima no topo, energia até a base e tração. Coroa e pinhão também voltam numa revisão curta.",
+    "why": "As 9 aulas no ChatGPT terminaram. Falta checar no formato da prova, com relógio: o bloco 2 do PDF (Q12 a 26) cobra MCUV e transmissões. Revisão curta de coroa e pinhão junto, que errou duas vezes.",
     "topicIds": [
      "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
      "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
@@ -6715,6 +6865,18 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
    "status": "revisando",
    "date": "2026-12-16T16:36:58-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-16T18:11:47-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-16T18:11:47-03:00",
    "origin": "estudo"
   }
  ],
