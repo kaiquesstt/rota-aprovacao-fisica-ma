@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T18:11:47-03:00",
+ "updatedAt": "2026-12-16T19:07:50-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -555,15 +555,15 @@
    "origin": "estudo"
   },
   {
-   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
    "status": "revisando",
-   "updatedAt": "2026-12-16T18:11:47-03:00",
+   "updatedAt": "2026-12-16T19:07:50-03:00",
    "origin": "estudo"
   },
   {
-   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
    "status": "revisando",
-   "updatedAt": "2026-12-16T18:11:47-03:00",
+   "updatedAt": "2026-12-16T19:07:50-03:00",
    "origin": "estudo"
   }
  ],
@@ -1623,6 +1623,28 @@
    "durationSeconds": 58,
    "date": "2026-12-11",
    "createdAt": "2026-12-11T10:22:48-03:00"
+  },
+  {
+   "id": "s-20261216190750-l7lz",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "topicTitle": "Dinâmica do movimento circular",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 275,
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T19:07:50-03:00"
+  },
+  {
+   "id": "s-20261216190750-996m",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "topicTitle": "Movimento circular",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 540,
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T19:07:50-03:00"
   }
  ],
  "questionSessions": [
@@ -4686,6 +4708,112 @@
    "origin": "estudo",
    "durationSeconds": 0,
    "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261216190750-ix6f",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Dinâmica do movimento circular",
+   "bank": "Questões de concurso (PDF Gran, bloco 2)",
+   "year": 2026,
+   "total": 4,
+   "correct": 3,
+   "wrong": 1,
+   "accuracy": 75,
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T19:07:50-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 275,
+   "secondsPerQuestion": [
+    73,
+    65,
+    67,
+    70
+   ],
+   "perQuestion": [
+    {
+     "n": 12,
+     "correct": false,
+     "seconds": 73,
+     "marked": "A",
+     "answer": "B"
+    },
+    {
+     "n": 13,
+     "correct": true,
+     "seconds": 65,
+     "marked": "A",
+     "answer": "A"
+    },
+    {
+     "n": 14,
+     "correct": true,
+     "seconds": 67,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 15,
+     "correct": true,
+     "seconds": 70,
+     "marked": "A",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261216190750-mlls",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Movimento circular",
+   "bank": "Questões de concurso (PDF Gran, bloco 2)",
+   "year": 2026,
+   "total": 4,
+   "correct": 0,
+   "wrong": 4,
+   "accuracy": 0,
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T19:07:50-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 540,
+   "secondsPerQuestion": [
+    196,
+    64,
+    64,
+    216
+   ],
+   "perQuestion": [
+    {
+     "n": 16,
+     "correct": false,
+     "seconds": 196,
+     "marked": "B",
+     "answer": "C"
+    },
+    {
+     "n": 17,
+     "correct": false,
+     "seconds": 64,
+     "marked": "B",
+     "answer": "C"
+    },
+    {
+     "n": 18,
+     "correct": false,
+     "seconds": 64,
+     "marked": "B",
+     "answer": "C"
+    },
+    {
+     "n": 19,
+     "correct": false,
+     "seconds": 216,
+     "marked": "B",
+     "answer": "C"
+    }
+   ]
   }
  ],
  "errors": [
@@ -5939,6 +6067,91 @@
    "concept": "Tração na base: T − P = mv²/R",
    "reasoning": "P = 15 N; Fcp = 1,5·100/2 = 75 N; T = 75 + 15 = 90 N.",
    "tip": "Escreva P e Fcp separados antes de somar; 765 N para 1,5 kg é 50 vezes o peso, sinal de conta trocada."
+  },
+  {
+   "id": "e-20261216190750-u1fo",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Erro de cálculo",
+   "note": "Q12: IBFC 2015, esfera de 50 g a 5 rad/s num fio de 50 cm: marcou 0,125 N, que é m·ω·R; o certo é m·ω²·R = 0,625 N.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216190750-ix6f",
+   "concept": "Fcp = mω²R (ω ao quadrado)",
+   "reasoning": "T = Fcp = mω²R = 0,05 × 25 × 0,5 = 0,625 N.",
+   "tip": "Confira a unidade: m·ω·R dá kg·m/s, que não é newton.",
+   "marked": "A",
+   "answer": "B",
+   "seconds": 73,
+   "n": 12
+  },
+  {
+   "id": "e-20261216190750-1efq",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Interpretação",
+   "note": "Q16: Bicicleta (inédita Gran): marcou I e III; a I é falsa. Com o diâmetro da coroa (36 cm) no lugar do raio, v = 6,5 m/s e a I parece certa; com o raio (18 cm), v = 2π·3·0,18 ≈ 3,2 m/s < 5.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216190750-mlls",
+   "concept": "Raio × diâmetro",
+   "reasoning": "R = D/2 em todas as peças: coroa 0,18 m, catraca 0,06 m, roda 0,45 m. Catraca: 3 × 3 = 9 Hz → v = 2π·9·0,45 ≈ 24 m/s > 19 (II certa). III certa.",
+   "tip": "Enunciado deu diâmetro? Escreva R = D/2 nos dados antes de qualquer conta.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 196,
+   "n": 16
+  },
+  {
+   "id": "e-20261216190750-4pxn",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Distração",
+   "note": "Q17: Sensores no mesmo disco: marcou I e IV, aceitando que A e B dão a volta em tempos diferentes (falso) e descartando II e III, que estavam certas. Conteúdo que ele já domina; 64 s, provavelmente cansaço.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216190750-mlls",
+   "concept": "Mesmo disco (ω igual) × corpos independentes (v igual)",
+   "reasoning": "Mesmo disco: mesmo ω e mesmo T (I falsa, IV certa); v = ωR e acp = ω²R maiores na borda (II e III certas).",
+   "tip": "Mesmo disco: tempo de volta igual para todos.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 64,
+   "n": 17
+  },
+  {
+   "id": "e-20261216190750-w8p6",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Interpretação",
+   "note": "Q18: Cesgranrio 2018, pneu de 50 cm de diâmetro a 36 km/h: marcou 20 rad/s (dividiu pelo diâmetro); o certo é 40 rad/s.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216190750-mlls",
+   "concept": "Raio × diâmetro",
+   "reasoning": "v = 10 m/s; R = 0,25 m; ω = v/R = 40 rad/s.",
+   "tip": "ω = v/R usa o RAIO.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 64,
+   "n": 18
+  },
+  {
+   "id": "e-20261216190750-omtq",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Interpretação",
+   "note": "Q19: EFOMM 2016, polia com vA = 0,6 m/s e vB = 0,3 m/s, AB = 10 cm: marcou 20 cm e 1,5 rad/s; 20 cm é o raio, o diâmetro pedido é 40 cm (ω = 3 rad/s).",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216190750-mlls",
+   "concept": "Raio × diâmetro",
+   "reasoning": "Mesmo ω: 0,6/R = 0,3/(R − 0,1) → R = 0,2 m → D = 40 cm; ω = 0,6/0,2 = 3 rad/s.",
+   "tip": "No fim, releia se a alternativa pede raio ou diâmetro.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 216,
+   "n": 19
   }
  ],
  "simulations": [],
@@ -6228,6 +6441,16 @@
    "topicIds": [
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
+   ]
+  },
+  {
+   "id": "nota-20261216190750-ij57",
+   "date": "2026-12-16",
+   "title": "PDF de movimento circular, bloco 2 (parcial)",
+   "text": "Primeira lista no formato da prova depois das aulas no ChatGPT. Fez 8 das 15 (Q12 a Q19) e parou por cansaço; Q20 a Q26 ficam para depois. Força centrípeta: 3 de 4 (errou ω em vez de ω² na Q12). Cinemática: 0 de 4, mas o padrão é um só: em três delas (Q16, Q18 e Q19) usou o diâmetro como raio, ou respondeu o raio quando pediam o diâmetro. A Q17 é conteúdo que ele domina (mesmo disco) e saiu em 64 s, com cara de cansaço. Não é falta de entendimento do assunto, é leitura de dado. Hábito a treinar: escrever R = D/2 nos dados. Tempo médio de 1:41 por questão, dentro do orçamento da prova.",
+   "topicIds": [
+    "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular"
    ]
   }
  ],
@@ -6877,6 +7100,18 @@
    "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
    "status": "revisando",
    "date": "2026-12-16T18:11:47-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-16T19:07:50-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-16T19:07:50-03:00",
    "origin": "estudo"
   }
  ],
