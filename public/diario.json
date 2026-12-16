@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-15T16:59:52-03:00",
+ "updatedAt": "2026-12-16T16:36:58-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -555,15 +555,15 @@
    "origin": "estudo"
   },
   {
-   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
    "status": "revisando",
-   "updatedAt": "2026-12-15T16:59:43-03:00",
+   "updatedAt": "2026-12-16T16:36:58-03:00",
    "origin": "estudo"
   },
   {
-   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
    "status": "revisando",
-   "updatedAt": "2026-12-15T16:59:43-03:00",
+   "updatedAt": "2026-12-16T16:36:58-03:00",
    "origin": "estudo"
   }
  ],
@@ -4614,6 +4614,42 @@
    "origin": "estudo",
    "durationSeconds": 0,
    "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261216163658-3tku",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Dinâmica do movimento circular",
+   "bank": "ChatGPT · apostila Gran (aula 7)",
+   "year": 2026,
+   "total": 7,
+   "correct": 7,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T16:36:58-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261216163658-gvnx",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "discipline": "Física",
+   "topicTitle": "Movimento circular",
+   "bank": "ChatGPT · apostila Gran (aula 8, polias)",
+   "year": 2026,
+   "total": 7,
+   "correct": 7,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-16",
+   "createdAt": "2026-12-16T16:36:58-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
   }
  ],
  "errors": [
@@ -5585,13 +5621,14 @@
    "reason": "Erro conceitual",
    "note": "Aula 3, objetiva 4: corpos independentes de mesma rapidez com RB = 2RA; aplicou a regra do disco.",
    "date": "2026-12-15",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261215165943-1ioq",
    "concept": "Mesmo disco (ω igual) × corpos independentes (v igual)",
    "reasoning": "v igual → ωA·RA = ωB·RB → ωB = ωA/2.",
    "tip": "Mesma rapidez: ω é inversamente proporcional ao raio.",
    "marked": "B",
-   "answer": "C"
+   "answer": "C",
+   "resolvedAt": "2026-12-16"
   },
   {
    "id": "e-20261215165943-g1va",
@@ -5691,11 +5728,77 @@
    "reason": "Erro conceitual",
    "note": "Aula 6, discursiva 10E: comparou forças centrípetas sem considerar mB = 3mA.",
    "date": "2026-12-15",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261215165943-idh9",
    "concept": "Proporção com várias variáveis (incluir a massa)",
    "reasoning": "FB/FA = (mB/mA)(aB/aA) = 3 × 1/2 = 1,5.",
-   "tip": "Na razão de forças, liste m, R, ω e v de cada corpo antes de cancelar."
+   "tip": "Na razão de forças, liste m, R, ω e v de cada corpo antes de cancelar.",
+   "resolvedAt": "2026-12-16"
+  },
+  {
+   "id": "e-20261216163658-qfxf",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 7, discursiva 10G: v = 3 m/s no topo; viu que a corda fica frouxa, mas não chegou a T = −5,5 N nem disse que a tração física vale zero.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216163658-3tku",
+   "concept": "Resultante radial no topo: T + P = Fcp (corda não empurra)",
+   "reasoning": "T + mg = mv²/R → T = 4,5 − 10 = −5,5 N. Negativo = a corda teria de empurrar: trajetória circular impossível, tração real 0.",
+   "tip": "Conta deu T < 0? Não é resposta: é o aviso de que a corda afrouxa."
+  },
+  {
+   "id": "e-20261216163658-lzvf",
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "title": "Dinâmica do movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 7, discursiva 10F: tratou a velocidade dada no topo como a mínima e confundiu conservação da energia mecânica com a da cinética.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216163658-3tku",
+   "concept": "Energia mecânica no círculo vertical",
+   "reasoning": "Mínima no topo: T = 0 → v = √(gR). Base: Em,base = Em,topo com Ep = mg·2R → v_base,mín = √(5gR).",
+   "tip": "Topo pede dinâmica (T = 0); base pede energia (soma 2R de altura)."
+  },
+  {
+   "id": "e-20261216163658-svuj",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 8, discursiva 9B: com coroa 42, pinhão 14 e cadência 90 RPM, deu f da roda = 30 RPM (dividiu por 3 em vez de multiplicar). Os itens C, D e E herdaram o erro (método certo).",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216163658-gvnx",
+   "concept": "Coroa e pinhão: f × dentes é constante",
+   "reasoning": "f_coroa·Z_coroa = f_pinhão·Z_pinhão → 90·42 = f·14 → 270 RPM = 4,5 Hz; a roda gira com o pinhão. v = 2πf·R ≈ 9,9 m/s; 3 voltas da roda por pedalada → 6,6 m.",
+   "tip": "Dentes fazem o papel do raio: a engrenagem MENOR gira MAIS rápido. Mesma regra da correia."
+  },
+  {
+   "id": "e-20261216163658-65nv",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 8, discursiva 9F: ligou o pinhão maior a uma força centrípeta menor; o efeito certo é menos rotação e mais torque na roda.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216163658-gvnx",
+   "concept": "Torque × força centrípeta na transmissão",
+   "reasoning": "Transmissão ideal: τ_roda = τ_coroa·(Z_pinhão/Z_coroa) e f_roda = f_coroa·(Z_coroa/Z_pinhão). Pinhão 28 em vez de 14: metade da rotação, dobro do torque (marcha leve).",
+   "tip": "Força centrípeta muda a direção; torque muda a rotação. Marcha leve = mais torque, menos distância."
+  },
+  {
+   "id": "e-20261216163658-xwfg",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "title": "Movimento circular",
+   "reason": "Erro conceitual",
+   "note": "Aula 8, discursiva 10 (não feita): looping de 2 kg e R = 5 m com corda; mínima no topo, energia mínima, velocidade e tração na base.",
+   "date": "2026-12-16",
+   "resolved": false,
+   "questionSessionId": "q-20261216163658-gvnx",
+   "concept": "Energia mecânica no círculo vertical",
+   "reasoning": "v_topo = √(gR) = 5√2; Em = mg·2R + mv²/2 = 200 + 50 = 250 J; v_base = √(5gR) ≈ 15,8 m/s; T_base = mg + mv²/R = 120 N.",
+   "tip": "Roteiro fixo: topo (T = 0) → energia → base (T − P = mv²/R)."
   }
  ],
  "simulations": [],
@@ -5966,15 +6069,25 @@
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
    ]
+  },
+  {
+   "id": "nota-20261216163658-cju2",
+   "date": "2026-12-16",
+   "title": "Movimento circular no ChatGPT (aulas 7 e 8)",
+   "text": "Aula 7 (velocidade crítica e looping) e aula 8 (polias e transmissões): 14 de 14 objetivas, acumulado 48 de 49. As polias com correia e mesmo eixo ficaram consolidadas: acertou a razão de acelerações (iguala v na correia), justamente o erro das aulas 2 e 3. A razão com três variáveis (massa, raio e μ) também saiu certa. O que ficou aberto: (1) coroa e pinhão da bicicleta, invertendo o sentido da razão (a menor gira mais); (2) torque na transmissão, confundido com força centrípeta; (3) energia no looping (v mínima no topo = √(gR), na base = √(5gR)), com a questão 10 da aula 8 em branco; (4) tração negativa no topo = corda frouxa. Próximo: MCUV (aula 9) e uma mini-lista de looping com energia.",
+   "topicIds": [
+    "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular"
+   ]
   }
  ],
  "plan": {
   "updatedAt": "2026-12-15T16:59:52-03:00",
   "items": [
    {
-    "title": "Física: fechar movimento circular (aula 7, polias e MCUV)",
+    "title": "Física: fechar movimento circular (MCUV e looping com energia)",
     "kind": "estudo",
-    "why": "Responder a aula 7 (velocidade crítica) e seguir para polias, onde volta a dúvida ω igual × v igual. Depois, as questões 12 a 15 do PDF que ficaram sem fazer.",
+    "why": "Aulas 7 e 8 feitas (polias consolidadas). Falta a aula 9 (MCUV) e treinar o looping: v mínima no topo, energia até a base e tração. Coroa e pinhão também voltam numa revisão curta.",
     "topicIds": [
      "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
      "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
@@ -6591,6 +6704,23 @@
    "status": "revisando",
    "date": "2026-12-15T16:59:43-03:00",
    "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-16T16:36:58-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
+   "status": "revisando",
+   "date": "2026-12-16T16:36:58-03:00",
+   "origin": "estudo"
   }
- ]
+ ],
+ "exam": {
+  "status": "suspenso",
+  "date": null,
+  "note": "Edital suspenso em 11/12/2026"
+ }
 }
