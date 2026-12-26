@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T13:44:12-03:00",
+ "updatedAt": "2026-12-26T14:05:03-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -557,13 +557,13 @@
   {
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
-   "updatedAt": "2026-12-26T13:44:12-03:00",
+   "updatedAt": "2026-12-26T14:05:03-03:00",
    "origin": "estudo"
   },
   {
    "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
    "status": "revisando",
-   "updatedAt": "2026-12-26T13:44:12-03:00",
+   "updatedAt": "2026-12-26T14:05:03-03:00",
    "origin": "estudo"
   }
  ],
@@ -4942,6 +4942,80 @@
      "answer": "B"
     }
    ]
+  },
+  {
+   "id": "q-20261226140503-9ng6",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "Treino na conversa (completar)",
+   "year": 2026,
+   "total": 3,
+   "correct": 2,
+   "wrong": 1,
+   "accuracy": 67,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T14:05:03-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": [
+    0,
+    0,
+    0
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 0,
+     "marked": "falta",
+     "answer": "falta"
+    },
+    {
+     "n": 2,
+     "correct": false,
+     "seconds": 0,
+     "marked": "tratam-se",
+     "answer": "trata-se"
+    },
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 0,
+     "marked": "podem",
+     "answer": "podem"
+    }
+   ]
+  },
+  {
+   "id": "q-20261226140503-7i6e",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "bank": "Treino na conversa (completar)",
+   "year": 2026,
+   "total": 1,
+   "correct": 1,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T14:05:03-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": [
+    0
+   ],
+   "perQuestion": [
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 0,
+     "marked": "tivesse",
+     "answer": "tivesse"
+    }
+   ]
   }
  ],
  "errors": [
@@ -6353,6 +6427,24 @@
    "answer": "D",
    "seconds": 19,
    "n": 7
+  },
+  {
+   "id": "e-20261226140503-tcbb",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q2: Escreveu 'tratam-se de problemas antigos'. Mesmo ponto da Q5 da lista de hoje (necessitam-se de): segue em aberto.",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226140503-9ng6",
+   "concept": "Verbo + se + preposição = singular",
+   "asked": "Completar '___ (tratar-se) de problemas antigos'",
+   "reasoning": "'De problemas' tem preposição, não é sujeito: trata-se de problemas. Sem preposição, concorda: vendem-se casas (casas são vendidas).",
+   "tip": "Verbo + se + preposição = singular.",
+   "marked": "tratam-se",
+   "answer": "trata-se",
+   "seconds": 0,
+   "n": 2
   }
  ],
  "simulations": [],
@@ -6663,15 +6755,25 @@
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
    ]
+  },
+  {
+   "id": "nota-20261226140503-ns7s",
+   "date": "2026-12-26",
+   "title": "Treino de fixação: concordância",
+   "text": "3 de 4, sem cronômetro, logo depois da correção. Acertou o termo com preposição no início da frase (aos alunos falta tempo), o auxiliar com existir (podem existir) e o par tivesse/estudaria. O verbo com 'se' + preposição segue em aberto: errou pela 2ª vez no dia (tratam-se de). Próxima sessão: retomar o 'se' (trata-se de problemas × vendem-se casas) e seguir para a aula 2.",
+   "topicIds": [
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+    "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-26T13:44:12-03:00",
+  "updatedAt": "2026-12-26T14:05:03-03:00",
   "items": [
    {
-    "title": "Português: treino curto de concordância (riscar preposições)",
+    "title": "Português: retomar o verbo com 'se' (trata-se de × vendem-se)",
     "kind": "estudo",
-    "why": "Dois erros da lista tiveram a mesma causa: um termo com preposição puxou o verbo para o plural. Fixar isso antes da aula 2.",
+    "why": "Errou este ponto duas vezes no dia 26. Abre a próxima sessão, em poucos minutos, antes da aula 2.",
     "topicIds": [
      "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
@@ -7336,6 +7438,18 @@
    "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
    "status": "revisando",
    "date": "2026-12-26T13:44:12-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-26T14:05:03-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
+   "date": "2026-12-26T14:05:03-03:00",
    "origin": "estudo"
   }
  ],
