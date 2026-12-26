@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-16T19:07:50-03:00",
+ "updatedAt": "2026-12-26T13:44:12-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -29,12 +29,6 @@
   {
    "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-conectivos-valor-semantico-e-substituicao",
    "status": "revisando",
-   "updatedAt": "2026-12-10T07:50:02-03:00",
-   "origin": "diagnostico"
-  },
-  {
-   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
-   "status": "estudando",
    "updatedAt": "2026-12-10T07:50:02-03:00",
    "origin": "diagnostico"
   },
@@ -549,12 +543,6 @@
    "origin": "estudo"
   },
   {
-   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
-   "status": "revisando",
-   "updatedAt": "2026-12-11T08:36:27-03:00",
-   "origin": "estudo"
-  },
-  {
    "topicId": "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
    "status": "revisando",
    "updatedAt": "2026-12-16T19:07:50-03:00",
@@ -564,6 +552,18 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
    "status": "revisando",
    "updatedAt": "2026-12-16T19:07:50-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "updatedAt": "2026-12-26T13:44:12-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
+   "updatedAt": "2026-12-26T13:44:12-03:00",
    "origin": "estudo"
   }
  ],
@@ -1645,6 +1645,28 @@
    "durationSeconds": 540,
    "date": "2026-12-16",
    "createdAt": "2026-12-16T19:07:50-03:00"
+  },
+  {
+   "id": "s-20261226134412-6130",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "topicTitle": "Concordância verbal",
+   "discipline": "Língua Portuguesa",
+   "group": "Sintaxe",
+   "type": "Questões",
+   "durationSeconds": 502,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T13:44:12-03:00"
+  },
+  {
+   "id": "s-20261226134412-9ygy",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "discipline": "Língua Portuguesa",
+   "group": "Morfologia",
+   "type": "Questões",
+   "durationSeconds": 46,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T13:44:12-03:00"
   }
  ],
  "questionSessions": [
@@ -4814,6 +4836,112 @@
      "answer": "C"
     }
    ]
+  },
+  {
+   "id": "q-20261226134412-865x",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 6,
+   "correct": 3,
+   "wrong": 3,
+   "accuracy": 50,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T13:44:12-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 502,
+   "secondsPerQuestion": [
+    65,
+    131,
+    42,
+    84,
+    148,
+    32
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": false,
+     "seconds": 65,
+     "marked": "A",
+     "answer": "B"
+    },
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 131,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 42,
+     "marked": "C",
+     "answer": "C"
+    },
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 84,
+     "marked": "A",
+     "answer": "A"
+    },
+    {
+     "n": 5,
+     "correct": false,
+     "seconds": 148,
+     "marked": "B",
+     "answer": "E"
+    },
+    {
+     "n": 6,
+     "correct": false,
+     "seconds": 32,
+     "marked": "A",
+     "answer": "C"
+    }
+   ]
+  },
+  {
+   "id": "q-20261226134412-y51c",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 2,
+   "correct": 1,
+   "wrong": 1,
+   "accuracy": 50,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T13:44:12-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 46,
+   "secondsPerQuestion": [
+    19,
+    27
+   ],
+   "perQuestion": [
+    {
+     "n": 7,
+     "correct": false,
+     "seconds": 19,
+     "marked": "B",
+     "answer": "D"
+    },
+    {
+     "n": 8,
+     "correct": true,
+     "seconds": 27,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
   }
  ],
  "errors": [
@@ -4842,7 +4970,7 @@
    "reason": "Erro conceitual",
    "note": "Não domina a diferença entre subjuntivo e indicativo: lacuna de base, começar pelos modos verbais.",
    "date": "2026-12-10",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261210075002-qcnl",
    "concept": "Correlação subjuntivo × indicativo (concessiva com 'embora')",
    "asked": "Frase com correlação verbal correta",
@@ -4851,7 +4979,8 @@
    "marked": "E",
    "answer": "D",
    "seconds": 48,
-   "n": 4
+   "n": 4,
+   "resolvedAt": "2026-12-26"
   },
   {
    "id": "e-20261210075002-7jmd",
@@ -6152,6 +6281,78 @@
    "answer": "C",
    "seconds": 216,
    "n": 19
+  },
+  {
+   "id": "e-20261226134412-ojzn",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q1: Marcou 'Às escolas ___ (caber) oferecer...' como plural: 'às escolas', no plural e no início da frase, atraiu o verbo. Mesmo ponto do diagnóstico, embora tenha identificado o sujeito oracional na Q3.",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226134412-865x",
+   "concept": "Termo com preposição não é sujeito",
+   "asked": "Qual verbo vai para o plural",
+   "reasoning": "O que cabe às escolas? Oferecer espaços de leitura (= isso): cabe. Já 'faltam equipamentos básicos' tem sujeito posposto no plural.",
+   "tip": "Risque os termos com preposição (às = a + as) antes de flexionar o verbo.",
+   "marked": "A",
+   "answer": "B",
+   "seconds": 65,
+   "n": 1
+  },
+  {
+   "id": "e-20261226134412-3ymo",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q5: Marcou 'Necessitam-se de professores': 'de professores' puxou o verbo para o plural.",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226134412-865x",
+   "concept": "Termo com preposição não é sujeito",
+   "asked": "Emprego correto do verbo com 'se'",
+   "reasoning": "Necessitar DE: com preposição o sujeito é indeterminado, singular (necessita-se de). Sem preposição, concorda: publicaram-se duas versões.",
+   "tip": "Verbo + se + preposição = singular.",
+   "marked": "B",
+   "answer": "E",
+   "seconds": 148,
+   "n": 5
+  },
+  {
+   "id": "e-20261226134412-b69e",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q6: Trocou haver por existir e manteve o auxiliar no singular (deve existir), aplicando a existir a regra do haver.",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226134412-865x",
+   "concept": "Haver (impessoal) × existir (tem sujeito)",
+   "asked": "Trocar haver por existir em 'Deve haver soluções'",
+   "reasoning": "Existir tem sujeito: 'soluções mais simples' devem existir. Só haver fica travado no singular.",
+   "tip": "Deve haver soluções; devem existir soluções.",
+   "marked": "A",
+   "answer": "C",
+   "seconds": 32,
+   "n": 6
+  },
+  {
+   "id": "e-20261226134412-kmix",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "title": "Correlação de tempos e modos verbais",
+   "reason": "Erro conceitual",
+   "note": "Q7: Marcou 'abrir - fariam' em 19 s, misturando os dois pares, 15 dias depois da lista em que acertou tudo.",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226134412-y51c",
+   "concept": "Par abrir/fará × abrisse/faria",
+   "asked": "Correlação em oração com 'se'",
+   "reasoning": "Hipótese aberta: se abrir, farão. Hipótese distante: se abrisse, fariam.",
+   "tip": "-sse combina com -ria; -r combina com -rá/-rão.",
+   "marked": "B",
+   "answer": "D",
+   "seconds": 19,
+   "n": 7
   }
  ],
  "simulations": [],
@@ -6452,34 +6653,45 @@
     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular",
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular"
    ]
+  },
+  {
+   "id": "nota-20261226134412-ghlg",
+   "date": "2026-12-26",
+   "title": "Concordância verbal 1",
+   "text": "Volta aos estudos depois de 10 dias: 4 de 8 em 9:08, sem chutes. Concordância 3 de 6: acertou o núcleo distante, a identificação do sujeito oracional e haver/fazer/existir na mesma frase. Dois dos três erros têm a mesma raiz: um termo com preposição ('às escolas', 'de professores') puxou o verbo para o plural. Reconhece o sujeito quando a questão pergunta por ele, mas ainda não o procura sozinho antes de flexionar. O terceiro foi tratar existir como haver. Na revisão de modos verbais, acertou 'embora' (o erro do diagnóstico, agora resolvido) e misturou os pares abrir/farão e abrisse/fariam. Próximo: treino curto de riscar preposições antes da aula 2.",
+   "topicIds": [
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+    "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-15T16:59:52-03:00",
+  "updatedAt": "2026-12-26T13:44:12-03:00",
   "items": [
    {
-    "title": "Física: fechar movimento circular (lista FCC do PDF, bloco 2)",
+    "title": "Português: treino curto de concordância (riscar preposições)",
     "kind": "estudo",
-    "why": "As 9 aulas no ChatGPT terminaram. Falta checar no formato da prova, com relógio: o bloco 2 do PDF (Q12 a 26) cobra MCUV e transmissões. Revisão curta de coroa e pinhão junto, que errou duas vezes.",
+    "why": "Dois erros da lista tiveram a mesma causa: um termo com preposição puxou o verbo para o plural. Fixar isso antes da aula 2.",
+    "topicIds": [
+     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+    ]
+   },
+   {
+    "title": "Português: concordância verbal, aula 2 (casos especiais)",
+    "kind": "estudo",
+    "why": "Partitivos (a maioria de), porcentagens e sujeito composto, com revisão dos pares abrir/farão e abrisse/fariam.",
+    "topicIds": [
+     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+    ]
+   },
+   {
+    "title": "Física: retomar movimento circular (PDF, questão 20 em diante)",
+    "kind": "estudo",
+    "why": "Pausado a seu pedido. Faltam as questões 20 a 36 para fechar o assunto no formato da prova.",
     "topicIds": [
      "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
      "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
-    ]
-   },
-   {
-    "title": "Física: rotação de corpo rígido (torque, rolamento, momento angular)",
-    "kind": "estudo",
-    "why": "Continuação natural do movimento circular. O bloco inteiro foi errado no diagnóstico e vale peso 2 nos Específicos.",
-    "topicIds": [
-     "fisica-mecanica-rotacao-rolamento-torque-e-momento-angular-torque-momento-de-inercia-e-dinamica-de-rotacao"
-    ]
-   },
-   {
-    "title": "Português: modos e tempos verbais (indicativo × subjuntivo)",
-    "kind": "estudo",
-    "why": "Você acertou as duas listas do dia 11. Falta uma rodada mista com reescrita para consolidar.",
-    "topicIds": [
-     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
     ]
    },
    {
@@ -7112,6 +7324,18 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
    "status": "revisando",
    "date": "2026-12-16T19:07:50-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-26T13:44:12-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
+   "date": "2026-12-26T13:44:12-03:00",
    "origin": "estudo"
   }
  ],
