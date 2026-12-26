@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T14:05:03-03:00",
+ "updatedAt": "2026-12-26T14:44:03-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -555,15 +555,21 @@
    "origin": "estudo"
   },
   {
-   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
-   "status": "estudando",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
    "updatedAt": "2026-12-26T14:05:03-03:00",
    "origin": "estudo"
   },
   {
-   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-termos-da-oracao-morfossintaxe",
    "status": "revisando",
-   "updatedAt": "2026-12-26T14:05:03-03:00",
+   "updatedAt": "2026-12-26T14:44:03-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "updatedAt": "2026-12-26T14:44:03-03:00",
    "origin": "estudo"
   }
  ],
@@ -5016,6 +5022,42 @@
      "answer": "tivesse"
     }
    ]
+  },
+  {
+   "id": "q-20261226144403-o0vb",
+   "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-termos-da-oracao-morfossintaxe",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Termos da oração (morfossintaxe)",
+   "bank": "ChatGPT · concordância verbal (aulas 1-3)",
+   "year": 2026,
+   "total": 30,
+   "correct": 30,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T14:44:03-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261226144403-tzcj",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "ChatGPT · concordância verbal (aula 4)",
+   "year": 2026,
+   "total": 10,
+   "correct": 10,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T14:44:03-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
   }
  ],
  "errors": [
@@ -6765,26 +6807,35 @@
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
    ]
+  },
+  {
+   "id": "nota-20261226144403-vnbn",
+   "date": "2026-12-26",
+   "title": "Concordância verbal no ChatGPT (aulas 1 a 4)",
+   "text": "Estudo do básico, por escolha dele: verbo, sujeito, núcleo do sujeito e concordância simples. 40 questões, 80 campos avaliados, todos certos, sem cronômetro. A base está firme: acha o núcleo mesmo com plural perto do verbo (a intensidade dos ventos varia). As frases eram simples e com o sujeito antes do verbo, então os erros da lista de hoje seguem abertos: sujeito oracional, haver × existir e verbo + se + preposição. Eles são o tema das aulas 5 a 8. Depois delas, lista curta no formato FCC para conferir.",
+   "topicIds": [
+    "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-termos-da-oracao-morfossintaxe",
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-26T14:05:03-03:00",
+  "updatedAt": "2026-12-26T14:44:03-03:00",
   "items": [
    {
-    "title": "Português: retomar o verbo com 'se' (trata-se de × vendem-se)",
+    "title": "Português: concordância verbal no ChatGPT, aulas 5 a 8",
     "kind": "estudo",
-    "why": "Errou este ponto duas vezes no dia 26. Abre a próxima sessão, em poucos minutos, antes da aula 2.",
+    "why": "Sujeito depois do verbo, sujeito oracional, haver/fazer e verbo com 'se': exatamente os pontos que ficaram abertos na lista do dia 26.",
     "topicIds": [
      "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
    },
    {
-    "title": "Português: concordância verbal, aula 2 (casos especiais)",
+    "title": "Português: lista curta FCC de concordância verbal",
     "kind": "estudo",
-    "why": "Partitivos (a maioria de), porcentagens e sujeito composto, com revisão dos pares abrir/farão e abrisse/fariam.",
+    "why": "Conferir as aulas 5 a 8 no formato da prova, com relógio. Depois vêm os casos especiais (a maioria de, porcentagens, sujeito composto).",
     "topicIds": [
-     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
-     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
    },
    {
@@ -7450,6 +7501,18 @@
    "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
    "status": "revisando",
    "date": "2026-12-26T14:05:03-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-termos-da-oracao-morfossintaxe",
+   "status": "revisando",
+   "date": "2026-12-26T14:44:03-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-26T14:44:03-03:00",
    "origin": "estudo"
   }
  ],
