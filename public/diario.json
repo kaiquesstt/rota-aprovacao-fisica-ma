@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T14:44:03-03:00",
+ "updatedAt": "2026-12-26T15:41:37-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -569,7 +569,7 @@
   {
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
-   "updatedAt": "2026-12-26T14:44:03-03:00",
+   "updatedAt": "2026-12-26T15:41:36-03:00",
    "origin": "estudo"
   }
  ],
@@ -5058,6 +5058,60 @@
    "origin": "estudo",
    "durationSeconds": 0,
    "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261226154136-lyab",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "ChatGPT · concordância verbal (aula 5, sujeito posposto)",
+   "year": 2026,
+   "total": 10,
+   "correct": 9,
+   "wrong": 1,
+   "accuracy": 90,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T15:41:36-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261226154136-i7q4",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "ChatGPT · concordância verbal (aulas 6, 6B e 6C, sujeito oracional)",
+   "year": 2026,
+   "total": 26,
+   "correct": 16,
+   "wrong": 10,
+   "accuracy": 62,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T15:41:36-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261226154136-yrg2",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "ChatGPT · concordância verbal (aula 7, haver e fazer)",
+   "year": 2026,
+   "total": 10,
+   "correct": 9,
+   "wrong": 1,
+   "accuracy": 90,
+   "date": "2026-12-26",
+   "createdAt": "2026-12-26T15:41:36-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
   }
  ],
  "errors": [
@@ -6441,7 +6495,7 @@
    "reason": "Erro conceitual",
    "note": "Q6: Trocou haver por existir e manteve o auxiliar no singular (deve existir), aplicando a existir a regra do haver.",
    "date": "2026-12-26",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261226134412-865x",
    "concept": "Haver (impessoal) × existir (tem sujeito)",
    "asked": "Trocar haver por existir em 'Deve haver soluções'",
@@ -6450,7 +6504,8 @@
    "marked": "A",
    "answer": "C",
    "seconds": 32,
-   "n": 6
+   "n": 6,
+   "resolvedAt": "2026-12-26"
   },
   {
    "id": "e-20261226134412-kmix",
@@ -6487,6 +6542,87 @@
    "answer": "trata-se",
    "seconds": 0,
    "n": 2
+  },
+  {
+   "id": "e-20261226154136-thm5",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q2: Em 'surgem dúvidas sobre as avaliações', deu 'avaliações' como núcleo. O verbo saiu certo porque as duas palavras estão no plural.",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226154136-lyab",
+   "concept": "Núcleo × complemento com preposição",
+   "asked": "Núcleo do sujeito",
+   "reasoning": "'Sobre' é preposição: 'sobre as avaliações' só completa 'dúvidas'.",
+   "tip": "Sobre, de, em, para: o que vem depois não é núcleo.",
+   "marked": "avaliações",
+   "answer": "dúvidas",
+   "n": 2
+  },
+  {
+   "id": "e-20261226154136-nwkf",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Cinco vezes pôs o verbo no plural: competem (aula 6, Q3), cabem (6, Q10; 6B, Q1; 6C, Q1) e bastam (6B, Q8). Na 6C, Q1, respondeu 'isso' e mesmo assim escreveu 'cabem'. Nas demais orações com caber, competir, convir e bastar, usou o singular.",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226154136-i7q4",
+   "concept": "Sujeito oracional: verbo no singular",
+   "asked": "Flexionar o verbo com sujeito oracional",
+   "reasoning": "Cabe aos candidatos apresentar os comprovantes: isso cabe. O plural de dentro da oração (comprovantes) não conta.",
+   "tip": "Diga a frase inteira com 'isso' antes de escrever: isso cabe.",
+   "marked": "cabem / competem / bastam",
+   "answer": "cabe / compete / basta"
+  },
+  {
+   "id": "e-20261226154136-6hwj",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Aula 6, Q3, Q4 e Q8, e 6B, Q8: deixou de fora o infinitivo ou o 'que' (os dados experimentais; revisem os conteúdos). Na Q2 da aula 6, chamou de oracional um sujeito sem verbo (duas tarefas importantes).",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226154136-i7q4",
+   "concept": "Sujeito oracional: copiar a oração inteira",
+   "asked": "Sujeito completo e tipo",
+   "reasoning": "O sujeito começa no infinitivo (interpretar os dados) ou no 'que' (que os candidatos revisem). Sem verbo, é nominal.",
+   "tip": "Tem verbo dentro do sujeito? Oracional. Não tem? Nominal."
+  },
+  {
+   "id": "e-20261226154136-ot83",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Escreveu 'seram' (aula 6, Q8; 6B, Q5) e 'serem' (6B, Q4). Acertou os 4 casos da aula 6C.",
+   "date": "2026-12-26",
+   "resolved": true,
+   "questionSessionId": "q-20261226154136-i7q4",
+   "concept": "Presente do verbo ser (é / são)",
+   "asked": "Verbo ser no presente",
+   "reasoning": "Presente: isso é necessário; duas assinaturas são necessárias. (Futuro: será, serão.)",
+   "tip": "Presente de ser: é, são.",
+   "marked": "seram / serem",
+   "answer": "é / são",
+   "resolvedAt": "2026-12-26"
+  },
+  {
+   "id": "e-20261226154136-zgb6",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q8: 'Os pesquisadores faz análises': tratou fazer como impessoal mesmo indicando ação.",
+   "date": "2026-12-26",
+   "resolved": false,
+   "questionSessionId": "q-20261226154136-yrg2",
+   "concept": "Fazer: tempo decorrido × ação",
+   "asked": "Completar 'Os pesquisadores ___ análises'",
+   "reasoning": "Fazer só trava no singular quando indica tempo (faz três meses). Como ação, tem sujeito: os pesquisadores fazem.",
+   "tip": "É tempo? Faz. Alguém faz algo? Concorda.",
+   "marked": "faz",
+   "answer": "fazem",
+   "n": 8
   }
  ],
  "simulations": [],
@@ -6817,15 +6953,26 @@
     "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-termos-da-oracao-morfossintaxe",
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
    ]
+  },
+  {
+   "id": "nota-20261226154136-kiz6",
+   "date": "2026-12-26",
+   "title": "Concordância verbal no ChatGPT (aulas 5 a 7)",
+   "text": "46 questões, 34 certas por inteiro (104 de 120 campos avaliados), sem cronômetro. Sujeito depois do verbo está firme: os 10 verbos certos. Haver × existir também: acertou todos os casos, inclusive deve haver × devem existir, e dei esse erro como resolvido. O sujeito oracional melhorou, mas segue aberto: já reconhece a oração, mas ainda deixa o plural de dentro dela puxar o verbo (cabem no lugar de cabe). É um passo só que falta: levar o 'isso' até o verbo. Ponto novo: fazer como ação concorda (os pesquisadores fazem). Falta a aula 8, do verbo com 'se'. Depois, lista curta no formato FCC.",
+   "topicIds": [
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-26T14:44:03-03:00",
+  "updatedAt": "2026-12-26T15:41:37-03:00",
   "items": [
    {
-    "title": "Português: concordância verbal no ChatGPT, aulas 5 a 8",
+    "title": "Português: concordância verbal no ChatGPT, aula 8 (verbo com 'se')",
     "kind": "estudo",
-    "why": "Sujeito depois do verbo, sujeito oracional, haver/fazer e verbo com 'se': exatamente os pontos que ficaram abertos na lista do dia 26.",
+    "why": "Último ponto aberto da lista do dia 26: trata-se de problemas × vendem-se casas.",
     "topicIds": [
      "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
@@ -6833,7 +6980,7 @@
    {
     "title": "Português: lista curta FCC de concordância verbal",
     "kind": "estudo",
-    "why": "Conferir as aulas 5 a 8 no formato da prova, com relógio. Depois vêm os casos especiais (a maioria de, porcentagens, sujeito composto).",
+    "why": "Conferir com relógio, no formato da prova: sujeito oracional, verbo com 'se', haver × existir e fazer. Depois vêm os casos especiais (a maioria de, porcentagens, sujeito composto).",
     "topicIds": [
      "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
@@ -7513,6 +7660,12 @@
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
    "date": "2026-12-26T14:44:03-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-26T15:41:36-03:00",
    "origin": "estudo"
   }
  ],
