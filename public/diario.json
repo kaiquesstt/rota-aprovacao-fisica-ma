@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T19:09:26-03:00",
+ "updatedAt": "2026-12-27T19:20:01-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -555,12 +555,6 @@
    "origin": "estudo"
   },
   {
-   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
-   "status": "revisando",
-   "updatedAt": "2026-12-26T14:05:03-03:00",
-   "origin": "estudo"
-  },
-  {
    "topicId": "lingua-portuguesa-sintaxe-morfossintaxe-coordenacao-e-subordinacao-conectivos-termos-da-oracao-morfossintaxe",
    "status": "revisando",
    "updatedAt": "2026-12-26T14:44:03-03:00",
@@ -569,7 +563,13 @@
   {
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
-   "updatedAt": "2026-12-27T19:09:26-03:00",
+   "updatedAt": "2026-12-27T19:20:01-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
+   "updatedAt": "2026-12-27T19:20:01-03:00",
    "origin": "estudo"
   }
  ],
@@ -1673,6 +1673,28 @@
    "durationSeconds": 46,
    "date": "2026-12-26",
    "createdAt": "2026-12-26T13:44:12-03:00"
+  },
+  {
+   "id": "s-20261227192001-fzmz",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "topicTitle": "Concordância verbal",
+   "discipline": "Língua Portuguesa",
+   "group": "Sintaxe",
+   "type": "Questões",
+   "durationSeconds": 474,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T19:20:01-03:00"
+  },
+  {
+   "id": "s-20261227192001-l5wd",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "discipline": "Língua Portuguesa",
+   "group": "Morfologia",
+   "type": "Questões",
+   "durationSeconds": 28,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T19:20:01-03:00"
   }
  ],
  "questionSessions": [
@@ -5148,6 +5170,112 @@
    "origin": "estudo",
    "durationSeconds": 0,
    "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261227192001-s1sf",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 7,
+   "correct": 2,
+   "wrong": 5,
+   "accuracy": 29,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T19:20:01-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 474,
+   "secondsPerQuestion": [
+    106,
+    139,
+    44,
+    36,
+    84,
+    19,
+    46
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": false,
+     "seconds": 106,
+     "marked": "E",
+     "answer": "B"
+    },
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 139,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 3,
+     "correct": false,
+     "seconds": 44,
+     "marked": "A",
+     "answer": "E"
+    },
+    {
+     "n": 4,
+     "correct": false,
+     "seconds": 36,
+     "marked": "B",
+     "answer": "A"
+    },
+    {
+     "n": 5,
+     "correct": false,
+     "seconds": 84,
+     "marked": "B",
+     "answer": "C"
+    },
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 19,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 7,
+     "correct": false,
+     "seconds": 46,
+     "marked": "B",
+     "answer": "A"
+    }
+   ]
+  },
+  {
+   "id": "q-20261227192001-zwkq",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Correlação de tempos e modos verbais",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 1,
+   "correct": 0,
+   "wrong": 1,
+   "accuracy": 0,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T19:20:01-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 28,
+   "secondsPerQuestion": [
+    28
+   ],
+   "perQuestion": [
+    {
+     "n": 8,
+     "correct": false,
+     "seconds": 28,
+     "marked": "A",
+     "answer": "D"
+    }
+   ]
   }
  ],
  "errors": [
@@ -6513,7 +6641,7 @@
    "reason": "Erro conceitual",
    "note": "Q5: Marcou 'Necessitam-se de professores': 'de professores' puxou o verbo para o plural.",
    "date": "2026-12-26",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261226134412-865x",
    "concept": "Termo com preposição não é sujeito",
    "asked": "Emprego correto do verbo com 'se'",
@@ -6522,7 +6650,8 @@
    "marked": "B",
    "answer": "E",
    "seconds": 148,
-   "n": 5
+   "n": 5,
+   "resolvedAt": "2026-12-27"
   },
   {
    "id": "e-20261226134412-b69e",
@@ -6568,7 +6697,7 @@
    "reason": "Erro conceitual",
    "note": "Q2: Escreveu 'tratam-se de problemas antigos'. Mesmo ponto da Q5 da lista de hoje (necessitam-se de): segue em aberto.",
    "date": "2026-12-26",
-   "resolved": false,
+   "resolved": true,
    "questionSessionId": "q-20261226140503-9ng6",
    "concept": "Verbo + se + preposição = singular",
    "asked": "Completar '___ (tratar-se) de problemas antigos'",
@@ -6577,7 +6706,8 @@
    "marked": "tratam-se",
    "answer": "trata-se",
    "seconds": 0,
-   "n": 2
+   "n": 2,
+   "resolvedAt": "2026-12-27"
   },
   {
    "id": "e-20261226154136-thm5",
@@ -6721,6 +6851,114 @@
    "tip": "Achou o sujeito? Olhe se ele é singular ou plural antes de escrever.",
    "marked": "enviam-se",
    "answer": "envia-se"
+  },
+  {
+   "id": "e-20261227192001-tef2",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q1: Marcou 'existir várias contradições' como singular e não viu o sujeito oracional de competir.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227192001-s1sf",
+   "concept": "Existir concorda × sujeito oracional no singular",
+   "asked": "Qual verbo fica no singular",
+   "reasoning": "Várias contradições existem. O que compete às equipes? Analisar os dados: isso compete.",
+   "tip": "Existir tem sujeito; só haver trava.",
+   "marked": "E",
+   "answer": "B",
+   "seconds": 106,
+   "n": 1
+  },
+  {
+   "id": "e-20261227192001-mofj",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q3: Tomou 'os moradores' por sujeito de 'entregam-se'. Mesmo ponto da aula 8C.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227192001-s1sf",
+   "concept": "Destinatário, lugar e tempo não são sujeito",
+   "asked": "Sujeito de 'Entregam-se aos moradores os avisos'",
+   "reasoning": "Os avisos são entregues aos moradores.",
+   "tip": "Pergunte 'o quê?'. Quem recebe não é o sujeito.",
+   "marked": "A",
+   "answer": "E",
+   "seconds": 44,
+   "n": 3
+  },
+  {
+   "id": "e-20261227192001-vm28",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q4: 'Enviam-se ao candidato uma mensagem': igual à aula 8C. Acertou as outras duas lacunas (divulgam-se, depende-se).",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227192001-s1sf",
+   "concept": "Conferir o número do sujeito",
+   "asked": "Três lacunas com se",
+   "reasoning": "Uma mensagem é enviada: envia-se.",
+   "tip": "Achou o sujeito? Veja se é singular ou plural.",
+   "marked": "B",
+   "answer": "A",
+   "seconds": 36,
+   "n": 4
+  },
+  {
+   "id": "e-20261227192001-jrln",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q5: 'Os professores faz essa feira'. Acertou 'faz três anos' e 'houve'.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227192001-s1sf",
+   "concept": "Fazer: tempo decorrido × ação",
+   "asked": "Três lacunas: fazer (tempo), fazer (ação), haver",
+   "reasoning": "Fazer como ação tem sujeito: os professores fazem.",
+   "tip": "É tempo? Faz. Alguém faz? Concorda.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 84,
+   "n": 5
+  },
+  {
+   "id": "e-20261227192001-glzy",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Q7: Aceitou 'Cabem aos responsáveis apresentar os comprovantes'.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227192001-s1sf",
+   "concept": "Sujeito oracional: verbo no singular",
+   "asked": "Frase com concordância correta",
+   "reasoning": "Apresentar os comprovantes = isso: cabe.",
+   "tip": "Diga 'isso' até o verbo: isso cabe.",
+   "marked": "B",
+   "answer": "A",
+   "seconds": 46,
+   "n": 7
+  },
+  {
+   "id": "e-20261227192001-abe2",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "title": "Correlação de tempos e modos verbais",
+   "reason": "Erro conceitual",
+   "note": "Q8: Marcou 'publicar - teriam': mesma mistura da lista do dia 26.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227192001-zwkq",
+   "concept": "Par abrir/fará × abrisse/faria",
+   "asked": "Correlação em oração com se",
+   "reasoning": "Se publicar, terão. Se publicasse, teriam.",
+   "tip": "-r combina com -rá/-rão; -sse combina com -ria.",
+   "marked": "A",
+   "answer": "D",
+   "seconds": 28,
+   "n": 8
   }
  ],
  "simulations": [],
@@ -7072,26 +7310,36 @@
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
    ]
+  },
+  {
+   "id": "nota-20261227192001-asmj",
+   "date": "2026-12-27",
+   "title": "Concordância verbal 2 (lista FCC)",
+   "text": "2 de 8 em 8:22, sem chutes marcados. Gabarito conferido. Nenhum erro novo: repetem-se achar o sujeito (oracional e com destinatário no meio), conferir singular ou plural, existir e fazer com sujeito, e o par publicar/terão. Confirmou no formato da prova o 'se' com preposição, que errava desde o dia 26 (dei como resolvido), e haver × ocorrer. Nas aulas do ChatGPT cada exercício treinava uma regra; aqui era preciso descobrir qual usar, e isso ainda não está automático. Próximo: treinar uma habilidade por vez, começando por achar o sujeito, antes de voltar às listas mistas. Casos especiais só depois.",
+   "topicIds": [
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+    "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-27T19:09:26-03:00",
+  "updatedAt": "2026-12-27T19:20:01-03:00",
   "items": [
    {
-    "title": "Português: lista curta FCC de concordância verbal (8 questões)",
+    "title": "Português: achar o sujeito (treino de poucos minutos)",
     "kind": "estudo",
-    "why": "As aulas do básico terminaram. Conferir com relógio, no formato da prova: sujeito oracional, verbo com 'se', haver × existir e fazer.",
+    "why": "É o passo que mais custou pontos na lista do dia 27. Uma habilidade só: perguntar 'o quê?' ao verbo e conferir se é singular ou plural.",
     "topicIds": [
-     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
-     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
    },
    {
-    "title": "Português: casos especiais de concordância",
+    "title": "Português: fazer, existir e o par publicar/terão × publicasse/teriam",
     "kind": "estudo",
-    "why": "A maioria de, porcentagens, coletivos e sujeito composto. Depois da lista.",
+    "why": "Pontos curtos que se repetiram. Depois deles, nova lista mista e, então, os casos especiais.",
     "topicIds": [
-     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
     ]
    },
    {
@@ -7781,6 +8029,18 @@
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
    "date": "2026-12-27T19:09:26-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-27T19:20:01-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
+   "date": "2026-12-27T19:20:01-03:00",
    "origin": "estudo"
   }
  ],
