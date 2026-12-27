@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T19:20:01-03:00",
+ "updatedAt": "2026-12-27T19:23:45-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -561,15 +561,15 @@
    "origin": "estudo"
   },
   {
-   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
-   "status": "estudando",
+   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
+   "status": "revisando",
    "updatedAt": "2026-12-27T19:20:01-03:00",
    "origin": "estudo"
   },
   {
-   "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
-   "status": "revisando",
-   "updatedAt": "2026-12-27T19:20:01-03:00",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "updatedAt": "2026-12-27T19:23:45-03:00",
    "origin": "estudo"
   }
  ],
@@ -5276,6 +5276,24 @@
      "answer": "D"
     }
    ]
+  },
+  {
+   "id": "q-20261227192345-sbi6",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "Treino na conversa (achar o sujeito)",
+   "year": 2026,
+   "total": 3,
+   "correct": 0,
+   "wrong": 3,
+   "accuracy": 0,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T19:23:45-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
   }
  ],
  "errors": [
@@ -6959,6 +6977,22 @@
    "answer": "D",
    "seconds": 28,
    "n": 8
+  },
+  {
+   "id": "e-20261227192345-qxjr",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Nas 3 frases deu como sujeito o termo com preposição logo depois do verbo (aos alunos, aos alunos, aos pais). Não escreveu os verbos.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227192345-sbi6",
+   "concept": "Destinatário, lugar e tempo não são sujeito",
+   "asked": "Sujeito de caber (2 frases) e de enviar-se",
+   "reasoning": "'Aos' = a + os: tem preposição, então não é sujeito. Cabem duas tarefas; cabe entregar as tarefas; envia-se um aviso.",
+   "tip": "Risque o termo com 'aos', 'às', 'ao' e releia o que sobra.",
+   "marked": "aos alunos / aos alunos / aos pais",
+   "answer": "duas tarefas / entregar as tarefas / um aviso"
   }
  ],
  "simulations": [],
@@ -7320,15 +7354,24 @@
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
    ]
+  },
+  {
+   "id": "nota-20261227192345-myr9",
+   "date": "2026-12-27",
+   "title": "Treino: achar o sujeito",
+   "text": "0 de 3, no fim de um dia longo de estudo, mas as três respostas têm uma causa só: ele toma por sujeito quem recebe, quando esse termo vem logo depois do verbo. Isso explica boa parte dos erros das listas. O passo a treinar é um: riscar o termo com preposição (aos, às, ao) e reler o que sobra. Seguimos com frases curtas até isso ficar natural.",
+   "topicIds": [
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-27T19:20:01-03:00",
+  "updatedAt": "2026-12-27T19:23:45-03:00",
   "items": [
    {
     "title": "Português: achar o sujeito (treino de poucos minutos)",
     "kind": "estudo",
-    "why": "É o passo que mais custou pontos na lista do dia 27. Uma habilidade só: perguntar 'o quê?' ao verbo e conferir se é singular ou plural.",
+    "why": "Uma habilidade só: riscar o termo com preposição (aos, às, ao), perguntar 'o quê?' ao verbo e conferir se é singular ou plural.",
     "topicIds": [
      "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
@@ -8041,6 +8084,12 @@
    "topicId": "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais",
    "status": "revisando",
    "date": "2026-12-27T19:20:01-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-27T19:23:45-03:00",
    "origin": "estudo"
   }
  ],
