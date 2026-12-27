@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-26T15:41:37-03:00",
+ "updatedAt": "2026-12-27T19:09:26-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -569,7 +569,7 @@
   {
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
-   "updatedAt": "2026-12-26T15:41:36-03:00",
+   "updatedAt": "2026-12-27T19:09:26-03:00",
    "origin": "estudo"
   }
  ],
@@ -5112,6 +5112,42 @@
    "origin": "estudo",
    "durationSeconds": 0,
    "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261227190926-3cr2",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "ChatGPT · concordância verbal (aulas 8 e 8B, verbo com 'se')",
+   "year": 2026,
+   "total": 16,
+   "correct": 11,
+   "wrong": 5,
+   "accuracy": 69,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T19:09:26-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261227190926-caza",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "ChatGPT · concordância verbal (aulas 8C e 8D, reforços)",
+   "year": 2026,
+   "total": 14,
+   "correct": 9,
+   "wrong": 5,
+   "accuracy": 64,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T19:09:26-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
   }
  ],
  "errors": [
@@ -6623,6 +6659,68 @@
    "marked": "faz",
    "answer": "fazem",
    "n": 8
+  },
+  {
+   "id": "e-20261227190926-a3ux",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Aula 8, Q3 (publica-se os resultados) e 8B, Q2 (envia-se aos clientes os contratos): classificou como sujeito indeterminado. Na aula 8, Q5, acertou o verbo (oferecem-se bolsas) e errou só a classificação. Em duas das três havia um termo com preposição no meio.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227190926-3cr2",
+   "concept": "Verbo + se: sujeito plural depois do verbo",
+   "asked": "Classificar o 'se' e flexionar o verbo",
+   "reasoning": "Os resultados são publicados; os contratos são enviados aos clientes. Se vira passiva, o termo é o sujeito e o verbo concorda com ele.",
+   "tip": "Pule o termo com preposição e teste: 'os contratos são enviados'.",
+   "marked": "publica-se / envia-se",
+   "answer": "publicam-se / enviam-se"
+  },
+  {
+   "id": "e-20261227190926-0556",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Aula 8, Q6 (trabalham-se muito) e 8B, Q6 (vivem-se bem nas cidades pequenas). Acertou o verbo em todos os casos parecidos da 8C e da 8D.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227190926-3cr2",
+   "concept": "Verbo + se sem objeto: singular",
+   "asked": "Flexionar verbo sem objeto acompanhado de 'se'",
+   "reasoning": "Durante os experimentos indica tempo e nas cidades pequenas indica lugar. Nenhum dos dois é sujeito.",
+   "tip": "Se só há lugar, tempo ou modo depois do verbo, singular.",
+   "marked": "trabalham-se / vivem-se",
+   "answer": "trabalha-se / vive-se"
+  },
+  {
+   "id": "e-20261227190926-5anu",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Erro conceitual",
+   "note": "Aula 8C, Q1 (os moradores), Q3 (o interior) e Q4 (diariamente): apontou como possível sujeito o destinatário, o lugar e o tempo. O verbo saiu certo nas três, já com a estrutura explicada. Na 8D, Q8, deu 'nos dados registrados' como objeto direto.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227190926-caza",
+   "concept": "Destinatário, lugar e tempo não são sujeito",
+   "asked": "Termo que pode virar sujeito da passiva",
+   "reasoning": "Entregam-se aos moradores os avisos: os avisos são entregues. Nas cidades, diariamente e nos dados não respondem a 'o quê?'.",
+   "tip": "Pergunte 'o quê?' ao verbo. A quem, onde e quando não servem."
+  },
+  {
+   "id": "e-20261227190926-9rzg",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "title": "Concordância verbal",
+   "reason": "Distração",
+   "note": "Aula 8C, Q2: achou o sujeito certo (uma mensagem) e escreveu 'enviam-se'.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227190926-caza",
+   "concept": "Conferir o número do sujeito",
+   "asked": "Flexionar o verbo",
+   "reasoning": "Uma mensagem é enviada: singular.",
+   "tip": "Achou o sujeito? Olhe se ele é singular ou plural antes de escrever.",
+   "marked": "enviam-se",
+   "answer": "envia-se"
   }
  ],
  "simulations": [],
@@ -6964,23 +7062,34 @@
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
    ]
+  },
+  {
+   "id": "nota-20261227190926-zac8",
+   "date": "2026-12-27",
+   "title": "Concordância verbal no ChatGPT (aula 8 e reforços)",
+   "text": "30 questões, 20 certas por inteiro (53 de 66 campos avaliados), sem cronômetro. O erro repetido do dia 26 não voltou: com preposição exigida pelo verbo (necessita-se de, confia-se em, depende-se de), acertou o verbo nos 7 casos. Falta confirmar na lista daqui. As dificuldades passaram para o reconhecimento da estrutura: achar o sujeito depois do verbo quando há um termo com preposição no meio (enviam-se aos clientes os contratos) e não tomar lugar, tempo ou destinatário por sujeito. No último reforço, partindo de frases comuns, acertou as 8 concordâncias. Próximo: lista curta no formato FCC, com relógio.",
+   "topicIds": [
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-26T15:41:37-03:00",
+  "updatedAt": "2026-12-27T19:09:26-03:00",
   "items": [
    {
-    "title": "Português: concordância verbal no ChatGPT, aula 8 (verbo com 'se')",
+    "title": "Português: lista curta FCC de concordância verbal (8 questões)",
     "kind": "estudo",
-    "why": "Último ponto aberto da lista do dia 26: trata-se de problemas × vendem-se casas.",
+    "why": "As aulas do básico terminaram. Conferir com relógio, no formato da prova: sujeito oracional, verbo com 'se', haver × existir e fazer.",
     "topicIds": [
-     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
     ]
    },
    {
-    "title": "Português: lista curta FCC de concordância verbal",
+    "title": "Português: casos especiais de concordância",
     "kind": "estudo",
-    "why": "Conferir com relógio, no formato da prova: sujeito oracional, verbo com 'se', haver × existir e fazer. Depois vêm os casos especiais (a maioria de, porcentagens, sujeito composto).",
+    "why": "A maioria de, porcentagens, coletivos e sujeito composto. Depois da lista.",
     "topicIds": [
      "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
@@ -7666,6 +7775,12 @@
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
    "date": "2026-12-26T15:41:36-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-27T19:09:26-03:00",
    "origin": "estudo"
   }
  ],
