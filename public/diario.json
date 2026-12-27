@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T20:10:51-03:00",
+ "updatedAt": "2026-12-27T20:33:23-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -575,7 +575,7 @@
   {
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
    "status": "revisando",
-   "updatedAt": "2026-12-27T20:10:51-03:00",
+   "updatedAt": "2026-12-27T20:33:22-03:00",
    "origin": "estudo"
   }
  ],
@@ -1712,6 +1712,17 @@
    "durationSeconds": 1132,
    "date": "2026-12-27",
    "createdAt": "2026-12-27T20:10:51-03:00"
+  },
+  {
+   "id": "s-20261227203322-d9sd",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "topicTitle": "MRU e MRUV",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 1121,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T20:33:22-03:00"
   }
  ],
  "questionSessions": [
@@ -5406,6 +5417,83 @@
      "answer": "D"
     }
    ]
+  },
+  {
+   "id": "q-20261227203322-0wfq",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "discipline": "Física",
+   "topicTitle": "MRU e MRUV",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 7,
+   "correct": 5,
+   "wrong": 2,
+   "accuracy": 71,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T20:33:22-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 1121,
+   "secondsPerQuestion": [
+    33,
+    153,
+    141,
+    117,
+    372,
+    131,
+    174
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 33,
+     "marked": "C",
+     "answer": "C"
+    },
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 153,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 3,
+     "correct": false,
+     "seconds": 141,
+     "marked": "E",
+     "answer": "A"
+    },
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 117,
+     "marked": "E",
+     "answer": "E"
+    },
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 372,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 6,
+     "correct": false,
+     "seconds": 131,
+     "marked": "B",
+     "answer": "C"
+    },
+    {
+     "n": 7,
+     "correct": true,
+     "seconds": 174,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
   }
  ],
  "errors": [
@@ -7105,6 +7193,42 @@
    "tip": "Risque o termo com 'aos', 'às', 'ao' e releia o que sobra.",
    "marked": "aos alunos / aos alunos / aos pais",
    "answer": "duas tarefas / entregar as tarefas / um aviso"
+  },
+  {
+   "id": "e-20261227203322-h2qz",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "title": "MRU e MRUV",
+   "reason": "Interpretação",
+   "note": "Q3: Causa provisória, a confirmar com Kaique: usou a = 1 no lugar de 2, ou achou a volta à posição inicial em vez da inversão.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227203322-0wfq",
+   "concept": "Inversão de sentido: v = 0",
+   "asked": "Instante e posição da inversão em s = 8 − 6t + t²",
+   "reasoning": "a/2 = 1, então a = 2 m/s². v = −6 + 2t = 0 em t = 3 s, e s(3) = −1 m. Em t = 6 s o móvel volta à posição inicial.",
+   "tip": "Inversão é v = 0. A volta ao ponto de partida ocorre no dobro desse tempo.",
+   "marked": "E",
+   "answer": "A",
+   "seconds": 141,
+   "n": 3
+  },
+  {
+   "id": "e-20261227203322-phpo",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "title": "MRU e MRUV",
+   "reason": "Interpretação",
+   "note": "Q6: Marcou 50 m, que é só a frenagem. Faltou somar os 20 m da reação.",
+   "date": "2026-12-27",
+   "resolved": false,
+   "questionSessionId": "q-20261227203322-0wfq",
+   "concept": "Problema em etapas: somar todas",
+   "asked": "Distância total desde que vê o obstáculo até parar",
+   "reasoning": "Reação: 25·0,8 = 20 m. Frenagem: 625/12,5 = 50 m. Total: 70 m.",
+   "tip": "Antes de marcar, releia a pergunta: ela quer uma etapa ou o total?",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 131,
+   "n": 6
   }
  ],
  "simulations": [],
@@ -7493,23 +7617,24 @@
    "topicIds": [
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
    ]
+  },
+  {
+   "id": "nota-20261227203322-aikx",
+   "date": "2026-12-27",
+   "title": "Física 2: MRUV (5/7)",
+   "text": "5 de 7, sem chutes, em 18min41s. Gráfico v × t, Torricelli e perseguição saíram certos. Na questão 6, a conta da frenagem estava certa e faltou somar a reação. Na 3, falta confirmar a causa. Próximo: queda livre e lançamento vertical, que retoma os dois pontos.",
+   "topicIds": [
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-27T20:10:51-03:00",
+  "updatedAt": "2026-12-27T20:33:23-03:00",
   "items": [
-   {
-    "title": "Física 2: MRUV",
-    "kind": "estudo",
-    "why": "Continuação direta do bloco 1 (7/7): agora a velocidade varia. Resumo e lista de 7 questões prontos.",
-    "topicIds": [
-     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
-    ]
-   },
    {
     "title": "Física 3: queda livre e lançamento vertical",
     "kind": "estudo",
-    "why": "Aplica o MRUV e fecha a cinemática em uma dimensão.",
+    "why": "Aplica o MRUV e fecha a cinemática em uma dimensão. Resumo e lista de 7 questões prontos.",
     "topicIds": [
      "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical"
     ]
@@ -8226,6 +8351,12 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
    "status": "revisando",
    "date": "2026-12-27T20:10:51-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "status": "revisando",
+   "date": "2026-12-27T20:33:22-03:00",
    "origin": "estudo"
   }
  ],
