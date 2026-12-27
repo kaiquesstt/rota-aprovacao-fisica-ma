@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T19:24:45-03:00",
+ "updatedAt": "2026-12-27T19:33:30-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -7393,38 +7393,40 @@
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-27T19:24:45-03:00",
+  "updatedAt": "2026-12-27T19:33:30-03:00",
   "items": [
    {
-    "title": "Português: treino curto de sujeito + verbo",
+    "title": "Física 1: posição, velocidade média e MRU",
     "kind": "estudo",
-    "why": "Riscar o termo com preposição já funcionou para achar o sujeito. Falta levar até o verbo, sem ajuda, incluindo sujeito oracional (cabe entregar as tarefas).",
+    "why": "Recomeço do zero, na ordem do edital. Resumo e lista de 7 questões prontos.",
     "topicIds": [
-     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
     ]
    },
    {
-    "title": "Português: fazer, existir e o par publicar/terão × publicasse/teriam",
+    "title": "Física 2: MRUV",
     "kind": "estudo",
-    "why": "Pontos curtos que se repetiram. Depois deles, nova lista mista e, então, os casos especiais.",
+    "why": "Continuação direta: agora a velocidade varia.",
     "topicIds": [
-     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
-     "lingua-portuguesa-morfologia-flexao-nominal-e-flexao-verbal-vozes-do-verbo-correlacao-de-tempos-e-modos-verbais-correlacao-de-tempos-e-modos-verbais"
+     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
     ]
    },
    {
-    "title": "Física: retomar movimento circular (PDF, questão 20 em diante)",
+    "title": "Física 3: queda livre e lançamento vertical",
     "kind": "estudo",
-    "why": "Pausado a seu pedido. Faltam as questões 20 a 36 para fechar o assunto no formato da prova.",
+    "why": "Aplica o MRUV e fecha a cinemática em uma dimensão.",
     "topicIds": [
-     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular",
-     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-dinamica-do-movimento-circular"
+     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical"
     ]
    },
    {
-    "title": "História do MA em pílulas (linha do tempo 1612-1841)",
+    "title": "Física 4: lançamento oblíquo e movimento circular",
     "kind": "estudo",
-    "why": "Página em branco: memória espaçada em blocos curtos rende rápido."
+    "why": "Cinemática em duas dimensões. Aqui entram as questões pendentes do PDF. Depois vêm as Leis de Newton.",
+    "topicIds": [
+     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular"
+    ]
    }
   ]
  },
