@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T19:23:45-03:00",
+ "updatedAt": "2026-12-27T19:24:45-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -569,7 +569,7 @@
   {
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
-   "updatedAt": "2026-12-27T19:23:45-03:00",
+   "updatedAt": "2026-12-27T19:24:45-03:00",
    "origin": "estudo"
   }
  ],
@@ -5294,6 +5294,24 @@
    "origin": "estudo",
    "durationSeconds": 0,
    "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261227192445-8bjw",
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "discipline": "Língua Portuguesa",
+   "topicTitle": "Concordância verbal",
+   "bank": "Treino na conversa (achar o sujeito, após explicação)",
+   "year": 2026,
+   "total": 2,
+   "correct": 2,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T19:24:45-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 0,
+   "secondsPerQuestion": []
   }
  ],
  "errors": [
@@ -7363,15 +7381,24 @@
    "topicIds": [
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
    ]
+  },
+  {
+   "id": "nota-20261227192445-8maz",
+   "date": "2026-12-27",
+   "title": "Treino: achar o sujeito (segunda rodada)",
+   "text": "2 de 2 logo depois da explicação: riscando o termo com preposição, achou 'tempo' e 'os boletins'. O verbo não foi testado, porque ele escreveu só os sujeitos. Próxima sessão: treino curto de sujeito + verbo, sem ajuda, incluindo sujeito oracional (cabe entregar as tarefas).",
+   "topicIds": [
+    "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-27T19:23:45-03:00",
+  "updatedAt": "2026-12-27T19:24:45-03:00",
   "items": [
    {
-    "title": "Português: achar o sujeito (treino de poucos minutos)",
+    "title": "Português: treino curto de sujeito + verbo",
     "kind": "estudo",
-    "why": "Uma habilidade só: riscar o termo com preposição (aos, às, ao), perguntar 'o quê?' ao verbo e conferir se é singular ou plural.",
+    "why": "Riscar o termo com preposição já funcionou para achar o sujeito. Falta levar até o verbo, sem ajuda, incluindo sujeito oracional (cabe entregar as tarefas).",
     "topicIds": [
      "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
     ]
@@ -8090,6 +8117,12 @@
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
    "date": "2026-12-27T19:23:45-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
+   "status": "estudando",
+   "date": "2026-12-27T19:24:45-03:00",
    "origin": "estudo"
   }
  ],
