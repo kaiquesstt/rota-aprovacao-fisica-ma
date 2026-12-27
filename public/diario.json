@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T19:33:30-03:00",
+ "updatedAt": "2026-12-27T20:10:51-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -570,6 +570,12 @@
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
    "updatedAt": "2026-12-27T19:24:45-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "status": "revisando",
+   "updatedAt": "2026-12-27T20:10:51-03:00",
    "origin": "estudo"
   }
  ],
@@ -1695,6 +1701,17 @@
    "durationSeconds": 28,
    "date": "2026-12-27",
    "createdAt": "2026-12-27T19:20:01-03:00"
+  },
+  {
+   "id": "s-20261227201051-9qm1",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "topicTitle": "MRU e MRUV",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 1132,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T20:10:51-03:00"
   }
  ],
  "questionSessions": [
@@ -5312,6 +5329,83 @@
    "origin": "estudo",
    "durationSeconds": 0,
    "secondsPerQuestion": []
+  },
+  {
+   "id": "q-20261227201051-56op",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "discipline": "Física",
+   "topicTitle": "MRU e MRUV",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 7,
+   "correct": 7,
+   "wrong": 0,
+   "accuracy": 100,
+   "date": "2026-12-27",
+   "createdAt": "2026-12-27T20:10:51-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 1132,
+   "secondsPerQuestion": [
+    49,
+    82,
+    26,
+    128,
+    80,
+    336,
+    431
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 49,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 82,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 26,
+     "marked": "A",
+     "answer": "A"
+    },
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 128,
+     "marked": "C",
+     "answer": "C"
+    },
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 80,
+     "marked": "E",
+     "answer": "E"
+    },
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 336,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 7,
+     "correct": true,
+     "seconds": 431,
+     "marked": "D",
+     "answer": "D"
+    }
+   ]
   }
  ],
  "errors": [
@@ -7390,23 +7484,24 @@
    "topicIds": [
     "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal"
    ]
+  },
+  {
+   "id": "nota-20261227201051-p4e4",
+   "date": "2026-12-27",
+   "title": "Física 1: posição, velocidade média e MRU (7/7)",
+   "text": "Primeiro bloco do recomeço na ordem do edital: 7 de 7, sem chutes, em 18min52s. As questões 1 a 5 levaram até cerca de 2 minutos. A média com metades de distância (5min36s) e o encontro com saídas em horários diferentes (7min11s) saíram certas, mas mais lentas: são problemas em etapas, e a velocidade vem com a prática. Próximo: MRUV.",
+   "topicIds": [
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-27T19:33:30-03:00",
+  "updatedAt": "2026-12-27T20:10:51-03:00",
   "items": [
-   {
-    "title": "Física 1: posição, velocidade média e MRU",
-    "kind": "estudo",
-    "why": "Recomeço do zero, na ordem do edital. Resumo e lista de 7 questões prontos.",
-    "topicIds": [
-     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
-    ]
-   },
    {
     "title": "Física 2: MRUV",
     "kind": "estudo",
-    "why": "Continuação direta: agora a velocidade varia.",
+    "why": "Continuação direta do bloco 1 (7/7): agora a velocidade varia. Resumo e lista de 7 questões prontos.",
     "topicIds": [
      "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
     ]
@@ -8125,6 +8220,12 @@
    "topicId": "lingua-portuguesa-sintaxe-concordancia-nominal-e-concordancia-verbal-concordancia-verbal",
    "status": "estudando",
    "date": "2026-12-27T19:24:45-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
+   "status": "revisando",
+   "date": "2026-12-27T20:10:51-03:00",
    "origin": "estudo"
   }
  ],
