@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-28T14:57:08-03:00",
+ "updatedAt": "2026-12-28T18:44:58-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -156,12 +156,6 @@
    "topicId": "matematica-e-raciocinio-logico-estatistica-medidas-de-tendencia-central-e-de-dispersao-leitura-e-interpretacao-de-graficos-e-tabelas-graficos-e-tabelas",
    "status": "estudando",
    "updatedAt": "2026-12-10T08:32:32-03:00",
-   "origin": "diagnostico"
-  },
-  {
-   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
-   "status": "estudando",
-   "updatedAt": "2026-12-10T10:57:53-03:00",
    "origin": "diagnostico"
   },
   {
@@ -582,6 +576,12 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical",
    "status": "revisando",
    "updatedAt": "2026-12-28T14:57:08-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "status": "revisando",
+   "updatedAt": "2026-12-28T18:44:58-03:00",
    "origin": "estudo"
   }
  ],
@@ -1740,6 +1740,17 @@
    "durationSeconds": 1296,
    "date": "2026-12-28",
    "createdAt": "2026-12-28T14:57:08-03:00"
+  },
+  {
+   "id": "s-20261228184458-lgwf",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "topicTitle": "Lançamento oblíquo e composição de movimentos",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 1347,
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T18:44:58-03:00"
   }
  ],
  "questionSessions": [
@@ -5588,6 +5599,84 @@
      "answer": "B"
     }
    ]
+  },
+  {
+   "id": "q-20261228184458-k2yj",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "discipline": "Física",
+   "topicTitle": "Lançamento oblíquo e composição de movimentos",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 7,
+   "correct": 6,
+   "wrong": 1,
+   "accuracy": 86,
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T18:44:58-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 1347,
+   "secondsPerQuestion": [
+    52,
+    309,
+    200,
+    125,
+    230,
+    245,
+    186
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 52,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 309,
+     "marked": "E",
+     "answer": "E"
+    },
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 200,
+     "marked": "C",
+     "answer": "C"
+    },
+    {
+     "n": 4,
+     "correct": true,
+     "seconds": 125,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 230,
+     "marked": "A",
+     "answer": "A"
+    },
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 245,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 7,
+     "correct": false,
+     "seconds": 186,
+     "marked": "B",
+     "answer": "C",
+     "guess": true
+    }
+   ]
   }
  ],
  "errors": [
@@ -7341,6 +7430,24 @@
    "answer": "A",
    "seconds": 126,
    "n": 4
+  },
+  {
+   "id": "e-20261228184458-6hdb",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "title": "Lançamento oblíquo e composição de movimentos",
+   "reason": "Erro conceitual",
+   "note": "Q7: Marcada como chute. Montou certo a relação de velocidades no eixo paralelo ao rio, mas ficou só nesse eixo e não usou a componente perpendicular.",
+   "date": "2026-12-28",
+   "resolved": false,
+   "questionSessionId": "q-20261228184458-k2yj",
+   "concept": "Composição de velocidades: fechar o triângulo",
+   "asked": "Tempo de travessia chegando exatamente em frente (barco 5 m/s, rio 3 m/s, 200 m)",
+   "reasoning": "Para não ser arrastado, 3 dos 5 m/s anulam a correnteza. Os 5 m/s são a hipotenusa: sobram √(25 − 9) = 4 m/s para atravessar, e 200/4 = 50 s.",
+   "tip": "Desenhe o triângulo e veja quem é a hipotenusa. Trajetória reta em frente: a velocidade do barco na água. Proa perpendicular: a resultante.",
+   "marked": "B",
+   "answer": "C",
+   "seconds": 186,
+   "n": 7
   }
  ],
  "simulations": [],
@@ -7747,23 +7854,24 @@
    "topicIds": [
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical"
    ]
+  },
+  {
+   "id": "nota-20261228184458-kvme",
+   "date": "2026-12-28",
+   "title": "Física 4: composição de movimentos e lançamento horizontal (6/7)",
+   "text": "6 de 7, em 22min27s, com um chute (a questão 7, errada). Lançamento horizontal: todas certas. Na questão 2, a dúvida entre proa perpendicular e trajetória perpendicular foi esclarecida na conversa, sem resolver a questão. Na 7, faltou fechar o triângulo de velocidades. Próximo: lançamento oblíquo, que usa as duas componentes desde o início.",
+   "topicIds": [
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-28T14:57:08-03:00",
+  "updatedAt": "2026-12-28T18:44:58-03:00",
   "items": [
-   {
-    "title": "Física 4: composição de movimentos e lançamento horizontal",
-    "kind": "estudo",
-    "why": "Começa a cinemática em duas dimensões. Resumo e lista de 7 questões prontos.",
-    "topicIds": [
-     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos"
-    ]
-   },
    {
     "title": "Física 5: lançamento oblíquo",
     "kind": "estudo",
-    "why": "Usa a mesma separação em x e y, agora com velocidade inicial inclinada.",
+    "why": "Mesma separação em x e y, agora com a velocidade inicial inclinada. Resumo e lista de 7 questões prontos.",
     "topicIds": [
      "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos"
     ]
@@ -7771,9 +7879,17 @@
    {
     "title": "Física 6: movimento circular",
     "kind": "estudo",
-    "why": "Aqui entram as questões pendentes do PDF. Depois vêm as Leis de Newton.",
+    "why": "Aqui entram as questões pendentes do PDF. Fecha a cinemática.",
     "topicIds": [
      "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular"
+    ]
+   },
+   {
+    "title": "Física 7: Leis de Newton",
+    "kind": "estudo",
+    "why": "Próximo item do edital: começa a dinâmica.",
+    "topicIds": [
+     "fisica-mecanica-dinamica-leis-de-newton-e-suas-aplicacoes-leis-de-newton-e-diagramas-de-corpo-livre"
     ]
    }
   ]
@@ -8491,6 +8607,12 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical",
    "status": "revisando",
    "date": "2026-12-28T14:57:08-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+   "status": "revisando",
+   "date": "2026-12-28T18:44:58-03:00",
    "origin": "estudo"
   }
  ],
