@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updatedAt": "2026-12-27T20:34:06-03:00",
+ "updatedAt": "2026-12-28T14:57:08-03:00",
  "progress": [
   {
    "topicId": "lingua-portuguesa-texto-e-interpretacao-compreensao-e-interpretacao-de-textos-de-generos-variados-relacao-do-texto-com-seu-contexto-historico-ideia-central-informacoes-explicitas-e-implicitas",
@@ -576,6 +576,12 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
    "status": "revisando",
    "updatedAt": "2026-12-27T20:33:22-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical",
+   "status": "revisando",
+   "updatedAt": "2026-12-28T14:57:08-03:00",
    "origin": "estudo"
   }
  ],
@@ -1723,6 +1729,17 @@
    "durationSeconds": 1121,
    "date": "2026-12-27",
    "createdAt": "2026-12-27T20:33:22-03:00"
+  },
+  {
+   "id": "s-20261228145708-dp1j",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical",
+   "topicTitle": "Queda livre e lançamento vertical",
+   "discipline": "Física",
+   "group": "Mecânica",
+   "type": "Questões",
+   "durationSeconds": 1296,
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T14:57:08-03:00"
   }
  ],
  "questionSessions": [
@@ -5494,6 +5511,83 @@
      "answer": "B"
     }
    ]
+  },
+  {
+   "id": "q-20261228145708-w0u9",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical",
+   "discipline": "Física",
+   "topicTitle": "Queda livre e lançamento vertical",
+   "bank": "Lista própria (estilo FCC)",
+   "year": 2026,
+   "total": 7,
+   "correct": 6,
+   "wrong": 1,
+   "accuracy": 86,
+   "date": "2026-12-28",
+   "createdAt": "2026-12-28T14:57:08-03:00",
+   "source": "tutor",
+   "origin": "estudo",
+   "durationSeconds": 1296,
+   "secondsPerQuestion": [
+    26,
+    155,
+    145,
+    126,
+    250,
+    285,
+    309
+   ],
+   "perQuestion": [
+    {
+     "n": 1,
+     "correct": true,
+     "seconds": 26,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 2,
+     "correct": true,
+     "seconds": 155,
+     "marked": "B",
+     "answer": "B"
+    },
+    {
+     "n": 3,
+     "correct": true,
+     "seconds": 145,
+     "marked": "E",
+     "answer": "E"
+    },
+    {
+     "n": 4,
+     "correct": false,
+     "seconds": 126,
+     "marked": "B",
+     "answer": "A"
+    },
+    {
+     "n": 5,
+     "correct": true,
+     "seconds": 250,
+     "marked": "C",
+     "answer": "C"
+    },
+    {
+     "n": 6,
+     "correct": true,
+     "seconds": 285,
+     "marked": "D",
+     "answer": "D"
+    },
+    {
+     "n": 7,
+     "correct": true,
+     "seconds": 309,
+     "marked": "B",
+     "answer": "B"
+    }
+   ]
   }
  ],
  "errors": [
@@ -7229,6 +7323,24 @@
    "answer": "C",
    "seconds": 131,
    "n": 6
+  },
+  {
+   "id": "e-20261228145708-5j0i",
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical",
+   "title": "Queda livre e lançamento vertical",
+   "reason": "Distração",
+   "note": "Q4: Pelo print: achou t = 1 s certo, escreveu 10 no lugar do 15 ao substituir (essa conta dá 15 m, a alternativa marcada), mas a última linha traz H = 20 m, o valor certo. Causa exata não confirmada.",
+   "date": "2026-12-28",
+   "resolved": false,
+   "questionSessionId": "q-20261228145708-w0u9",
+   "concept": "Copiar o termo inicial ao substituir na função",
+   "asked": "Instante e valor da altura máxima em h = 15 + 10t − 5t²",
+   "reasoning": "t = −b/(2a) = 1 s e h(1) = 15 + 10 − 5 = 20 m.",
+   "tip": "Confira cada número com o enunciado antes de fazer a conta. A altura máxima tem de ser maior que a inicial (15 m).",
+   "marked": "B",
+   "answer": "A",
+   "seconds": 126,
+   "n": 4
   }
  ],
  "simulations": [],
@@ -7626,25 +7738,41 @@
    "topicIds": [
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv"
    ]
+  },
+  {
+   "id": "nota-20261228145708-euoz",
+   "date": "2026-12-28",
+   "title": "Física 3: queda livre e lançamento vertical (6/7)",
+   "text": "6 de 7, sem chutes, em 21min36s. As três questões em etapas ou com equação do voo completo (5, 6 e 7) saíram certas, em 4 a 5 minutos cada. O vértice da parábola saiu certo desta vez. No único erro, o método estava certo e o deslize foi na substituição ou na hora de marcar. Cinemática em uma dimensão concluída. Próximo: composição de movimentos e lançamento horizontal.",
+   "topicIds": [
+    "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical"
+   ]
   }
  ],
  "plan": {
-  "updatedAt": "2026-12-27T20:33:23-03:00",
+  "updatedAt": "2026-12-28T14:57:08-03:00",
   "items": [
    {
-    "title": "Física 3: queda livre e lançamento vertical",
+    "title": "Física 4: composição de movimentos e lançamento horizontal",
     "kind": "estudo",
-    "why": "Aplica o MRUV e fecha a cinemática em uma dimensão. Resumo e lista de 7 questões prontos.",
+    "why": "Começa a cinemática em duas dimensões. Resumo e lista de 7 questões prontos.",
     "topicIds": [
-     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical"
+     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos"
     ]
    },
    {
-    "title": "Física 4: lançamento oblíquo e movimento circular",
+    "title": "Física 5: lançamento oblíquo",
     "kind": "estudo",
-    "why": "Cinemática em duas dimensões. Aqui entram as questões pendentes do PDF. Depois vêm as Leis de Newton.",
+    "why": "Usa a mesma separação em x e y, agora com velocidade inicial inclinada.",
     "topicIds": [
-     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos",
+     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-lancamento-obliquo-e-composicao-de-movimentos"
+    ]
+   },
+   {
+    "title": "Física 6: movimento circular",
+    "kind": "estudo",
+    "why": "Aqui entram as questões pendentes do PDF. Depois vêm as Leis de Newton.",
+    "topicIds": [
      "fisica-mecanica-cinematica-unidimensional-e-bidimensional-movimento-circular"
     ]
    }
@@ -8357,6 +8485,12 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-mru-e-mruv",
    "status": "revisando",
    "date": "2026-12-27T20:33:22-03:00",
+   "origin": "estudo"
+  },
+  {
+   "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical",
+   "status": "revisando",
+   "date": "2026-12-28T14:57:08-03:00",
    "origin": "estudo"
   }
  ],
