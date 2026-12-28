@@ -7329,7 +7329,7 @@
    "topicId": "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical",
    "title": "Queda livre e lançamento vertical",
    "reason": "Distração",
-   "note": "Q4: Pelo print: achou t = 1 s certo, escreveu 10 no lugar do 15 ao substituir (essa conta dá 15 m, a alternativa marcada), mas a última linha traz H = 20 m, o valor certo. Causa exata não confirmada.",
+   "note": "Q4: Pelo print: achou t = 1 s certo, mas copiou 10 no lugar do 15 do enunciado ao substituir. A conta deu 15 m, a alternativa marcada.",
    "date": "2026-12-28",
    "resolved": false,
    "questionSessionId": "q-20261228145708-w0u9",
@@ -7743,7 +7743,7 @@
    "id": "nota-20261228145708-euoz",
    "date": "2026-12-28",
    "title": "Física 3: queda livre e lançamento vertical (6/7)",
-   "text": "6 de 7, sem chutes, em 21min36s. As três questões em etapas ou com equação do voo completo (5, 6 e 7) saíram certas, em 4 a 5 minutos cada. O vértice da parábola saiu certo desta vez. No único erro, o método estava certo e o deslize foi na substituição ou na hora de marcar. Cinemática em uma dimensão concluída. Próximo: composição de movimentos e lançamento horizontal.",
+   "text": "6 de 7, sem chutes, em 21min36s. As três questões em etapas ou com equação do voo completo (5, 6 e 7) saíram certas, em 4 a 5 minutos cada. O vértice da parábola saiu certo desta vez. No único erro, o método estava certo e o deslize foi copiar 10 no lugar de 15 ao substituir. Cinemática em uma dimensão concluída. Próximo: composição de movimentos e lançamento horizontal.",
    "topicIds": [
     "fisica-mecanica-cinematica-unidimensional-e-bidimensional-queda-livre-e-lancamento-vertical"
    ]
